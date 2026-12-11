@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>UbuntuStudio/Meetings/2010Feb10 - Ubuntu Wiki – Ubuntu Studio</title>
+
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify{text-align:justify;}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<link href="../../../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-d638fee3bb862cc214877a9300440647" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+
+</style>
+<link href="../../../../../../assets/archive/bundle-7d44f21690.css" id="all-css-726adca2a557b8ac50697f7a6c62e85f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+
+
+<link href="../../../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+
+<!-- Jetpack Open Graph Tags -->
+
+
+
+
+<meta content="2026-05-13T23:57:44+00:00" property="article:published_time"/>
+<meta content="2026-05-13T23:57:44+00:00" property="article:modified_time"/>
+
+
+
+
+
+
+
+
+
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+
+</style>
+<link href="../../../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../../../assets/mirror.js"></script></head>
+<body class="wp-singular page-template page-template-page-full-width page-template-page-full-width-php page page-id-5929 page-parent wp-custom-logo wp-theme-ubuntustudio-websitewp_ubuntustudio">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9536 nav-item" id="menu-item-9536" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../tour/" title="Tour">Tour</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-9481 nav-item" id="menu-item-9481" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-9481" title="Use Cases">Use Cases</a>
+<ul aria-labelledby="menu-item-dropdown-9481" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9480 nav-item" id="menu-item-9480" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-audio-engineers/" title="Audio Engineers">Audio Engineers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9477 nav-item" id="menu-item-9477" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-musicians/" title="Musicians">Musicians</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9474 nav-item" id="menu-item-9474" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-recording-studios/" title="Recording Studios">Recording Studios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9473 nav-item" id="menu-item-9473" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-video-production/" title="Video Production">Video Production</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476 nav-item" id="menu-item-9476" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-photographers/" title="Photographers">Photographers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9479 nav-item" id="menu-item-9479" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-graphic-artists/" title="Graphic Artists">Graphic Artists</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475 nav-item" id="menu-item-9475" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-publishers/" title="Publishers">Publishers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478 nav-item" id="menu-item-9478" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-houses-of-worship/" title="Houses of Worship">Houses of Worship</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children dropdown active menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9281 nav-item" id="menu-item-9281" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5929 current_page_item active menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">wiki</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-12" id="primary">
+<main class="site-main" id="main">
+<article class="post-5929 page type-page status-publish hentry" id="archived-document">
+<header class="entry-header"><h1 class="entry-title" id="ubuntustudiomeetings2010feb10---ubuntu-wiki">UbuntuStudio/Meetings/2010Feb10 - Ubuntu Wiki</h1>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p>Source: https://wiki.ubuntu.com/UbuntuStudio/Meetings/2010Feb10</p>
+<h2 id="2010feb10"><a href="./">2010Feb10</a></h2>
+<p>See <a href="../">UbuntuStudio/Meetings</a> for other meetings.</p>
+<h3 id="agenda-and-minutes">Agenda and Minutes</h3>
+<ol>
+<li>Call to order in #ubuntustudio-devel at <a href="http://www.timeanddate.com/worldclock/fixedtime.html?month=2&amp;day=10&amp;year=2010&amp;hour=19&amp;min=0&amp;sec=0&amp;p1=0">7pm (19:00) UTC Feb 10 2010</a> stochastic, persia, abogani, scottl attended along with a few non-dev types to observe</li>
+<li>Agenda amendments Persia suggested adding status check against Debian for syncs/merges</li>
+<li>Jack into Main scottl noted that MIR has been filed - <a href="https://wiki.ubuntu.com/MainInclusionReportJACK">https://wiki.ubuntu.com/MainInclusionReportJACK</a> persia reported that a MIR backlog existed stochastic agreed to preemptively prepare patches for packages that depend on libjack-dev to prepare getting packages in before the FF persia committed to follow up with a few MIR people to facilitate a review of the JACK MIR persia suggested designating an Active Release Delegate at which point stochastic toyed with the idea of volunteering as the delegate lastly under this point perisa noted that we had 8 days to get MIR approval and upload patches for packages with JACK support before the FF</li>
+<li>RT or low-latency kernel plan abogani remarked that UKT apparently does not appear to be interested in a -lowlatency kernel and are releasing a -preempt instead abogani worried about communication deterioration and persia offered to continue discussions with technical assistance from abogani at this point abogani and persia appeared to speak in tongues using words as SLUB/SLAB, CONFIG_TREE_PREEEMPT_RCU=y, FTRACE and TICKLESS persia commented that he would reply to rtg about TICKLESS results (<a href="https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html">https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html</a>) abogani replied that rtg had already seen the results it was decided that abogani should place his -lowlatency kernel in the Ubuntu Studio ppa (<a href="https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid">https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid</a>) and apparently would keep his -rt kernel in his own ppa abogani stated that the only -rt kernel available is 2.6.31 since a patch for 2.6.32 is not available at this time (it should be noted that lucid will have 2.6.32 kernel) persia noted that Ubuntu Studio users prefer the -rt kernel to which stochastic replied that we can make adjustments based on user feedback and offer -rt in lieu of -lowlatency from the ppa</li>
+<li>status check against Debian for syncs/merges persia noted a nifty website for Debian sync/merges - <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a> scottl committed to talking to Debian Multimedia about merging/syncing Hydrogen-0.9.4 persia hopes to merge/sync hydrogen by Sunday but needs outcome of scottl's discussion with Debian Mulitmedia to know which version stochastic volunteered to handle the qjackctl merge scottl might try to use khashayar's hydrogen-0.9.4beta2 version to build the released version if he has time over the weekend (REVU comes first) persia stressed that we should double check all required LV2 syncs before FF per the <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> matrix stochastic agreed to double check</li>
+<li>REVU process - which packages need attention? scottl pointed at <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> and noted that we have four packages currently in REVU persia agreed to look at them soon scottl will work on the zynjacku comments stochastic agreed to make any required changes for the remaining three packages built by falk-t-j persia mentioned that he would really like Ingen included and might try to package it stochastic commented that he was working on it</li>
+<li>Website plan stochastic is to schedule a meeting for those interested parties in order to develop a unified direction and/or commitments persia favored leveraging as much shared stuff as we can without breaking things scottl to coordinate with jussi about having a dedicated forum (Multimedia -&gt; Ubuntu Studio) at Ubuntu Forums (need to put in on the forum agenda for next meeting) as a forum moderator, stochastic offered to attend the forum meeting also the tentative date for the new website is set to coincide with lucid RC</li>
+<li>Plymouth persia noted we should do a plymouth theme stochastic mentioned that he had looked into it before but nothing materialized perisa noted that the UIFreeze isn't until 4th March it was generally agreed to worry about it later (but not much later)</li>
+</ol>
+<p>Call to order in #ubuntustudio-devel at <a href="http://www.timeanddate.com/worldclock/fixedtime.html?month=2&amp;day=10&amp;year=2010&amp;hour=19&amp;min=0&amp;sec=0&amp;p1=0">7pm (19:00) UTC Feb 10 2010</a></p>
+<ul>
+<li>
+<p>stochastic, persia, abogani, scottl attended along with a few non-dev types to observe</p>
+</li>
+<li>
+<p>Persia suggested adding status check against Debian for syncs/merges</p>
+</li>
+<li>
+<p>scottl noted that MIR has been filed - <a href="https://wiki.ubuntu.com/MainInclusionReportJACK">https://wiki.ubuntu.com/MainInclusionReportJACK</a></p>
+</li>
+<li>
+<p>persia reported that a MIR backlog existed</p>
+</li>
+<li>
+<p>stochastic agreed to preemptively prepare patches for packages that depend on libjack-dev to prepare getting packages in before the FF</p>
+</li>
+<li>
+<p>persia committed to follow up with a few MIR people to facilitate a review of the JACK MIR</p>
+</li>
+<li>
+<p>persia suggested designating an Active Release Delegate</p>
+</li>
+<li>
+<p>at which point stochastic toyed with the idea of volunteering as the delegate</p>
+</li>
+<li>
+<p>lastly under this point perisa noted that we had 8 days to get MIR approval and upload patches for packages with JACK support before the FF</p>
+</li>
+</ul>
+<p>scottl noted that MIR has been filed - <a href="https://wiki.ubuntu.com/MainInclusionReportJACK">https://wiki.ubuntu.com/MainInclusionReportJACK</a></p>
+<ul>
+<li>abogani remarked that UKT apparently does not appear to be interested in a -lowlatency kernel and are releasing a -preempt instead</li>
+<li>abogani worried about communication deterioration and persia offered to continue discussions with technical assistance from abogani</li>
+<li>at this point abogani and persia appeared to speak in tongues using words as SLUB/SLAB, CONFIG_TREE_PREEEMPT_RCU=y, FTRACE and TICKLESS</li>
+<li>persia commented that he would reply to rtg about TICKLESS results (<a href="https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html">https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html</a>)</li>
+<li>abogani replied that rtg had already seen the results</li>
+<li>it was decided that abogani should place his -lowlatency kernel in the Ubuntu Studio ppa (<a href="https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid">https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid</a>) and apparently would keep his -rt kernel in his own ppa</li>
+<li>abogani stated that the only -rt kernel available is 2.6.31 since a patch for 2.6.32 is not available at this time (it should be noted that lucid will have 2.6.32 kernel)</li>
+<li>persia noted that Ubuntu Studio users prefer the -rt kernel to which stochastic replied that we can make adjustments based on user feedback and offer -rt in lieu of -lowlatency from the ppa</li>
+</ul>
+<p>persia commented that he would reply to rtg about TICKLESS results (<a href="https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html">https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html</a>)</p>
+<p>it was decided that abogani should place his -lowlatency kernel in the Ubuntu Studio ppa (<a href="https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid">https://launchpad.net/~ubuntustudio-dev/+archive/ppa?field.series_filter=lucid</a>) and apparently would keep his -rt kernel in his own ppa</p>
+<ul>
+<li>persia noted a nifty website for Debian sync/merges - <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a></li>
+<li>scottl committed to talking to Debian Multimedia about merging/syncing Hydrogen-0.9.4</li>
+<li>persia hopes to merge/sync hydrogen by Sunday but needs outcome of scottl's discussion with Debian Mulitmedia to know which version</li>
+<li>stochastic volunteered to handle the qjackctl merge</li>
+<li>scottl might try to use khashayar's hydrogen-0.9.4beta2 version to build the released version if he has time over the weekend (REVU comes first)</li>
+<li>persia stressed that we should double check all required LV2 syncs before FF per the <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> matrix</li>
+<li>stochastic agreed to double check</li>
+</ul>
+<p>persia noted a nifty website for Debian sync/merges - <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a></p>
+<p>persia stressed that we should double check all required LV2 syncs before FF per the <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> matrix</p>
+<ul>
+<li>scottl pointed at <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> and noted that we have four packages currently in REVU</li>
+<li>persia agreed to look at them soon</li>
+<li>scottl will work on the zynjacku comments</li>
+<li>stochastic agreed to make any required changes for the remaining three packages built by falk-t-j</li>
+<li>persia mentioned that he would really like Ingen included and might try to package it</li>
+<li>stochastic commented that he was working on it</li>
+</ul>
+<p>scottl pointed at <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> and noted that we have four packages currently in REVU</p>
+<ul>
+<li>stochastic is to schedule a meeting for those interested parties in order to develop a unified direction and/or commitments</li>
+<li>persia favored leveraging as much shared stuff as we can without breaking things</li>
+<li>scottl to coordinate with jussi about having a dedicated forum (Multimedia -&gt; Ubuntu Studio) at Ubuntu Forums (need to put in on the forum agenda for next meeting)</li>
+<li>as a forum moderator, stochastic offered to attend the forum meeting also</li>
+<li>the tentative date for the new website is set to coincide with lucid RC</li>
+</ul>
+<p>scottl to coordinate with jussi about having a dedicated forum (Multimedia -&gt; Ubuntu Studio) at Ubuntu Forums (need to put in on the forum agenda for next meeting)</p>
+<ul>
+<li>persia noted we should do a plymouth theme</li>
+<li>stochastic mentioned that he had looked into it before but nothing materialized</li>
+<li>perisa noted that the UIFreeze isn't until 4th March</li>
+<li>it was generally agreed to worry about it later (but not much later)</li>
+</ul>
+<h3 id="log">Log</h3>
+<p>[19:02] <stochastic> Okay who all is here for the meeting?</stochastic></p>
+<p>[19:02] &lt;ScottL_&gt; here</p>
+<p>[19:03] &lt;ScottL_&gt; but I'm at work so I'll be popping in and out as required</p>
+<p>[19:03] <stochastic> abogani, persia, <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a>, jussi01 ???</stochastic></p>
+<p>[19:04] <christopherdstam> im here for the meeting</christopherdstam></p>
+<p>[19:04] <abogani> here</abogani></p>
+<p>[19:04] * persia is about</p>
+<p>[19:05] <stochastic> well the first order of business is adjustments to the meeting agenda <a href="./">UbuntuStudio/Meetings/2010Feb10</a> Take a look, what's missing or out of order?</stochastic></p>
+<p>[19:06] <abogani> It is ok for me</abogani></p>
+<p>[19:06] <persia> Missing is status check against Debian for syncs/merges.</persia></p>
+<p>[19:06] <persia> (probably should be before or after REVU item)</persia></p>
+<p>[19:06] <stochastic> I agree, seems very similar to REVU talk. Let's say before.</stochastic></p>
+<p>[19:08] <stochastic> If we need to amend as we go along, don't hesitate to shout.</stochastic></p>
+<p>[19:08] <stochastic> Jack into Main is the first real topic.</stochastic></p>
+<p>[19:08] <stochastic> Where do we stand? Are we just waiting for the MIR bug to get some attention?</stochastic></p>
+<p>[19:09] &lt;ScottL_&gt; MIR was filed: <a href="https://bugs.launchpad.net/ubuntu/+source/jack-audio-connection-kit/+bug/510481">https://bugs.launchpad.net/ubuntu/+source/jack-audio-connection-kit/+bug/510481</a></p>
+<p>[19:09] <ubottu> Ubuntu bug 510481 in jack-audio-connection-kit "[MIR] Jack-audio-connection-kit" [High,New]</ubottu></p>
+<p>[19:09] <persia> In the foundations meeting today there were reports that there was an MIR backlog.</persia></p>
+<p>[19:10] &lt;ScottL_&gt; since this will effect several other packages (i.e. building against JACK) can this possibly be rushed?</p>
+<p>[19:10] <stochastic> persia, any idea how big that might be?</stochastic></p>
+<p>[19:10] * persia digs a bit</p>
+<p>[19:11] <stochastic> ooh, looks like there's 44 bugs related to the approval team</stochastic></p>
+<p>[19:11] <stochastic> but a bunch have Fix Committed statuses</stochastic></p>
+<p>[19:11] <persia> I count 28 that need review.</persia></p>
+<p>[19:12] <stochastic> I guess the main question that we have to tackle is what can we do to further the situation</stochastic></p>
+<p>[19:13] <stochastic> Should we prepare patches for the pulse audio, alsa, xine, etc... packages that depend on libjack-dev?</stochastic></p>
+<p>[19:13] <persia> Do we have a delegate who attends the Release Meetings?</persia></p>
+<p>[19:13] <persia> stochastic: That's probably worthwhile, and attach the patches to the bugs listed in the MIR (but don't actually submit for sponsorship yet and clearly indicate they wait on the MIR)</persia></p>
+<p>[19:14] <stochastic> Okay, I can probably tackle that.</stochastic></p>
+<p>[19:14] &lt;ScottL_&gt; i can help also, we can do like we did on the lv2 apps</p>
+<p>[19:14] <persia> Well, it's only 4 bugs <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[19:15] <stochastic> As far as I'm aware nobody attends Release Meetings, maybe <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a>?</stochastic></p>
+<p>[19:15] <persia> It's unlikely, given that they are held at 15:00 or 16:00 UTC.</persia></p>
+<p>[19:15] <stochastic> ScottL_, I'd prefer you spend your energy on REVU items</stochastic></p>
+<p>[19:15] &lt;ScottL_&gt; stochastic: not a problem</p>
+<p>[19:16] <persia> Getting an active release delegate would be good. Someone who idles in #ubuntu-release and attends the release meetings on Fridays.</persia></p>
+<p>[19:16] <persia> Raising that we needed the MIR reviewed as a blocker for FF may help.</persia></p>
+<p>[19:16] <persia> But whoever volunteered would have to have some time to spend making sure we're in good shape, etc.</persia></p>
+<p>[19:17] <persia> For now, I'll volunteer to poke a couple MIR folk and see if we can get a review.</persia></p>
+<p>[19:17] &lt;ScottL_&gt; FF = firefox ?</p>
+<p>[19:17] <persia> <a href="https://wiki.ubuntu.com/FeatureFreeze">FeatureFreeze</a></persia></p>
+<p>[19:17] <persia> The point after which we can't add new software, new upstream versions, etc.</persia></p>
+<p>[19:17] &lt;ScottL_&gt; lol, that makes more sense :P</p>
+<p>[19:18] <stochastic> I'm considering volunteering persia, but I'm worried about the extra time commitment as I'm stretched pretty thin recently.</stochastic></p>
+<p>[19:18] <stochastic> persia, is there anything about Jack into main that will be blocked by FF?</stochastic></p>
+<p>[19:19] <persia> Yes. If it doesn't happen <em>before</em> FF, and the enablement patches aren't applied <em>before</em> FF, we'd need to get a freeze exception from the Release Managers.</persia></p>
+<p>[19:19] <persia> So we have about 8 days to complete this entirely, including all the uploads.</persia></p>
+<p>[19:19] <stochastic> fun.</stochastic></p>
+<p>[19:20] <stochastic> Alright, well I think that's all we can say about Jack into main for now. Agreed?</stochastic></p>
+<p>[19:20] <persia> I don't think a Release Delegate can integrate with the Release Team quickly enough to make a difference at this point (which is why I'm volunteering to hunt up an MIRer), but we ought have one anyway.</persia></p>
+<p>[19:21] <persia> stochastic: After the meeting, if you have time, let's chat about Release Team stuff.</persia></p>
+<p>[19:21] * stochastic joins #ubuntu-release</p>
+<p>[19:21] <stochastic> Next agenda item: Kernel</stochastic></p>
+<p>[19:22] <stochastic> abogani, I've only heard good reviews regarding your low-latency kernel</stochastic></p>
+<p>[19:23] <abogani> stochastic: Yes.</abogani></p>
+<p>[19:23] <stochastic> has there been any talk from the kernel team regarding it?</stochastic></p>
+<p>[19:23] <abogani> Unfortunately UKT don't have any interest in add these configuration settings (-lowlatency).</abogani></p>
+<p>[19:23] <abogani> So they release a -preempt.</abogani></p>
+<p>[19:24] <abogani> kernel but I don't if it is enough for us.</abogani></p>
+<p>[19:24] <persia> I've been watching that thread, and I had the impression that there was still discussion open.</persia></p>
+<p>[19:25] <abogani> persia: No it is close for me. That discussion will end up into a flames.</abogani></p>
+<p>[19:25] <persia> abogani: I'm happy to continue it, if you can help me understand what I'm talking about <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[19:26] <abogani> Seems to me that UKT have a commitment for their -preempt kernel n they want obey to it.</abogani></p>
+<p>[19:26] <abogani> s/n/and</abogani></p>
+<p>[19:26] <abogani> In any case their preempt could be enough for use.</abogani></p>
+<p>[19:26] <persia> I think <a href="https://lists.ubuntu.com/archives/kernel-team/2010-February/008713.html">https://lists.ubuntu.com/archives/kernel-team/2010-February/008713.html</a> is the last message in the thread.</persia></p>
+<p>[19:26] <persia> And I chatted with rtg about this last week.</persia></p>
+<p>[19:26] <stochastic> the -preempt kernel, I assume is better than vanilla for our purposes?\</stochastic></p>
+<p>[19:27] <persia> I think we can get 32-bit support if we can make a strong case for 32-bit studio use.</persia></p>
+<p>[19:27] <abogani> stochastic: Yes.</abogani></p>
+<p>[19:27] <persia> I'm not sure we need ftrace. SLUB/SLAB requires strong argument</persia></p>
+<p>[19:28] <persia> I don't understand CONFIG_TREE_PREEMPT_RCU=y</persia></p>
+<p>[19:28] <abogani> Tim said clearly that only developers use FTRACE. But they enable it into production kernels!</abogani></p>
+<p>[19:28] <persia> And TICKLESS mostly just needs a testcase to demonstrate the issue.</persia></p>
+<p>[19:28] <persia> abogani: It's used for ureadahead tracking, which is the awkward bit.</persia></p>
+<p>[19:29] <abogani> <a href="https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html">https://lists.ubuntu.com/archives/kernel-team/2010-January/008570.html</a></abogani></p>
+<p>[19:30] <abogani> ureadahead?</abogani></p>
+<p>[19:31] <persia> It's the bit that loads all the stuff needed to boot quickly into RAM to speed boot time.</persia></p>
+<p>[19:31] <abogani> In any case we can select their -preempt flavour as default kernel for Studio (if they release the i386)</abogani></p>
+<p>[19:31] <stochastic> okay, so as a tentative game plan, can we keep up the push for a -lowlatency kernel, but plan to include -preempt as an -rt replacement should that fall through, and in the release notes mention the -lowlatency PPA for those who need the better performance</stochastic></p>
+<p>[19:31] <abogani> i would want release in PPA aslo -rt</abogani></p>
+<p>[19:32] <persia> abogani: Thanks for the pointer to the results. I'll reply to rtg after the meeting about TICKLESS.</persia></p>
+<p>[19:32] <stochastic> I was under the impression there were no RT patches for 2.6.32?</stochastic></p>
+<p>[19:32] <abogani> persia: He already see that results.</abogani></p>
+<p>[19:32] <persia> I think the PPA should have both -rt and -lowlatency for now. If we can get -preempt close enough, we might be able to drop -lowlatency</persia></p>
+<p>[19:32] <abogani> stochastic: Right not by upstream at least.</abogani></p>
+<p>[19:32] <stochastic> okay</stochastic></p>
+<p>[19:32] <abogani> persia: make sense</abogani></p>
+<p>[19:33] &lt;ScottL_&gt; abogani: after the meeting can you point me in the direction of some information to understand the difference between -rt, -lowlatency and -preempt kernels? for laymen?</p>
+<p>[19:33] <persia> ScottL_: quick summary: -rt is hard realtime, -lowlatency and -preempt are essentially similar flavours arguing about details in soft-realtime.</persia></p>
+<p>[19:33] <abogani> I placed lowlatency into my PPA. Is it right? Do you prefer the UStudio's PPA?</abogani></p>
+<p>[19:34] <persia> stochastic: Your call, since you're wearing the release hat <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[19:34] <stochastic> lol</stochastic></p>
+<p>[19:34] <abogani> tickless is about physical interrupts of timer.</abogani></p>
+<p>[19:34] <persia> Right.</persia></p>
+<p>[19:35] <stochastic> Why is there no -preempt 32 bit? What needs to be done to see that happen?</stochastic></p>
+<p>[19:35] <abogani> stochastic: Sincerely I don't understand.</abogani></p>
+<p>[19:35] &lt;ScottL_&gt; stochastic: we have time to think about it and talk to themuso don't we before committing -lowlatency to any particular ppa?</p>
+<p>[19:35] <persia> Also, PPAs aren't limited by <a href="https://wiki.ubuntu.com/FeatureFreeze">FeatureFreeze</a>, so we have time to think about it.</persia></p>
+<p>[19:36] <stochastic> abogani, ScottL_, If we're going to use a PPA I'd like to see it be the Ubuntu Studio PPA simply because it will be seen as "official" by beginners</stochastic></p>
+<p>[19:36] <stochastic> even if it's the same code and same uploader</stochastic></p>
+<p>[19:36] <abogani> Ok I move package from <a href="https://launchpad.net/~abogani/+archive/ppa">https://launchpad.net/~abogani/+archive/ppa</a> to that PPA.</abogani></p>
+<p>[19:36] <stochastic> thanks</stochastic></p>
+<p>[19:37] <abogani> Do you want the same also for -rt?</abogani></p>
+<p>[19:37] &lt;ScottL_&gt; abogani: i would like to note that your efforts are greatly appreciated</p>
+<p>[19:37] <stochastic> what is the -rt patched version coming from? 2.6.31's patches?</stochastic></p>
+<p>[19:38] <abogani> stochastic: Sorry?</abogani></p>
+<p>[19:38] <stochastic> how did you make the -rt kernel?</stochastic></p>
+<p>[19:38] <stochastic> if there's no upstream patches available for 2.6.32?</stochastic></p>
+<p>[19:39] <abogani> stochastic: Yes no patches for .32 at all</abogani></p>
+<p>[19:39] &lt;ScottL_&gt; i think stochastic is asking if you used the patch from .31 and applied it to .32</p>
+<p>[19:39] <abogani> We'll release 31 for Lucid</abogani></p>
+<p>[19:39] <abogani> ScottL: No way.</abogani></p>
+<p>[19:39] * stochastic really doesn't like that idea</p>
+<p>[19:40] <persia> abogani: There's a couple things that needed to be backported to make the .31 armel kernels work with lucid. Have you been following that dicussion?</persia></p>
+<p>[19:40] <abogani> I have already done this job in Intrepid and Jaunty with bad results.</abogani></p>
+<p>[19:40] <abogani> stochastic: And for reason I suggest to use PPA for rt too,.</abogani></p>
+<p>[19:41] <abogani> persia: Sorry no. Can you give me some URL?</abogani></p>
+<p>[19:41] <persia> abogani: I only know a URL for a discussion page. I'll track something down and get it to you.</persia></p>
+<p>[19:41] <abogani> persia: In any case I suspsect that it is specific issue with armel arch.</abogani></p>
+<p>[19:42] <persia> abogani: Actually, no, it's stuff to work with the newest udev and usplash.</persia></p>
+<p>[19:42] <stochastic> abogani, I'd just stick to the -lowlatency version in the PPA simply because the -rt will likely be less stable than -lowlatency and people will likely try -rt over some new -lowlatency version, also reports are that -lowlatency is completely capable of the latency times needed</stochastic></p>
+<p>[19:42] <abogani> persia: udev Uhhh</abogani></p>
+<p>[19:42] &lt;ScottL_&gt; lol</p>
+<p>[19:42] <persia> stochastic: We always end up with users complaining if we don't have -rt.</persia></p>
+<p>[19:43] <abogani> stochastic: So -lowlatency and -rt in the same PPA (that is Ubuntu Studio), right?</abogani></p>
+<p>[19:43] <persia> Anyway, I think we've covered the kernel as much as we can in the meeting. It needs work.</persia></p>
+<p>[19:43] <persia> I'm going to join the discussion with the kernel team, and get the .31 backporting hints to abogani.</persia></p>
+<p>[19:43] <stochastic> abogani, let's stick to the -lowlatency one in the Ubuntu Studio PPA</stochastic></p>
+<p>[19:43] <persia> abogani is going to push stuff to tht Ubuntu Studio PPA.</persia></p>
+<p>[19:43] <stochastic> and put the -rt one in a different PPA</stochastic></p>
+<p>[19:43] <stochastic> for now</stochastic></p>
+<p>[19:44] <abogani> stochastic: Ok.</abogani></p>
+<p>[19:44] <persia> We can always adjust that based on user reports/requests.</persia></p>
+<p>[19:44] <stochastic> yes</stochastic></p>
+<p>[19:44] <stochastic> PPAs are not bound by FF</stochastic></p>
+<p>[19:44] <stochastic> but merging items from Debian is</stochastic></p>
+<p>[19:44] &lt;ScottL_&gt; we might send out a preemptive email also to the users mail list about kernels and such, just so they know what to expect</p>
+<p>[19:44] <abogani> ScottL: Could you give me the URL of Ubuntu Studio PPA, please?</abogani></p>
+<p>[19:45] <stochastic> Can we move onto status check against Debian for syncs/merges now?</stochastic></p>
+<p>[19:45] &lt;ScottL_&gt; <a href="https://launchpad.net/~ubuntustudio-dev/+archive/ppa">https://launchpad.net/~ubuntustudio-dev/+archive/ppa</a></p>
+<p>[19:45] &lt;ScottL_&gt; abogani: ^</p>
+<p>[19:46] <persia> <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a> is the current state.</persia></p>
+<p>[19:46] <persia> For <a href="https://wiki.ubuntu.com/FeatureFreeze">FeatureFreeze</a>, we need to make sure we merge anything that has a new upstream in Debian (or take a decision that we're not going to do that).</persia></p>
+<p>[19:47] * abogani started to transfer lowlatency into UStudio PPA...</p>
+<p>[19:47] <persia> Looks like that means work for csound, gimp-plugin-registry, qjackctl</persia></p>
+<p>[19:48] <persia> Who wants those?</persia></p>
+<p>[19:48] * stochastic can't believe hydrogen got updated to 0.9.3-7 rather than 0.9.4</p>
+<p>[19:49] &lt;ScottL_&gt; persia: how soon does this need to be done?</p>
+<p>[19:49] <persia> stochastic: Well, we can update to 0.9.4 if we want. Just coordinate with Debian Multimedia like always.</persia></p>
+<p>[19:49] <stochastic> I can probably push gimp-plugin-registry</stochastic></p>
+<p>[19:49] <persia> ScottL_: By Tuesday ideally, to give a couple days slack for sponsor review (but bug me about them)</persia></p>
+<p>[19:50] <stochastic> csound isn't essential</stochastic></p>
+<p>[19:50] &lt;ScottL_&gt; persia: sigh, i want to help but I can't commit to that timeframe</p>
+<p>[19:50] &lt;ScottL_&gt; persia: stochastic: I could contact debian multimedia though about hydrogen</p>
+<p>[19:51] <persia> ScottL_: OK. I can probably do the hydrogen merge, but I'll wait on that outcome to determine which version to merge.</persia></p>
+<p>[19:51] <persia> Ideally, I'd merge on Sunday, but I'm not sure if that will be able to happen <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[19:51] <persia> Worst case, we can request a freeze exception for that.</persia></p>
+<p>[19:51] <stochastic> ScottL_ there has been no git work by debian multimedia for hydrogen yet, so it's probably not going to get done by Tuesday</stochastic></p>
+<p>[19:53] <stochastic> I guess because nobody else volunteered I'll take on the qjackctl merge too.</stochastic></p>
+<p>[19:53] <persia> Cool.</persia></p>
+<p>[19:53] <persia> That's it for merges/syncs: looks like we're in fairly good shape.</persia></p>
+<p>[19:53] <stochastic> persia, all that needs to be done is a merege request bug opened and subscribe the uploaders?</stochastic></p>
+<p>[19:54] <stochastic> any essential details needed in those bugs?</stochastic></p>
+<p>[19:54] <persia> Yeah, and ping me to remind me to be the uploader <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[19:54] <persia> debdiff against Debian, new changelog from Debian. That's about it.</persia></p>
+<p>[19:55] <stochastic> okay, onto items awaiting REVU</stochastic></p>
+<p>[19:55] &lt;ScottL_&gt; side note about hydrogen: he's got a /linux/debian directory under the source code directory and it doesn't play well will pbuilder, or buildd - I emailed Allessio (i think that's his name) but he hasn't responded</p>
+<p>[19:55] &lt;ScottL_&gt; REVU - <a href="../../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a></p>
+<p>[19:56] &lt;ScottL_&gt; we have four packages in REVU and the only activity has been on zynjacku which I need to work on</p>
+<p>[19:56] <persia> I can definitely hit all those again soon. Maybe not until Sunday (depends on my schedule), but no later than that.</persia></p>
+<p>[19:56] &lt;ScottL_&gt; stochastic: do you know if faltx will be responsive if I bug #ubuntu-motu about checking other packages</p>
+<p>[19:57] <persia> I'd also really like to see ingen: and will take a swing at it if I have more time.</persia></p>
+<p>[19:57] <stochastic> ScottL_ if you get a MOTU to review one of Falktx's packages I'll happily make the changes and re-upload</stochastic></p>
+<p>[19:57] <stochastic> poke me</stochastic></p>
+<p>[19:57] &lt;ScottL_&gt; i will definitively get the first comments for zyjacku resolved this weekend</p>
+<p>[19:57] &lt;ScottL_&gt; stochastic: i will</p>
+<p>[19:58] <stochastic> persia, I was working on ingen so I can try to push it for FF</stochastic></p>
+<p>[19:58] <persia> stochastic: OK.</persia></p>
+<p>[19:58] <stochastic> I've been swamped lately, but things will clear up by this Friday, so the weekend can be Ubuntu madness for me</stochastic></p>
+<p>[19:59] <stochastic> though that's just when the olympic party starts outside my doorstep, so I may do the odd drunken coding night next week ;P</stochastic></p>
+<p>[19:59] <persia> heh</persia></p>
+<p>[20:00] <stochastic> last item on the agenda is the website plan</stochastic></p>
+<p>[20:00] <persia> I have one more question regarding TaskLV2Inclusion : did we get everything from Squeeze we wanted?</persia></p>
+<p>[20:00] <stochastic> this is on my shoulders, but it's has no hard deadline</stochastic></p>
+<p>[20:01] <persia> Do any of those need syncs?</persia></p>
+<p>[20:01] <stochastic> persia, yeah, I think everything got synced</stochastic></p>
+<p>[20:01] <persia> OK. Someone ought just double-confirm before FF.</persia></p>
+<p>[20:01] <stochastic> sure, I'll take that on</stochastic></p>
+<p>[20:01] &lt;ScottL_&gt; lv2 related: I'd really like to get lv2vocoder done also this weekend and submitted to REVU</p>
+<p>[20:02] &lt;ScottL_&gt; i had really hoped to get more done but my ignorance hampered me...but I'm getting better, therefore quicker next time</p>
+<p>[20:03] <persia> stochastic: Do you need any input on the website, or is anything blocking you?</persia></p>
+<p>[20:03] <persia> ScottL_: lv2vocoder would be nifty, but only if there is extra time <img alt="Smile :)" src="../../../../_assets/moin_static/moin_static198/light/img/icon_smile.png/icon_smile.png"/></persia></p>
+<p>[20:03] <stochastic> For the website, I'd like to get a meeting organized specifically to discuss it. As there seems to be conflicting ideas of what direction it should take (i.e. use our own hosting, create forums, etc...) and I don't want to arbitrarily push my opinions</stochastic></p>
+<p>[20:04] <stochastic> ScottL_, I'd push what's in REVU first.</stochastic></p>
+<p>[20:04] <persia> I'm generally in favour of leveraging as much shared stuff as we can without breaking things.</persia></p>
+<p>[20:04] &lt;ScottL_&gt; yes, REVU first then lv2vocoder</p>
+<p>[20:05] <persia> Managing our own forums is probably especially expensive. Hosting is a bit more complex, because of the limitations of our current hosting.</persia></p>
+<p>[20:05] <stochastic> I too think that our team is stretched thin enough without worrying about extra web maintenance, but it comes at an administrative cost.</stochastic></p>
+<p>[20:06] <persia> Agreed.</persia></p>
+<p>[20:06] <persia> So I think the hosting decision should depend on the total time requirement to deal with the website.</persia></p>
+<p>[20:06] &lt;ScottL_&gt; if we can get a dedicated forum (saying Ubuntu Studio rather than Multimedia) at Ubuntu Forums would be great (it's all about branding and identity)</p>
+<p>[20:06] <persia> And be decided by those that maintain the website.</persia></p>
+<p>[20:06] <stochastic> there are also some people that wanted to help with the site (like detrate) that I'd like input from</stochastic></p>
+<p>[20:07] &lt;ScottL_&gt; if we can't use the currently available hosting and include our own modules (drupal) then we should host our own</p>
+<p>[20:07] <persia> ScottL_: It's very likely we can get that sort of branding: just add it to the agenda for the next forums meeting, and talk to them about it.</persia></p>
+<p>[20:08] <stochastic> jussi was talking about how he'd be able to do that, so ScottL_ you should probably co-ordinate that with him</stochastic></p>
+<p>[20:08] <stochastic> I'm also a moderator of the Multimedia Production section so I can attend that meeting to talk about it</stochastic></p>
+<p>[20:09] &lt;ScottL_&gt; persia: stochastic: I can do those items</p>
+<p>[20:09] <persia> Just to make sure, please correct me if the conclusions below are not correct:</persia></p>
+<p>[20:09] <persia> 1) stochastic to organise a meeting specifically about website hosting, to include those who have expressed willingness to work on the website to take a decision on hosting</persia></p>
+<p>[20:10] <persia> 2) ScottL_ to coordinate with jussi01 and the forums teams to get branding support, and stochastic to provide support in the meeting based on current forum role</persia></p>
+<p>[20:10] <persia> Did I miss anything?</persia></p>
+<p>[20:10] <stochastic> I believe that's correct.</stochastic></p>
+<p>[20:10] &lt;ScottL_&gt; sounds like a plan</p>
+<p>[20:11] <persia> OK. Any other business?</persia></p>
+<p>[20:11] <stochastic> I'd also just like to quickly state that the website redesign release date goal should probably be the same as Lucid's release date, but we'll see how that goes at the meeting.</stochastic></p>
+<p>[20:11] <stochastic> I think that's all for the meeting.</stochastic></p>
+<p>[20:12] <persia> I'd like to see the new website when lucid RC releases.</persia></p>
+<p>[20:13] <persia> Just because there's always last-minute things that go wrong.</persia></p>
+<p>[20:13] <stochastic> okay</stochastic></p>
+<p>[20:13] <stochastic> oh, one item that just popped into my head: Plymouth</stochastic></p>
+<p>[20:14] <persia> We probably want to do a plymouth theme.</persia></p>
+<p>[20:14] <stochastic> a while back I was looking into it, but it didn't materialize into anything</stochastic></p>
+<p>[20:14] <stochastic> I assume that can be pushed after FF with an exemption request?</stochastic></p>
+<p>[20:15] <persia> I think it falls under a separate deadline</persia></p>
+<p>[20:15] * persia checks</p>
+<p>[20:15] <stochastic> it's also not a dire thing if we can't get a theme together</stochastic></p>
+<p>[20:16] <persia> UIFreeze is 4th March, so we have a bit of time (but not much)</persia></p>
+<p>[20:16] <persia> Getting the FF exception for a new package that is <em>only</em> UI prior to UIFreeze oughn't be hard.</persia></p>
+<p>[20:16] <stochastic> okay</stochastic></p>
+<p>[20:17] <stochastic> I'll look into it again, but I don't think it's a high priority</stochastic></p>
+<p>[20:17] <persia> On a fast modern machine with Intel graphics, plymouth shows for about 1 second.</persia></p>
+<p>[20:17] <persia> Maybe 2 on a bad day.</persia></p>
+<p>[20:17] &lt;ScottL_&gt; is it worth summarizing Actions Required from the meeting and who is repsonsible and posting to the dev mailing list?</p>
+<p>[20:18] <stochastic> ScottL_ sure. Do you also want to tackle posting the meeting minutes to the wiki?</stochastic></p>
+<p>[20:18] <persia> Yes, along with brief paragraphs on each discussion item as minutes.</persia></p>
+<p>[20:18] <stochastic> err logs/minutes</stochastic></p>
+<p>[20:18] &lt;ScottL_&gt; I will handle the minutes as well as the required action list</p>
+<p>[20:18] * persia generally prefers minutes. Logs are available through ubuntulog</p>
+<p>UbuntuStudio/Meetings/2010Feb10 (last edited 2010-02-11 12:27:17 by conr-adsl-209-169-122-85)</p>
+</div><!-- .entry-content -->
+</article><!-- #post-5929 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget widget_block" id="block-2">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<a href="https://x.com/ubuntustudio">X</a> ·  <a href="https://mastodon.art/ubuntustudio">Mastodon</a>  · <a href="https://bsky.app/profile/ubuntustudio.org">Bluesky</a>
+</div>
+</div>
+</section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2026 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>
+<!--
+	generated in 0.215 seconds
+	60515 bytes batcached for 300 seconds
+-->

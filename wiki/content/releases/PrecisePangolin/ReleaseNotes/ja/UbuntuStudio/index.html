@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>PrecisePangolin/ReleaseNotes/ja/UbuntuStudio - Ubuntu Wiki – Ubuntu Studio</title>
+
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify{text-align:justify;}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<link href="../../../../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-d638fee3bb862cc214877a9300440647" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+
+</style>
+<link href="../../../../../../../assets/archive/bundle-7d44f21690.css" id="all-css-726adca2a557b8ac50697f7a6c62e85f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+
+
+<link href="../../../../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+
+<!-- Jetpack Open Graph Tags -->
+
+
+
+
+<meta content="2026-05-13T23:57:44+00:00" property="article:published_time"/>
+<meta content="2026-05-13T23:57:44+00:00" property="article:modified_time"/>
+
+
+
+
+
+
+
+
+
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+
+</style>
+<link href="../../../../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../../../../assets/mirror.js"></script></head>
+<body class="wp-singular page-template page-template-page-full-width page-template-page-full-width-php page page-id-5929 page-parent wp-custom-logo wp-theme-ubuntustudio-websitewp_ubuntustudio">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9536 nav-item" id="menu-item-9536" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../../tour/" title="Tour">Tour</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-9481 nav-item" id="menu-item-9481" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-9481" title="Use Cases">Use Cases</a>
+<ul aria-labelledby="menu-item-dropdown-9481" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9480 nav-item" id="menu-item-9480" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-audio-engineers/" title="Audio Engineers">Audio Engineers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9477 nav-item" id="menu-item-9477" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-musicians/" title="Musicians">Musicians</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9474 nav-item" id="menu-item-9474" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-recording-studios/" title="Recording Studios">Recording Studios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9473 nav-item" id="menu-item-9473" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-video-production/" title="Video Production">Video Production</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476 nav-item" id="menu-item-9476" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-photographers/" title="Photographers">Photographers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9479 nav-item" id="menu-item-9479" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-graphic-artists/" title="Graphic Artists">Graphic Artists</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475 nav-item" id="menu-item-9475" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-publishers/" title="Publishers">Publishers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478 nav-item" id="menu-item-9478" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-for-houses-of-worship/" title="Houses of Worship">Houses of Worship</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children dropdown active menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9281 nav-item" id="menu-item-9281" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5929 current_page_item active menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">wiki</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-12" id="primary">
+<main class="site-main" id="main">
+<article class="post-5929 page type-page status-publish hentry" id="archived-document">
+<header class="entry-header"><h1 class="entry-title" id="precisepangolinreleasenotesjaubuntustudio---ubuntu-wiki">PrecisePangolin/ReleaseNotes/ja/UbuntuStudio - Ubuntu Wiki</h1>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p>Source: https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes/ja/UbuntuStudio</p>
+<h2 id="ubuntustudio"><a href="./">UbuntuStudio</a></h2>
+<p>Contents</p>
+<ol>
+<li>
+<p><a href="./#Ubuntu_Studio_12.04_LTS.2BMG5lsGpfgP0-">Ubuntu Studio 12.04 LTSの新機能</a> <a href="./#Ubuntu_Studio.2BMG4wojDXMOowsTD8MLcw5zDz-">Ubuntu Studioのアプリケーション</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.A.2BUXGQGjCkMPMw1TDpMLkwyDDpMK8wwTDj-">共通インフラストラクチャ</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Linux_v3.2.14_Kernel">Linux v3.2.14 Kernel</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Upstart_1.5">Upstart 1.5</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.GNU_Toolchain">GNU Toolchain</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Python_Toolchain">Python Toolchain</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Java_Toolchain">Java Toolchain</a> <a href="./#A.2BaYKJgQ-">概要</a> <a href="./#A.2BMMAwpjDzMO0w.2FDDJ-">ダウンロード</a> <a href="./#A.2BMLcwuTDGMOCJgU72-">システム要件</a> <a href="./#A.2BMKIwwzDXMLAw7DD8MMk-">アップグレード</a> <a href="./#Ubuntu_Studio_11.10.2BMEswiTBuMKIwwzDXMLAw7DD8MMk-">Ubuntu Studio 11.10からのアップグレード</a> <a href="./#Ubuntu_Studio_10.04_LTS.2BMEswiQ-Ubuntu_Studio_12.04_LTS.2BMGswojDDMNcwsDDsMPwwyQ-">Ubuntu Studio 10.04 LTSからUbuntu Studio 12.04 LTSにアップグレード</a> <a href="./#A.2BMF0wbk7WMG4w6jDqMPwwuTBLMIkwbjCiMMMw1zCwMOww.2FDDJ-">その他のリリースからのアップグレード</a></p>
+</li>
+<li>
+<p><a href="./#A.2BZeJ35TBuTg1Rd1QI-">既知の不具合</a> <a href="./#A.2BMLAw6TDVMKMwwzCvMEowiDBzMMcwozC5MNcw7DCk-">グラフィックおよびディスプレイ</a> <a href="./#A.2BMKIw1zDqMLEw.2FDC3MOcw8w-">アプリケーション</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A.2BjXdS1TBoMKQw8zC5MMgw.2FDDrMPswpDDzMLkwyDD8MOt29F.2BMMG5VT5hM-">起動とインストール・インストール直後の問題</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A.2BMKIwwzDXMLAw7DD8MMk-">アップグレード</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A12.04.2.2BMG6P.2FVKgTouYBQ-.2F.2BZeVnLIqeijNySHLsgeowbpgFdu4-">12.04.2の追加事項/日本語訳版独自の項目</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.Kernel">Kernel</a> <a href="./#A.2BMLUw3TD8MMg-">サポート</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio.2BMG4wojDXMOowsTD8MLcw5zDz-">Ubuntu Studioのアプリケーション</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.A.2BUXGQGjCkMPMw1TDpMLkwyDDpMK8wwTDj-">共通インフラストラクチャ</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Linux_v3.2.14_Kernel">Linux v3.2.14 Kernel</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Upstart_1.5">Upstart 1.5</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.GNU_Toolchain">GNU Toolchain</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Python_Toolchain">Python Toolchain</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Java_Toolchain">Java Toolchain</a></p>
+</li>
+<li>
+<p><a href="./#A.2BaYKJgQ-">概要</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMMAwpjDzMO0w.2FDDJ-">ダウンロード</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMLcwuTDGMOCJgU72-">システム要件</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMKIwwzDXMLAw7DD8MMk-">アップグレード</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio_11.10.2BMEswiTBuMKIwwzDXMLAw7DD8MMk-">Ubuntu Studio 11.10からのアップグレード</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio_10.04_LTS.2BMEswiQ-Ubuntu_Studio_12.04_LTS.2BMGswojDDMNcwsDDsMPwwyQ-">Ubuntu Studio 10.04 LTSからUbuntu Studio 12.04 LTSにアップグレード</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMF0wbk7WMG4w6jDqMPwwuTBLMIkwbjCiMMMw1zCwMOww.2FDDJ-">その他のリリースからのアップグレード</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Linux_v3.2.14_Kernel">Linux v3.2.14 Kernel</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Upstart_1.5">Upstart 1.5</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.GNU_Toolchain">GNU Toolchain</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Python_Toolchain">Python Toolchain</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure.Java_Toolchain">Java Toolchain</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMLAw6TDVMKMwwzCvMEowiDBzMMcwozC5MNcw7DCk-">グラフィックおよびディスプレイ</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMKIw1zDqMLEw.2FDC3MOcw8w-">アプリケーション</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A.2BjXdS1TBoMKQw8zC5MMgw.2FDDrMPswpDDzMLkwyDD8MOt29F.2BMMG5VT5hM-">起動とインストール・インストール直後の問題</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A.2BMKIwwzDXMLAw7DD8MMk-">アップグレード</a> <a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A12.04.2.2BMG6P.2FVKgTouYBQ-.2F.2BZeVnLIqeijNySHLsgeowbpgFdu4-">12.04.2の追加事項/日本語訳版独自の項目</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.Kernel">Kernel</a></p>
+</li>
+<li>
+<p><a href="./#A.2BMLUw3TD8MMg-">サポート</a></p>
+</li>
+<li>
+<p><a href="./#PrecisePangolin.2FReleaseNotes.2Fja.2FCommonInfrastructure-1.A12.04.2.2BMG6P.2FVKgTouYBQ-.2F.2BZeVnLIqeijNySHLsgeowbpgFdu4-">12.04.2の追加事項/日本語訳版独自の項目</a></p>
+</li>
+</ol>
+<h1 id="ubuntu-studio-1204-ltsの新機能">Ubuntu Studio 12.04 LTSの新機能</h1>
+<p>Ubuntu Studioはコンテンツ制作向けにデザインされたUbuntuのフレーバーです。</p>
+<p>USBスティックに変換することが可能な、各国の言語がデフォルトで含まれているDVDイメージで提供されます。</p>
+<p>Ubuntu Studio 12.04 LTSは3年間のロングタームサポートリリースで、2015年の4月までサポートされます。</p>
+<p>この開発期間中の圧倒的な改善の結果、Ubuntu Studioチームは、ユーザーにUbuntu Studio 12.04 LTSのユーザ体験を提供できることを誇りに思っており、興奮しています。あなたからのフィードバックを心待ちにしています。</p>
+<p>盛り込まれた新機能:</p>
+<ul>
+<li>Live-DVD</li>
+<li>画面操作によるインストール</li>
+<li>デフォルトでlowlatencyカーネルをインストール</li>
+<li>i386用イメージはlowlatency-paeカーネルを利用</li>
+<li>デフォルトのデスクトップ環境としてXFCEを採用</li>
+<li>PulseAudio/JACK間のブリッジがデフォルトで有効</li>
+<li>新しいテーマ、新しいアイコンそして新しいデフォルトフォント</li>
+<li>LightDMとデスクトップの背景を新しい画像に</li>
+<li>ワークフローのドキュメントや新規アプリケーション選択により、よりよいユーザーサポートを提供</li>
+<li>よりよいワークフローサポートのためにメニューを刷新</li>
+<li>改善されたマルチモニター機能のためにARandRを採用</li>
+<li>ice1712チップを用いたオーディオインターフェイス用に、envycontrol24をmudita24に置き換え</li>
+<li>ロングタームサポートリリース（3年間）</li>
+</ul>
+<p>最後になりますが、Ubuntu Studioウェブサイトは現在開発中であり、数週間以内にはリリースされるでしょう。その時までは現在のウェブサイトで我慢してください。</p>
+<h2 id="ubuntu-studioのアプリケーション">Ubuntu Studioのアプリケーション</h2>
+<p>このサイクルでは、私達はユーザータスクに基づいた <a href="../../../../../ubuntu-studio/UbuntuStudio/Workflows/">ワークフロー</a> の開発に注力しました。これによって、コンテンツ制作のためのより完成された、機能的で、堅固なアプリケーションツールチェインをユーザーに提供します。<em>wikiに掲載されているすべてのワークフローが、デフォルトのインストールでは直接サポートされているわけではないということに注意してください。</em></p>
+<p>オーディオ/ビデオ/グラフィック/フォトグラフィックワークフローのための主要なアプリケーション:</p>
+<ul>
+<li>JACK - 低レイテンシーで柔軟なルーティングを行うサウンドサーバー</li>
+<li>Ardour - マルチトラックデジタルオーディオワークステーション</li>
+<li>qtractor - マルチトラックオーディオレコーダー兼シーケンサー</li>
+<li>LADSPA/LV2 - オーディオプラグイン</li>
+<li>OpenShot - 使い勝手のよいビデオエディター</li>
+<li>Blender - 3Dモデラー兼ビデオエディター/コンポーザー</li>
+<li>GIMP - 強力なイメージエディター</li>
+<li>Inkscape - スケーラブルベクターグラフィックスエディター/クリエーター</li>
+<li>Darktable - RAWデジタルフォトグラフエディター</li>
+</ul>
+<p>OpenShot - 使い勝手のよいビデオエディター</p>
+<p>同様に変更された一般的なデスクトップアプリケーション:</p>
+<ul>
+<li>gedit - テキストエディター</li>
+<li>Ristretto - イメージビューワー</li>
+<li>Firefox - インターネットブラウザー</li>
+<li>Transmission - BitTorrentクライアント</li>
+<li>XChat - IRCクライアント</li>
+<li>Audacious - オーディオプレイヤー</li>
+<li>Totem - ムービープレイヤー</li>
+<li>Brasero - ディスクバーナー</li>
+</ul>
+<p>Transmission - BitTorrentクライアント</p>
+<h2 id="共通インフラストラクチャ">共通インフラストラクチャ</h2>
+<ul>
+<li>Ubuntu 11.10までの「管理者」ユーザーは、「admin」Unixグループに所属することでsudo権限を付与されていました。12.04では、「管理者」ユーザーは「sudo」グループによって権限を付与します。これは、Ubuntuをアップストリームの実装やDebianに合わせたものです。互換性を維持するため、12.04では「admin」グループに所属していればsudoによる管理者特権アクセスが可能なままです。</li>
+<li>ハイバネート（suspend to disk）は、デフォルトでは無効になっています。これは、安定性の問題が見つかったことと、非常に遅いこと、そして二種類のサスペンドモードによって混乱が引き起こされるためです。<a href="https://bugs.launchpad.net/bugs/812394">812394</a> も参照してください。ハイバネートを有効にしたい場合、<a href="https://help.ubuntu.com/12.04/ubuntu-help/power-hibernate.html">この手順</a>を用いてください。</li>
+<li>pm-utilsパッケージに、新しく2種類のスクリプトが追加されました。バッテリー駆動時に、USBと、さまざまなPCIデバイスの消費電力を下げるためのものです。多くのデスクトップパッケージがこの挙動を妨害しないようにあわせて改良され、消費電力を低減させています。これにより、バッテリー駆動時間の向上が得られるでしょう。</li>
+<li>すべてのUbuntuシステムにおいて、resolvconfによって/etc/resolv.confが管理されるようになります。より詳細な情報は<a href="http://www.stgraber.org/2012/02/24/dns-in-ubuntu-12-04/">こちら</a>で得られます。</li>
+<li>Backportsリポジトリが、これまでより容易に利用できるようになりました。これを用いることで、新しいバージョンへのアップグレードを簡単に行うことができます。Ubuntu Backportsリポジトリはデフォルトで有効になっています。ただし、Backports由来のパッケージは暗黙ではインストールされません。パッケージ管理ソフトウェアから明示的にBackports由来のソフトウェアを指定する必要があります。一度Backportsに含まれるバージョンを導入すると、以降はBackportsからより新しいバージョンのソフトウェアが自動的に導入されるようになります。</li>
+<li>DVDイメージ。DVDイメージの整理により、おおむね1.5GB程度の容量に縮小されました。DVDに含まれないソフトウェアは、ダウンロードによって入手できます。</li>
+</ul>
+<p>ハイバネート（suspend to disk）は、デフォルトでは無効になっています。これは、安定性の問題が見つかったことと、非常に遅いこと、そして二種類のサスペンドモードによって混乱が引き起こされるためです。<a href="https://bugs.launchpad.net/bugs/812394">812394</a> も参照してください。ハイバネートを有効にしたい場合、<a href="https://help.ubuntu.com/12.04/ubuntu-help/power-hibernate.html">この手順</a>を用いてください。</p>
+<p>すべてのUbuntuシステムにおいて、resolvconfによって/etc/resolv.confが管理されるようになります。より詳細な情報は<a href="http://www.stgraber.org/2012/02/24/dns-in-ubuntu-12-04/">こちら</a>で得られます。</p>
+<h3 id="linux-v3214-kernel">Linux v3.2.14 Kernel</h3>
+<p>Ubuntu 12.04 LTSは、メインラインカーネルv3.0系から、v3.2系に更新されました。リリース時点では3.2.0-23.36カーネルが採用されています。このカーネルはアップストリームの<a href="http://git.kernel.org/?p=linux/kernel/git/stable/linux-stable.git;a=commit;h=23d8c3f8f494c8516c9b4c05529e118e6a485956">v3.2.14 stable Linux kernel</a>をベースにしています。メインラインカーネルv3.0からv3.2の間に、多くの新機能が追加されました。主要な点は次の通りです。</p>
+<ul>
+<li>ext4ファイルシステムが、より大きなブロックサイズをサポートします。</li>
+<li>btrfsファイルシステムに、データの完全性問題を改善するための改良が加わります。</li>
+<li>device mapperに、シンプロビジョニング機能と再帰的スナップショット機能が加わります。</li>
+<li>大きなライトバック負荷が発生した場合のパフォーマンスが改善されます。</li>
+<li>輻輳が生じているネットワークにおけるパフォーマンスが改善されます。</li>
+<li>ext3ファイルシステム上での移動操作が、ファイルシステムバリアを利用したものになります。</li>
+<li>メモリアロケータに改良が加わります。</li>
+<li>VFSのスケーラビリティが強化されます。</li>
+<li>iSCSIの実装が新しいものになります。</li>
+<li>Software RAIDの実装に、バッドブロック対応が追加されます。</li>
+</ul>
+<p>11.10で採用されているUbuntuカーネル3.0.0-12.20からの更新点は、次の通りです。</p>
+<ul>
+<li>アップストリームの<a href="http://git.kernel.org/?p=linux/kernel/git/stable/linux-stable.git;a=commit;h=23d8c3f8f494c8516c9b4c05529e118e6a485956">stable Linux kernel v3.2.14</a>をベースとしています。</li>
+<li><a href="https://lists.ubuntu.com/archives/kernel-team/2011-October/017471.html">amd64環境において、-genericと-serverカーネルフレーバーがマージ</a>され、単一の -generic カーネルフレーバーになりました。これらのカーネル間にはわずかな差がありますが、LTSにおける長期間のサポート負荷から、統合を選択しています。</li>
+<li>サポート対象に、新しい armhf カーネルフレーバーを追加しています。</li>
+<li><a href="https://lists.ubuntu.com/archives/ubuntu-devel/2012-March/034969.html">非SMP PowerPCカーネルフレーバーは削除されました</a>。これまで非SMP PowerPCカーネルフレーバーがサポートしていたハードウェアは、SMP PowerPCカーネルフレーバーによってサポートされます。</li>
+<li><a href="https://wiki.ubuntu.com/Kernel/PowerManagementRC6">SandyBridgeシステムでは、RC6省電力機能がデフォルトで有効になります</a>。RC6はGPUがアイドル状態のときに大きく消費電力を引き下げる技術です（0Wにまで下げられます）。これにより、RC6モードが機能している際は大きく電力を節約できます。アイドル時の消費電力を比較した場合、RC6を利用しないときに比べて、40〜60%の改善が見られました。</li>
+<li><a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018514.html">jack detectionパッチセット</a>を適用しています。これはv3.3系Linuxカーネルからバックポートされたものです。</li>
+<li>アップデートされた<a href="https://wiki.ubuntu.com/AppArmor">AppArmor</a>パッチセットを適用しています。アップストリームに追加された、align調整を含みます。</li>
+<li><a href="http://www.outflux.net/blog/archives/2012/03/22/seccomp-filter-now-in-ubuntu/">seccomp filter機能</a>を追加し、有効にしています。これにより機械的な(BPFによる)パケットフィルタリングにより、システムコールへのアクセスを制限できます。</li>
+<li><a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018520.html">v3.3-rc1カーネル由来の、ARM向けkexecの修正</a>をバックポートしています。</li>
+<li>「<a href="https://wiki.ubuntu.com/KernelTeam/Specs/PreciseKernelConfigReviewPreciseRally">extensive review of Ubuntu kernel configs</a>」で、これまでとの変更点を確認することができるでしょう。</li>
+</ul>
+<p>アップストリームの<a href="http://git.kernel.org/?p=linux/kernel/git/stable/linux-stable.git;a=commit;h=23d8c3f8f494c8516c9b4c05529e118e6a485956">stable Linux kernel v3.2.14</a>をベースとしています。</p>
+<p><a href="https://lists.ubuntu.com/archives/kernel-team/2011-October/017471.html">amd64環境において、-genericと-serverカーネルフレーバーがマージ</a>され、単一の -generic カーネルフレーバーになりました。これらのカーネル間にはわずかな差がありますが、LTSにおける長期間のサポート負荷から、統合を選択しています。</p>
+<p><a href="https://lists.ubuntu.com/archives/ubuntu-devel/2012-March/034969.html">非SMP PowerPCカーネルフレーバーは削除されました</a>。これまで非SMP PowerPCカーネルフレーバーがサポートしていたハードウェアは、SMP PowerPCカーネルフレーバーによってサポートされます。</p>
+<p><a href="https://wiki.ubuntu.com/Kernel/PowerManagementRC6">SandyBridgeシステムでは、RC6省電力機能がデフォルトで有効になります</a>。RC6はGPUがアイドル状態のときに大きく消費電力を引き下げる技術です（0Wにまで下げられます）。これにより、RC6モードが機能している際は大きく電力を節約できます。アイドル時の消費電力を比較した場合、RC6を利用しないときに比べて、40〜60%の改善が見られました。</p>
+<p><a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018514.html">jack detectionパッチセット</a>を適用しています。これはv3.3系Linuxカーネルからバックポートされたものです。</p>
+<p>アップデートされた<a href="https://wiki.ubuntu.com/AppArmor">AppArmor</a>パッチセットを適用しています。アップストリームに追加された、align調整を含みます。</p>
+<p><a href="http://www.outflux.net/blog/archives/2012/03/22/seccomp-filter-now-in-ubuntu/">seccomp filter機能</a>を追加し、有効にしています。これにより機械的な(BPFによる)パケットフィルタリングにより、システムコールへのアクセスを制限できます。</p>
+<p><a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018520.html">v3.3-rc1カーネル由来の、ARM向けkexecの修正</a>をバックポートしています。</p>
+<p>「<a href="https://wiki.ubuntu.com/KernelTeam/Specs/PreciseKernelConfigReviewPreciseRally">extensive review of Ubuntu kernel configs</a>」で、これまでとの変更点を確認することができるでしょう。</p>
+<h3 id="upstart-15">Upstart 1.5</h3>
+<p>Upstartをバージョン1.5に更新しました。より詳細な情報が、<a href="https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes/TechnicalOverviewUpstart">Upstart Technical Overview</a>（未訳）にあります。</p>
+<h3 id="gnu-toolchain">GNU Toolchain</h3>
+<p>Ubuntu 12.04には、デフォルトのtoolchainとして<a href="http://www.gnu.org/software/gcc/">GCC</a> 4.6.3 (Linaro GCC 4.6-2012.02の修正を追加したもの)、binutils 2.22、eglibc 2.15と<a href="https://launchpad.net/gdb-linaro">Linaro gdb</a> 7.4-2012.04が含まれます。</p>
+<p>11.10と比較した場合、toolchainはマイナーバージョンの変更とバグフィックスだけが追加されています。10.04 LTSと比較した場合、GCCのアップデートが含まれます。</p>
+<ul>
+<li>より良い標準をサポートするため、フロントエンド実装が更新されています（次の実装を含みます。Ada 2012、Objective-C 2.0、ISO C++ standardに基づくC++0x（実験的サポート）、Fortran 2003と2008、Go）。</li>
+<li>最適化が強化されました。inter-procedural optimizationsと、link time optimization (LTO)の強化を含みます。</li>
+</ul>
+<p>より詳細な情報は、アップストリームの情報を参照してください(<a href="http://gcc.gnu.org/gcc-4.6/changes.html">GCC-4.6</a>, <a href="http://gcc.gnu.org/gcc-4.6/changes.html">GCC-4.5</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/~checkout~/src/binutils/NEWS?rev=1.104&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">binutils</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/~checkout~/src/gas/NEWS?rev=1.119&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">gas</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/~checkout~/src/ld/NEWS?rev=1.121&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">ld</a>, <a href="http://sourceware.org/gdb/download/ANNOUNCEMENT">gdb</a>)。</p>
+<h3 id="python-toolchain">Python Toolchain</h3>
+<ul>
+<li>Ubuntu 12.04には<a href="http://python.org">Python</a> 2.7.3 と<a href="http://python.org">Python</a> 3.2.3が含まれます。Python 2.6はインストールできなくなりました。</li>
+<li>Python 3系に対するより強力なサポートを提供しています。次のソフトウェアはPython 3系をベースとしています。python-dbus, python-feedparser, germinate, lazr.ui, wadllib, python-defer, python-keyring, python-qt4。これ以外にもPython 3系列に移植されたソフトウェアを含みます。</li>
+</ul>
+<p>Ubuntu 12.04には<a href="http://python.org">Python</a> 2.7.3 と<a href="http://python.org">Python</a> 3.2.3が含まれます。Python 2.6はインストールできなくなりました。</p>
+<h3 id="java-toolchain">Java Toolchain</h3>
+<p>Javaのデフォルトランタイムは、<a href="https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes/ja/CommonInfrastructure">OpenJDK</a> 6b24 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 1.11.1)です。OpenJDK 7u3 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 2.1)を追加パッケージとして導入することもできます。</p>
+<h2 id="概要">概要</h2>
+<p>Ubuntu Studioのインストールを、よりシンプルにする一方で、ディスク設定の選択肢を拡張しました。それぞれの操作の詳細説明を見直し、選択した操作の結果を、より分かりやすく把握できるようにしています。</p>
+<p>Ubuntu Studio DVDから起動されるインストーラーは、インターネットに接続されていれば、既存のUbuntu Studio環境をアップグレードしたり、あるいは再インストールしたりすることができます。</p>
+<h2 id="ダウンロード">ダウンロード</h2>
+<p>Ubuntu Studio 12.04イメージは以下からダウンロードできます:</p>
+<ul>
+<li><a href="http://cdimage.ubuntu.com/ubuntustudio/releases/precise/">http://cdimage.ubuntu.com/ubuntustudio/releases/precise/</a> (<a href="../../../../../ubuntu-studio/UbuntuStudio/">UbuntuStudio</a>)</li>
+</ul>
+<p><a href="http://cdimage.ubuntu.com/ubuntustudio/releases/precise/">http://cdimage.ubuntu.com/ubuntustudio/releases/precise/</a> (<a href="../../../../../ubuntu-studio/UbuntuStudio/">UbuntuStudio</a>)</p>
+<h2 id="システム要件">システム要件</h2>
+<p>Ubuntu Studio 12.04の最低メモリー要求は512MBです。システムがよりよく動作するために、2GBあるいはそれ以上のメモリーを強くおすすめします。その他のハードウェア要求に関しては、リリース後のUbuntu Studioウェブサイトを参照してください。</p>
+<h2 id="アップグレード">アップグレード</h2>
+<h2 id="ubuntu-studio-1110からのアップグレード">Ubuntu Studio 11.10からのアップグレード</h2>
+<p>Ubuntu Studio 11.10からアップグレードするには、Alt+F2を押し下して表示されるコマンドボックスに「update-manager」を入力し、実行してください（「」は除く）。Update Managerが開き、次のメッセージを表示するでしょう:「New distribution release '12.04' is available. Click Upgrade and follow the on-screen instructions」</p>
+<h2 id="ubuntu-studio-1004-ltsからubuntu-studio-1204-ltsにアップグレード">Ubuntu Studio 10.04 LTSからUbuntu Studio 12.04 LTSにアップグレード</h2>
+<p>Ubuntu Studio 10.04 LTSから、デスクトップ環境を含めたくさんの変更が加わっているため、アップグレードをおこなうよりも新規インストールをすることをおすすめします。</p>
+<h2 id="その他のリリースからのアップグレード">その他のリリースからのアップグレード</h2>
+<p>初めに11.10にアップグレードし、そのあとで12.04にアップグレードする必要があります。</p>
+<p>11.10へのアップグレードに関する情報は、 <a href="https://help.ubuntu.com/community/OneiricUpgrades">Ubuntu Oneiric upgrade instructions</a> を参照してください。</p>
+<h1 id="既知の不具合">既知の不具合</h1>
+<h2 id="グラフィックおよびディスプレイ">グラフィックおよびディスプレイ</h2>
+<ul>
+<li>なし</li>
+</ul>
+<h2 id="アプリケーション">アプリケーション</h2>
+<ul>
+<li>なし</li>
+</ul>
+<h2 id="起動とインストールインストール直後の問題">起動とインストール・インストール直後の問題</h2>
+<ul>
+<li>[Dell Studio XPS 1340,Alienware m17x]において、ブート時にite-cirドライバーがロードされたタイミングでカーネルパニックに伴うハングアップが生じます。パッチはアップストリームにすでに送られており、テスト用のカーネルがバグレポートから参照できます。12.04のリリース後、可能な限り早い時期に precise-updates リポジトリに修正したカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/984387">984387</a>)</li>
+<li>「Unibody」を採用したMacbookにおいて、液晶を閉じると画面との干渉でタッチパッド操作が入力されてしまいます。これにより、タッチパッドジェスチャやクリックが誤って生じたり、そのままサスペンドに入ることで、入力ドライバーの状態が期待しない状態に陥る可能性があります。この問題へのワークアラウンドとして、復帰時点で次の操作を行い、カーネルモジュールを一度アンロードし、再度読み込ませてください。 $ sudo rmmod bcm5974 $ sudo modprobe bcm5974注意：これにより、タッチパッドオプションのいくつかの機能が無効になります。たとえば水平スクロールが該当します。これらのオプションは、「マウスとタッチパッド」設定画面を開くことで回復します。この問題には、リリース後のアップデートで対処予定です。 (<a href="https://bugs.launchpad.net/bugs/968845">968845</a>)</li>
+</ul>
+<p>[Dell Studio XPS 1340,Alienware m17x]において、ブート時にite-cirドライバーがロードされたタイミングでカーネルパニックに伴うハングアップが生じます。パッチはアップストリームにすでに送られており、テスト用のカーネルがバグレポートから参照できます。12.04のリリース後、可能な限り早い時期に precise-updates リポジトリに修正したカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/984387">984387</a>)</p>
+<pre><code>$ sudo rmmod bcm5974
+
+$ sudo modprobe bcm5974
+</code></pre>
+<p>注意：これにより、タッチパッドオプションのいくつかの機能が無効になります。たとえば水平スクロールが該当します。これらのオプションは、「マウスとタッチパッド」設定画面を開くことで回復します。この問題には、リリース後のアップデートで対処予定です。 (<a href="https://bugs.launchpad.net/bugs/968845">968845</a>)</p>
+<ul>
+<li>いくつかのケースで、Windowsユーザーアカウントのインポートが失敗することがあります。 (<a href="https://bugs.launchpad.net/bugs/987902">987902</a>)</li>
+<li>Wubi (Windows向けUbuntuインストーラー) は、Ubuntu Desktop/DVDには含まれなくなり、かわりに単体でダウンロードして利用するようになりました。</li>
+</ul>
+<p>いくつかのケースで、Windowsユーザーアカウントのインポートが失敗することがあります。 (<a href="https://bugs.launchpad.net/bugs/987902">987902</a>)</p>
+<h2 id="アップグレード-1">アップグレード</h2>
+<ul>
+<li>aptitudeは64bit環境では、/etc/dpkg/dpkg.cfg.d/multiarch でMultiarch機能を無効にしないと動作しません。 (<a href="https://bugs.launchpad.net/bugs/831768">831768</a>)</li>
+<li>amd64アーキテクチャのUbuntu 11.10環境でi386パッケージを導入していた場合、アップグレードの前に oneiric-updates リポジトリから更新された apt と dpkg パッケージを導入しておくことを強く推奨します。これらのパッケージは、multiarch環境で発生するさまざまな問題を解決します。 (<a href="https://bugs.launchpad.net/bugs/850264">850264</a>, <a href="https://bugs.launchpad.net/bugs/902603">902603</a>)</li>
+<li>いくつかのケースで、update-managerがハングアップしているようにしか見えないことがあります。こうした場合、ウインドウ下部の「広げる」ボタンをクリックして端末表示を展開し、端末上で表示されているdebconfへの応答を行なってください。 (<a href="https://bugs.launchpad.net/bugs/979661">979661</a>)</li>
+<li>Alternete CDやServer CDをパッケージリポジトリとして用いた場合、Ubuntu 10.04 LTSから12.04 LTSへのアップグレードに失敗します。Ubuntu 10.04 LTSのユーザーは、7月に予定されている12.04.1 LTSポイントリリースまでアップグレードを待つことをおすすめします。 (<a href="https://bugs.launchpad.net/bugs/988941">988941</a>)</li>
+</ul>
+<p>aptitudeは64bit環境では、/etc/dpkg/dpkg.cfg.d/multiarch でMultiarch機能を無効にしないと動作しません。 (<a href="https://bugs.launchpad.net/bugs/831768">831768</a>)</p>
+<p>amd64アーキテクチャのUbuntu 11.10環境でi386パッケージを導入していた場合、アップグレードの前に oneiric-updates リポジトリから更新された apt と dpkg パッケージを導入しておくことを強く推奨します。これらのパッケージは、multiarch環境で発生するさまざまな問題を解決します。 (<a href="https://bugs.launchpad.net/bugs/850264">850264</a>, <a href="https://bugs.launchpad.net/bugs/902603">902603</a>)</p>
+<p>いくつかのケースで、update-managerがハングアップしているようにしか見えないことがあります。こうした場合、ウインドウ下部の「広げる」ボタンをクリックして端末表示を展開し、端末上で表示されているdebconfへの応答を行なってください。 (<a href="https://bugs.launchpad.net/bugs/979661">979661</a>)</p>
+<p>Alternete CDやServer CDをパッケージリポジトリとして用いた場合、Ubuntu 10.04 LTSから12.04 LTSへのアップグレードに失敗します。Ubuntu 10.04 LTSのユーザーは、7月に予定されている12.04.1 LTSポイントリリースまでアップグレードを待つことをおすすめします。 (<a href="https://bugs.launchpad.net/bugs/988941">988941</a>)</p>
+<h3 id="12042の追加事項日本語訳版独自の項目">12.04.2の追加事項/日本語訳版独自の項目</h3>
+<ul>
+<li>仮想化環境でUbuntuを利用している場合（特に仮想化ソフトウェアが提供するアクセラレーション機能を持った追加ドライバを導入している場合）、アップグレードを行う前に[<a href="https://lists.ubuntu.com/archives/ubuntu-jp/2013-March/004317.html">https://lists.ubuntu.com/archives/ubuntu-jp/2013-March/004317.html</a> メーリングリストで報告された現象]を確認し、問題が起きても対処できるようにしてください。なおこの現象は、未確認ではありますが12.04.2以前の12.04系列でも類似した現象が発生した報告があり、12.04.2以前の12.04でも発生する可能性があります。</li>
+</ul>
+<p>仮想化環境でUbuntuを利用している場合（特に仮想化ソフトウェアが提供するアクセラレーション機能を持った追加ドライバを導入している場合）、アップグレードを行う前に[<a href="https://lists.ubuntu.com/archives/ubuntu-jp/2013-March/004317.html">https://lists.ubuntu.com/archives/ubuntu-jp/2013-March/004317.html</a> メーリングリストで報告された現象]を確認し、問題が起きても対処できるようにしてください。なおこの現象は、未確認ではありますが12.04.2以前の12.04系列でも類似した現象が発生した報告があり、12.04.2以前の12.04でも発生する可能性があります。</p>
+<h2 id="kernel">Kernel</h2>
+<ul>
+<li>ARM omapイメージにおいて、Beagle XM boardのネットワークサポートが機能していません。(<a href="https://bugs.launchpad.net/bugs/838200">838200</a>)</li>
+<li>[Dell Studio XPS 1340,Alienware m17x]において、ブート時にite-cirドライバーがロードされたタイミングでカーネルパニックに伴うハングアップが生じます。パッチはアップストリームにすでに送られており、テスト用のカーネルがバグレポートから参照できます。12.04のリリース後、可能な限り早い時期に precise-updates リポジトリに修正したカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/984387">984387</a>)</li>
+<li>Asus製ノートPC K53Uに搭載された、Sentelic touchpadが機能しません。パッチはバックポート済みで、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。(<a href="https://bugs.launchpad.net/bugs/969334">969334</a>)</li>
+<li>Broadcom製bluetoothデバイスBCM20702A0（[0489:e042]）に対応していません。パッチはアップストリームにすでに送られており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。(<a href="https://bugs.launchpad.net/bugs/980965">980965</a>)</li>
+<li>comediドライバーにバッファオーバーフロー問題が含まれます。パッチはすでにアップストリームからバックポートされており、テストカーネルがバグレポートから参照できます。12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/981234">981234</a>)</li>
+<li>Intel製 gma 4500mhd ドライバーを利用している環境では、外付けモニターに正しく画像が表示されません。パッチはすでにアップストリームからバックポートされており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/796030">796030</a>)</li>
+<li>12.04上でNFSクライアントを利用している場合、「Kernel Oops - BUG: unable to handle kernel paging request; RIP: nfs_have_delegation+0x9/0x40 [nfs].」が生じることがあります。テスト用のカーネルがバグレポートから参照できます。パッチはすでにアップストリームからバックポートされており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/974664">974664</a>)</li>
+<li>アップストリームのv3.2.15とv3.2.16のパッチは、最初のカーネルパッケージのSRUには間に合わないため、precise-proposed リポジトリから提供する予定です。これらは、12.04のリリースから約3週間のちに precise-updates リポジトリからアップデートできるようになるでしょう。 (<a href="https://bugs.launchpad.net/bugs/981162">981162</a>, <a href="https://bugs.launchpad.net/bugs/987337">987337</a>)</li>
+<li>hid-logitech-djドライバーがインストーラーに含まれていません。すでにd-iのinput-modules udebに追加されたので、12.04.1のポイントリリースではインストーラーに含まれる予定です。 (<a href="https://bugs.launchpad.net/bugs/975198">975198</a>)</li>
+<li>rtl8187ドライバーがインストーラーに含まれていません。すでにd-iのnic-usb-modules udebに追加されたので、12.04.1のポイントリリースではインストーラーに含まれる予定です。 (<a href="https://bugs.launchpad.net/bugs/971719">971719</a>)</li>
+<li>eGalaxisのタッチスクリーンドライバーが動作しません。パッチはすでにアップストリームからバックポートされており、テストカーネルがバグレポートから参照できます。12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/913164">913164</a>)</li>
+<li>PowerPC上のATI/radeonフレームバッファはモジュールとして提供されるのみで、カーネルには埋め込まれていません。このため、コマンドプロンプトの起動時にttyコンソールが表示できなかったり、サスペンドに失敗したりします。これらのモジュールを埋め込むためのパッチはすでに適用済みで、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/949288">949288</a>)</li>
+<li>ATI Radeon 9200グラフィックスカードを使っているシステムの場合、起動すると黒画面になってしまいます。ブートローダーで、カーネルのコマンドラインに「nomodeset」を追加することで回避可能です。 (<a href="https://bugs.launchpad.net/bugs/725580">725580</a>)</li>
+<li>Fujitsu Siemens Amilo M 7400とMaxdata 7000DXのRF killスイッチは無線機能をうまく無効化できず、カーネルパニックを引き起こします。カーネルコマンドラインに「noexec=off」を追加することで回避可能です。 (<a href="https://bugs.launchpad.net/bugs/979253">979253</a>)</li>
+<li>Beagle XMシステムは1GHzで動作可能であっても、800MHzで初期化されてしまうために、パフォーマンスが低下します。 (<a href="https://bugs.launchpad.net/bugs/771537">771537</a>)</li>
+<li>一部のEFIシステムでは、EFIでの起動に失敗します。その場合は、BIOSモードを使用してください。 (<a href="https://bugs.launchpad.net/bugs/721576">721576</a>)</li>
+</ul>
+<p>ARM omapイメージにおいて、Beagle XM boardのネットワークサポートが機能していません。(<a href="https://bugs.launchpad.net/bugs/838200">838200</a>)</p>
+<p>[Dell Studio XPS 1340,Alienware m17x]において、ブート時にite-cirドライバーがロードされたタイミングでカーネルパニックに伴うハングアップが生じます。パッチはアップストリームにすでに送られており、テスト用のカーネルがバグレポートから参照できます。12.04のリリース後、可能な限り早い時期に precise-updates リポジトリに修正したカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/984387">984387</a>)</p>
+<p>Asus製ノートPC K53Uに搭載された、Sentelic touchpadが機能しません。パッチはバックポート済みで、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。(<a href="https://bugs.launchpad.net/bugs/969334">969334</a>)</p>
+<p>Broadcom製bluetoothデバイスBCM20702A0（[0489:e042]）に対応していません。パッチはアップストリームにすでに送られており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。(<a href="https://bugs.launchpad.net/bugs/980965">980965</a>)</p>
+<p>comediドライバーにバッファオーバーフロー問題が含まれます。パッチはすでにアップストリームからバックポートされており、テストカーネルがバグレポートから参照できます。12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/981234">981234</a>)</p>
+<p>Intel製 gma 4500mhd ドライバーを利用している環境では、外付けモニターに正しく画像が表示されません。パッチはすでにアップストリームからバックポートされており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/796030">796030</a>)</p>
+<p>12.04上でNFSクライアントを利用している場合、「Kernel Oops - BUG: unable to handle kernel paging request; RIP: nfs_have_delegation+0x9/0x40 [nfs].」が生じることがあります。テスト用のカーネルがバグレポートから参照できます。パッチはすでにアップストリームからバックポートされており、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/974664">974664</a>)</p>
+<p>アップストリームのv3.2.15とv3.2.16のパッチは、最初のカーネルパッケージのSRUには間に合わないため、precise-proposed リポジトリから提供する予定です。これらは、12.04のリリースから約3週間のちに precise-updates リポジトリからアップデートできるようになるでしょう。 (<a href="https://bugs.launchpad.net/bugs/981162">981162</a>, <a href="https://bugs.launchpad.net/bugs/987337">987337</a>)</p>
+<p>hid-logitech-djドライバーがインストーラーに含まれていません。すでにd-iのinput-modules udebに追加されたので、12.04.1のポイントリリースではインストーラーに含まれる予定です。 (<a href="https://bugs.launchpad.net/bugs/975198">975198</a>)</p>
+<p>rtl8187ドライバーがインストーラーに含まれていません。すでにd-iのnic-usb-modules udebに追加されたので、12.04.1のポイントリリースではインストーラーに含まれる予定です。 (<a href="https://bugs.launchpad.net/bugs/971719">971719</a>)</p>
+<p>eGalaxisのタッチスクリーンドライバーが動作しません。パッチはすでにアップストリームからバックポートされており、テストカーネルがバグレポートから参照できます。12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/913164">913164</a>)</p>
+<p>PowerPC上のATI/radeonフレームバッファはモジュールとして提供されるのみで、カーネルには埋め込まれていません。このため、コマンドプロンプトの起動時にttyコンソールが表示できなかったり、サスペンドに失敗したりします。これらのモジュールを埋め込むためのパッチはすでに適用済みで、12.04のリリース後、できるだけ早い時期に precise-updates リポジトリにアップデートされたカーネルを提供する予定です。 (<a href="https://bugs.launchpad.net/bugs/949288">949288</a>)</p>
+<p>ATI Radeon 9200グラフィックスカードを使っているシステムの場合、起動すると黒画面になってしまいます。ブートローダーで、カーネルのコマンドラインに「nomodeset」を追加することで回避可能です。 (<a href="https://bugs.launchpad.net/bugs/725580">725580</a>)</p>
+<p>Fujitsu Siemens Amilo M 7400とMaxdata 7000DXのRF killスイッチは無線機能をうまく無効化できず、カーネルパニックを引き起こします。カーネルコマンドラインに「noexec=off」を追加することで回避可能です。 (<a href="https://bugs.launchpad.net/bugs/979253">979253</a>)</p>
+<p>Beagle XMシステムは1GHzで動作可能であっても、800MHzで初期化されてしまうために、パフォーマンスが低下します。 (<a href="https://bugs.launchpad.net/bugs/771537">771537</a>)</p>
+<p>一部のEFIシステムでは、EFIでの起動に失敗します。その場合は、BIOSモードを使用してください。 (<a href="https://bugs.launchpad.net/bugs/721576">721576</a>)</p>
+<h2 id="サポート">サポート</h2>
+<ul>
+<li>Ubuntu Studio 12.04 LTSは3年間サポートされるロングタームサポートリリースです。</li>
+<li>Ubuntu Studioのためのセキュリティーとバグ修正のアップデートが、Ubuntu Studioチームとコミュニティーによって提供されます。</li>
+<li>「ポイントリリース」が、Ubuntuと同じタイミングで提供されます。この際にインストール用メディアも更新されます。</li>
+<li>メールでのサポートは <a href="https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users">Ubuntu Studio Users Mailing List</a> を参照してください。</li>
+<li>IRCでのサポートはfreenodeネットワークの#ubuntustudioチャンネルにあります。</li>
+</ul>
+<p>メールでのサポートは <a href="https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users">Ubuntu Studio Users Mailing List</a> を参照してください。</p>
+<p>PrecisePangolin/ReleaseNotes/ja/UbuntuStudio (last edited 2012-04-29 04:21:42 by <a href="https://launchpad.net/~cosmos-door">cosmos-door</a>)</p>
+</div><!-- .entry-content -->
+</article><!-- #post-5929 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget widget_block" id="block-2">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<a href="https://x.com/ubuntustudio">X</a> ·  <a href="https://mastodon.art/ubuntustudio">Mastodon</a>  · <a href="https://bsky.app/profile/ubuntustudio.org">Bluesky</a>
+</div>
+</div>
+</section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2026 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>
+<!--
+	generated in 0.215 seconds
+	60515 bytes batcached for 300 seconds
+-->

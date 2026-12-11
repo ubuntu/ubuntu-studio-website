@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>UbuntuStudio/AudioWorkflowExamples - Ubuntu Wiki – Ubuntu Studio</title>
+
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify{text-align:justify;}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<link href="../../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-d638fee3bb862cc214877a9300440647" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+
+</style>
+<link href="../../../../../assets/archive/bundle-7d44f21690.css" id="all-css-726adca2a557b8ac50697f7a6c62e85f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+
+
+<link href="../../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+
+<!-- Jetpack Open Graph Tags -->
+
+
+
+
+<meta content="2026-05-13T23:57:44+00:00" property="article:published_time"/>
+<meta content="2026-05-13T23:57:44+00:00" property="article:modified_time"/>
+
+
+
+
+
+
+
+
+
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+
+</style>
+<link href="../../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../../assets/mirror.js"></script></head>
+<body class="wp-singular page-template page-template-page-full-width page-template-page-full-width-php page page-id-5929 page-parent wp-custom-logo wp-theme-ubuntustudio-websitewp_ubuntustudio">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9536 nav-item" id="menu-item-9536" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../tour/" title="Tour">Tour</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-9481 nav-item" id="menu-item-9481" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-9481" title="Use Cases">Use Cases</a>
+<ul aria-labelledby="menu-item-dropdown-9481" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9480 nav-item" id="menu-item-9480" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-audio-engineers/" title="Audio Engineers">Audio Engineers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9477 nav-item" id="menu-item-9477" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-musicians/" title="Musicians">Musicians</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9474 nav-item" id="menu-item-9474" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-recording-studios/" title="Recording Studios">Recording Studios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9473 nav-item" id="menu-item-9473" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-video-production/" title="Video Production">Video Production</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476 nav-item" id="menu-item-9476" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-photographers/" title="Photographers">Photographers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9479 nav-item" id="menu-item-9479" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-graphic-artists/" title="Graphic Artists">Graphic Artists</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475 nav-item" id="menu-item-9475" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-publishers/" title="Publishers">Publishers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478 nav-item" id="menu-item-9478" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-houses-of-worship/" title="Houses of Worship">Houses of Worship</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children dropdown active menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9281 nav-item" id="menu-item-9281" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5929 current_page_item active menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">wiki</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-12" id="primary">
+<main class="site-main" id="main">
+<article class="post-5929 page type-page status-publish hentry" id="archived-document">
+<header class="entry-header"><h1 class="entry-title" id="ubuntustudioaudioworkflowexamples---ubuntu-wiki">UbuntuStudio/AudioWorkflowExamples - Ubuntu Wiki</h1>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p>Source: https://wiki.ubuntu.com/UbuntuStudio/AudioWorkflowExamples</p>
+<h2 id="audioworkflowexamples"><a href="./">AudioWorkflowExamples</a></h2>
+<p><a href="../../../../../help/">UbuntuStudio</a></p>
+<p><a href="../">/UbuntuStudio</a></p>
+<p><a href="../../../../../help/content/community/UbuntuStudio--Community/">UbuntuStudio/Community</a>
+<strong><a href="../">Home</a></strong></p>
+<p><strong><a href="../../ubuntustudio/testing/">Testing</a></strong></p>
+<p><strong><a href="../../ubuntustudio/publicrelationsdocumentation/">PR &amp; Support</a></strong></p>
+<p><strong><a href="../../ubuntustudio/artwork/">Artwork</a></strong></p>
+<p><strong><a href="../../ubuntustudio/development/">Packaging/Development</a></strong></p>
+<p><strong><a href="../Documentation/">Documentation</a></strong></p>
+<p><strong><a href="../../ubuntustudio/organization/">Organization</a></strong>
+<strong>-- Workflow Side Bar -- (<a href="../Navigation/WorkflowSideBar/">edit</a>)</strong> <strong><a href="../Workflows/">Workflows</a></strong> - <a href="../Workflows/Audio/">Audio</a> - <a href="../Workflows/Graphics/">Graphics</a> - <a href="../Workflows/Video/">Video</a> - <a href="../Workflows/Photography/">Photography</a> - <a href="../Workflows/Publishing/">Publishing</a> <a href="../PackageListSaucy/">Package List Saucy</a> (with categorization) <a href="../WorkflowCategories/">Workflow Categories</a> <a href="../FreedesktopCategories/">Freedesktop Categories</a></p>
+<h1 id="audio-tasks">Audio Tasks</h1>
+<h2 id="recording-and-editing">Recording and Editing</h2>
+<h3 id="simple-recording-of-concert-conversation-etc">Simple recording of concert, conversation etc</h3>
+<p>Explanation - Simple recording of incoming signals (analog or digital) down to disk. Typical application would be recording of a concert. No low-latency is needed here, so Jack might be overkill (unless a FW card is used).</p>
+<p>Applications Used - Audacity or GNOME Sound Recorder (as an alternative, qarecord?)</p>
+<p>Workflow (Audacity)</p>
+<ul>
+<li>start Audacity</li>
+<li>setup Audacity to use the right inputs and the right filename</li>
+<li>click "record"</li>
+</ul>
+<p>Workflow (GNOME Sound Recorder)</p>
+<ul>
+<li>start GNOME Sound Recorder</li>
+<li>select desired Record As quality and file type from drop-down</li>
+<li>select File, Open Volume Control to set correct Hardware and Input settings</li>
+<li>select Control, Record</li>
+<li>select File, Save</li>
+</ul>
+<h3 id="recording-live-instruments-with-software-drum-machine">Recording Live Instruments with Software Drum Machine</h3>
+<p>Explanation - Typically this workflow would be used to record common instruments such as electric guitars, basses, and vocals with drum accompaniment provided by Hydrogen.</p>
+<p>Requirements - All instruments would require a way to bring their signal to line level (e.g. effects pedal for guitar, pre-amp for vocals) and any effects would need to be provided by dedicated hardware (e.g. effects pedal) for this example.</p>
+<p>Applications Used - JACK, qjackctl, Ardour, Hydrogen</p>
+<p>Workflow</p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Ardour</li>
+<li>start Hydrogen</li>
+<li>using qjackctl route line level signal from computer input to Ardour</li>
+<li>using qjackctl route Hydrogen drums to Ardour</li>
+<li>record live instrument and Hydrogen with Ardour</li>
+</ul>
+<p>Further Information - <a href="http://www.ardour.org">http://www.ardour.org</a> <a href="http://www.hydrogen-music.org">http://www.hydrogen-music.org</a></p>
+<h3 id="record-live-instruments-with-effects">Record Live Instruments with Effects</h3>
+<p>Explanation - Users can record live instruments with effects. There are several possible workflows.</p>
+<p>Requirements - All instruments would require a way to bring their signal to line level (e.g. effects pedal for guitar, pre-amp for vocals) and any effects would need to be provided by dedicated hardware (e.g. effects pedal) for this example.</p>
+<p>Applications Used - JACK, qjackctl, Ardour, Rakarrack, Guitarix, LADSPA, LV2, CALF, CALF plugin rack, <a href="https://wiki.ubuntu.com/JackRack">JackRack</a>, LV2rack</p>
+<p>Workflow <strong>Workflow #1 - plugins in Ardour</strong></p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Ardour</li>
+<li>using qjackctl route line level signal from computer input to Ardour</li>
+<li>add LADSPA/LV2 effect in the mixer pre-channel or post-channel plugin regions in Ardour</li>
+<li>record live instrument with applied effects in Ardour</li>
+</ul>
+<p><strong>Workflow #2 - plugins in JackRack/LV2Rack/CALF plugin rack</strong></p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Ardour</li>
+<li>start <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack</li>
+<li>using qjackctl route line level signal from computer input to <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack</li>
+<li>using qjackctl route signal from <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack to Ardour</li>
+<li>record live instrument with applied effects in Ardour</li>
+</ul>
+<p>start <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack</p>
+<p>using qjackctl route line level signal from computer input to <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack</p>
+<p>using qjackctl route signal from <a href="https://wiki.ubuntu.com/JackRack">JackRack</a> or LV2rack or CALF plugin rack to Ardour</p>
+<h3 id="mix-a-song">Mix a Song</h3>
+<p>Explanation - Users can prepare a song mix by adjusting levels, panning, and adding effects before exporting the song with this workflow.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - JACK, qjackctl, Ardour, Rakarrack, Guitarix, LADSPA, LV2, CALF, <a href="https://wiki.ubuntu.com/JackRack">JackRack</a>, LV2rack</p>
+<p>Workflow</p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Ardour</li>
+<li>load song to be mixed in Ardour</li>
+<li>open mixer in Ardour</li>
+<li>adjust stereo panning and levels while song is playing back (automation is available for both)</li>
+<li>effects can be added into Ardour's mixer pre-channel or post-channel effects region</li>
+<li>effects can be added by routing out of Ardour to <a href="https://wiki.ubuntu.com/JackRack">JackRack</a>, LV2rack or CALF plugin rack and back into Ardour</li>
+<li>export song as stereo file</li>
+</ul>
+<p>effects can be added by routing out of Ardour to <a href="https://wiki.ubuntu.com/JackRack">JackRack</a>, LV2rack or CALF plugin rack and back into Ardour</p>
+<h3 id="master-a-album">Master a Album</h3>
+<p>Explanation - Users can master an album using EQ, limiters, compression and adjusting levels with this workflow.</p>
+<p>Requirements - CD burner</p>
+<p>Applications Used - JACK, qjackctl, Ardour, JAMin, GCDMaster</p>
+<p>Workflow</p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Ardour</li>
+<li>start JAMin</li>
+<li>create a new project in Ardour</li>
+<li>load pre-mixed songs (separate songs should go sequentially on different tracks)</li>
+<li>route Ardour out to JAMin and back into Ardour</li>
+<li>play all songs through Ardour and JAMin adjusting EQ, limiting, and compression as necessary on a per song basis</li>
+<li>levels can also be adjusted for an inter-song consistency on a per song basis</li>
+<li>create two "final master" tracks in Ardour</li>
+<li>play all songs through JAMin and record on "final master" tracks</li>
+<li>add CD markers</li>
+<li>export "final master" tracks to stereo file with CD markers</li>
+<li>start GCDMaster</li>
+<li>load "final master" export stereo file</li>
+<li>burn CD master</li>
+</ul>
+<h2 id="song-creation--synthesis">Song Creation &amp; Synthesis</h2>
+<h3 id="create-a-song-with-hydrogen-drums">Create a Song with Hydrogen Drums</h3>
+<p>Explanation - Users can program drums for a song with this workflow. This might be a subset of recording live instruments with hydrogen drums.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - JACK, qjackctl, Hydrogen</p>
+<p>Workflow</p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start Hydrogen (Hydrogen L/R outputs should automatically connect to system outs)</li>
+<li>select preferred drum kit using drumkit manager</li>
+<li>create first drum pattern in drum pattern editor</li>
+<li>create additional drum patterns as necessary</li>
+<li>create song structure in song editor by selecting drum patterns in the song editor matrix</li>
+</ul>
+<h3 id="sequencing-music-using-midi">Sequencing music using MIDI</h3>
+<p>Explanation - This workflow is used to produce music using MIDI sequencing, using either software synths, or external MIDI hardware. MIDI sequencing is used in a wide range of music styles.</p>
+<p>Requirements - For a software-only setup, the only requirement is a JACK-compatible sound card. With external MIDI equipment, a compatible MIDI interface is required, unless using USB-based MIDI equipment. MIDI input devices, such as keyboards, are not required, but may be very useful for recording MIDI parts live.</p>
+<p>Applications Used - JACK, qjackctl, Qtractor, Ardour (optional), software synths (ie: FluidSynth/Qsynth, <a href="https://wiki.ubuntu.com/LinuxSampler">LinuxSampler</a>, XSynth, <a href="https://wiki.ubuntu.com/WhySynth">WhySynth</a>, PHASEX, ZynAddSubFX/Yoshimi, Specimen, Hydrogen)</p>
+<p>Workflow</p>
+<ul>
+<li>start JACK with qjackctl</li>
+<li>start any external JACK synths used</li>
+<li>start Qtractor</li>
+<li>if using an external MIDI input device, connect it to Qtractor's MIDI input using either Qtractor's internal UI, or qjackctl</li>
+<li>within Qtractor, create MIDI buses for any external synths (JACK or harware MIDI) used, and connect each to the relevant synth</li>
+<li>within Qtractor, create new MIDI tracks and either set their outputs to your various MIDI buses, or add DSSI instrument plugins to them</li>
+<li>record/create/edit MIDI parts, using external MIDI input device and the Qtractor piano-roll editor</li>
+<li>(optionally) bounce the completed parts in to an Ardour session for mixing</li>
+</ul>
+<h2 id="audio-programming--notation">Audio Programming &amp; Notation</h2>
+<h3 id="notating-a-simple-composition">Notating a Simple Composition</h3>
+<p>Explanation - Users can write notes onto virtual paper (then print them to real paper) to have musicians play their work. This workflow is best suited to simple or traditional compositions.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - MScore</p>
+<p>Workflow</p>
+<ul>
+<li>Open MScore</li>
+<li>Select New Score</li>
+<li>Fill in all info needed</li>
+<li>Begin Writing Music</li>
+<li>Save often</li>
+<li>Print when finished</li>
+</ul>
+<p>Further Information - <a href="http://musescore.org/">http://musescore.org/</a></p>
+<h3 id="notating-a-complex-composition">Notating a Complex Composition</h3>
+<p>Explanation - Users can write notes onto virtual paper (then print them to real paper) to have musicians play their work. This workflow is best suited to complex or contemporary compositions.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - Lilypond, Frescobaldi</p>
+<p>Workflow</p>
+<ul>
+<li>Open Frescobaldi</li>
+<li>Write Lilypond code into the editor pane, checking its layout in the presentation pane</li>
+<li>Save often</li>
+<li>When finished, export the song to PDF for printing</li>
+</ul>
+<p>Further Information - <a href="http://frescobaldi.org/">http://frescobaldi.org/</a> <a href="http://lilypond.org">http://lilypond.org</a></p>
+<h3 id="coding-and-live-use-of-pure-data-for-audio">Coding and Live use of Pure Data for Audio</h3>
+<p>NOTE:** Pd is a very powerful application, it allows to accomplish very different tasks, from realtime audio to realtime video interactivity, from OSC communication to physical computing interactivity. Whit this in mind, it is very difficult to create a Workflow that can really exemplify Pd capabilities. User "research" is advised :D**</p>
+<p>Explanation - Pure Data (also known as Pd) is a graphical programming environment for audio and graphics processing. Pd's audio functions are built-in whereas its graphical computations require separate packages such as gem (Graphics Environment for Multimedia) or pd-pdp (Pd Packet). With Pd you can create you own effect, arpeggiator, algorithm music, interface with hardware like arduino, use OSC and MIDI or even TCP/IP as communications interface. Pd its a powerful tool for everyone wanting to "dig" into the ins and outs of digital audio. Video example: <a href="http://www.youtube.com/watch?v=Pq0vSBT-fbc">http://www.youtube.com/watch?v=Pq0vSBT-fbc</a></p>
+<p>Requirements -</p>
+<ul>
+<li>Depending on what you want to do, you will need a powerful set of hardware if you want to do live effects in concert if you use intensive CPU on Pd. It can run on any machine "almost".</li>
+<li>Pd can run in RT, so a RT enabled kernel is very desirable!!!!</li>
+<li>A good Audio interface / sound card is also recommended.</li>
+</ul>
+<p>Applications Used -</p>
+<ul>
+<li>Pd aka Pure Data (or Pd Extended from puredata.info);</li>
+<li>JACK (not mandatory, but preferred);</li>
+<li>QJackctl/patchage or another JACK GUI settings software.</li>
+</ul>
+<p>Workflow -</p>
+<ul>
+<li>Open Qjackctl or another GUI tool and start JACK(Configure jack before start if needed);</li>
+<li>Start Pd either from the aplications menu or from the command line;</li>
+<li>Open the audio an MIDI setup patch on Pd's "media" menu, test sound, if not working, configure MIDI or Audio acording to the audio Driver you are using (it should be either ALSA or JACK, MIDI should be ALSA)</li>
+<li>Open a new Canvas and start placing objects and connect them acordingly.</li>
+<li>If you are making or using an Audio processing Patch you need to enable the DSP engine before on the main Pd window;</li>
+<li>Enjoy and be creative.</li>
+</ul>
+<p>Further Information - <a href="http://puredata.info">http://puredata.info</a></p>
+<h3 id="experimental-synthesis-composition">Experimental Synthesis Composition</h3>
+<p>Explanation - Users can work on both low level and experimental models of synthesis in both live and pre-composed forms.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - CSound, jack (optional), celia (optional)</p>
+<p>Workflow</p>
+<ul>
+<li>Start Jack</li>
+<li>Open text editor (or celia, an editor designed specifically for CSound)</li>
+<li>Write CSound score and orchestra files</li>
+<li>Execute code</li>
+</ul>
+<p>Further Information - <a href="http://www.csounds.org">http://www.csounds.org</a></p>
+<h3 id="live-coding">Live Coding</h3>
+<p>Explanation - Users can perform live by writing and running code on the fly.</p>
+<p>Requirements - A modern processor.</p>
+<p>Applications Used - ChucK, Jack (optional)</p>
+<p>Workflow</p>
+<ul>
+<li>Optionally (but recommended) practice, practice, practice</li>
+<li>Optionally (but recommended) show your screen to the audience by way of projector</li>
+<li>Start Jack (optional)</li>
+<li>Open two terminals</li>
+<li>Start ChucK looping in one terminal</li>
+<li>Edit code and chuck it to the currently running VM in the other terminal</li>
+</ul>
+<p>Further Information - <a href="http://chuck.cs.princeton.edu/">http://chuck.cs.princeton.edu/</a></p>
+<h2 id="professional-playback">Professional Playback</h2>
+<h3 id="dj-a-set-with-a-software-only-setup">DJ a set with a Software-Only setup</h3>
+<p>Explanation - Users can DJ a professional mixed set using their computer and a collection of digital music files (or CDs if their computer has an optical drive).</p>
+<p>Requirements - A music collection</p>
+<p>Applications Used - Mixxx, Jack (optional)</p>
+<p>Workflow</p>
+<ul>
+<li>Optionally start Jack</li>
+<li>Open Mixxx</li>
+<li>Start deck 1 playing</li>
+<li>Mix deck 2's song in and deck 1's song out</li>
+<li>Repeat last step, swapping deck order each time</li>
+</ul>
+<p>More Information - <a href="http://mixxx.org">http://mixxx.org</a></p>
+<h3 id="dj-with-turntables-or-cddjs-linked-to-a-digital-music-library">DJ with Turntables or CDDJs linked to a digital music library</h3>
+<p>Explanation - Users can use their turntables or CDDJs with special timecoded vinyl or CDs to control playback of their digital music collection.</p>
+<p>Requirements - At least a 4-in &amp; 4-out soundcard, timecoded vinyl that works with xwax (check their website for more info), phono preamps to bring your turntables up to line-level before the soundcard (not needed for CDDJ setup)</p>
+<p>Applications Used - Xwax, Jack (optional)</p>
+<p>Workflow</p>
+<ul>
+<li>start Jack (optional)</li>
+<li>start xwax with proper parameters (read the xwax website for full explanation before starting)</li>
+<li>connect the inputs and outputs of xwax to the ins/outs of your soundcard via jack</li>
+<li>check that the timecodes are working for all of your turntables/CDDJs</li>
+<li>begin mixing</li>
+</ul>
+<p>Further Information - <a href="http://www.xwax.co.uk">http://www.xwax.co.uk</a></p>
+<h3 id="run-a-professional-radio-station">Run a professional radio station</h3>
+<p>Explanation - Users can run an entire professional broadcast on their computer.</p>
+<p>Requirements - N/A</p>
+<p>Applications Used - Rivendell (needs packaging)</p>
+<p>Worflow</p>
+<ul>
+<li>Research Rivendell to fully understand what the program is/does</li>
+<li>If it fits for you, try the Ubuntu Rivendell Live CD at <a href="http://rivendell.tryphon.org/wiki/Ubuntu_Live_Demo_and_Installer_CD">http://rivendell.tryphon.org/wiki/Ubuntu_Live_Demo_and_Installer_CD</a></li>
+<li>Install &amp; Run Rivendell</li>
+</ul>
+<p>If it fits for you, try the Ubuntu Rivendell Live CD at <a href="http://rivendell.tryphon.org/wiki/Ubuntu_Live_Demo_and_Installer_CD">http://rivendell.tryphon.org/wiki/Ubuntu_Live_Demo_and_Installer_CD</a></p>
+<p>Install &amp; Run Rivendell</p>
+<p>Further Information - <a href="http://rivendellaudio.org">http://rivendellaudio.org</a></p>
+<h3 id="run-an-internet-radio-station">Run an internet radio station</h3>
+<p>Explanation -</p>
+<p>Requirements - Service provider/host</p>
+<p>Applications Used IDJC</p>
+<h2 id="podcasting">Podcasting</h2>
+<h3 id="record-an-interview">Record an Interview</h3>
+<p>Explanation -</p>
+<p>Requirements -</p>
+<p>Applications Used - mumble (?)</p>
+<p>Workflow</p>
+<ul>
+<li>to do</li>
+</ul>
+<h3 id="stream-a-podcast">Stream a Podcast</h3>
+<p>Explanation -</p>
+<p>Requirements -</p>
+<p>Applications Used - JACK, <a href="https://wiki.ubuntu.com/DarkIce">DarkIce</a></p>
+<p>Workflow</p>
+<ul>
+<li>to do</li>
+</ul>
+<h3 id="edit-audio">Edit Audio</h3>
+<p>Explanation - Audio files can be quickly changed in either length or sound to suit the user's desire.</p>
+<p>Requirements - A file to edit, installation of ubuntu-restricted-extras is useful for importing and exporting freedom, NOTE: Audacity does not work well with JACK</p>
+<p>Applications Used - Audacity</p>
+<p>Workflow</p>
+<ul>
+<li>Open the audio file with Audacity</li>
+<li>Use the tools available to either add effects or cut down audio length</li>
+<li>Use File&gt;Export to produce a new file in preferred format.</li>
+</ul>
+<p>Use File&gt;Export to produce a new file in preferred format.</p>
+<h1 id="live-music">Live Music</h1>
+<h3 id="effects-box">Effects Box</h3>
+<p>Explanation - Play your electric guitar/bass using your computer as a real time effects box. The same principals can apply to any other instrument such as vocals. Used for performances or practice.</p>
+<p>Requirements - A pre-amp for your instrument is essential to ensure that a good input level is achieved. Some home recording soundcards have these built in. If you have no pre-amp, an OD pedal can work fine together with a 1/4" jack to 1/8" jack cable. JACK will need to run at &lt;=10ms latency in order for it to be real time.</p>
+<p>Applications Used - JACK, qjackctl, patchage (optional), Rakarrack, guitarix, gtick (optional), alsaplayer (optional)</p>
+<p>Workflow</p>
+<ul>
+<li>Connect your instrument up first and then start JACK via qjackctl</li>
+<li>Start patchage</li>
+<li>Start either guitarix or Rakarrack or both. Guitarix is a more subtle amp simulator compared with rakkarck which has more manipulative effects. Connect them up to your audio input and outputs in patchage (audio connections will be blue boxes). Rakkarack has an option to autoconnect in preferences.</li>
+<li>For personal practice: Start gtick if you would like to play with a metronome, or alsaplayer if you would like to play with a backing track.</li>
+</ul>
+<h3 id="play-soft-synths-or-soundfonts-with-a-keyboard">Play soft synths or soundfonts with a keyboard</h3>
+<p>Explanation - Real time playback of synthesis using a keyboard connected via MIDI or USB. Used for performance with others or for practice.</p>
+<p>Requirements - A keyboard/controller with MIDI output via MIDI cable or USB, a soundcard with MIDI inputs (optional).</p>
+<p>Applications Used - JACK, qjackctl, patchage, gtick(optional), soundfont collection (optional), and a choice of: phasex; qsynth; yoshimi or bristol.</p>
+<p>Workflow</p>
+<ul>
+<li>Start JACK using qjackctl</li>
+<li>Start your synth program e.g. phasex</li>
+<li>If you would like to use a soundfont, start qsynth, open the settings window&gt; soundfont tab&gt; click open then select your soundfont file. Open the channels window to select different instruments.</li>
+<li>Start gtick if you would like to use a metronome</li>
+<li>Start patchage and connect your keyboard MIDI output to the Fluidsynth input port (MIDI ports are coloured green in patchage)</li>
+</ul>
+<p>If you would like to use a soundfont, start qsynth, open the settings window&gt; soundfont tab&gt; click open then select your soundfont file. Open the channels window to select different instruments.</p>
+<h3 id="live-recording-and-sound-reinforcement">Live Recording and Sound Reinforcement</h3>
+<p>Explanation - Users can control a PA system, add reverb and other effects, while recording (with or without recording through the effects used.)</p>
+<p>Requirements - Multi-channel sound card (PCI or firewire)</p>
+<p>Applications used - JACK, qjackctl, Ardour, Jack Mixer, Jack Rack, Calf Plugins</p>
+<p>Workflow</p>
+<ul>
+<li>Start JACK with qjackctl</li>
+<li>Start Jack Mixer and create as many channels as needed</li>
+<li>Start Ardour and create as many tracks as needed</li>
+<li>Start Jack Rack and load desired effects (reverb, EQ, compression, time delay) or use Calf Plugin Pack</li>
+<li>Start Patchage and make connections: Inputs to Ardour and to Jack Mixer, outputs of Jack Mixer to sound card outputs (then on to the PA system), connecting through plugins as desired.</li>
+<li>Record with Ardour and just let it run. Use faders in Jack Mixer to control the live mix, use effects units to apply effects as desired, and the recorded audio files will be unaffected, to be mixed down later using Ardour.</li>
+</ul>
+<p>UbuntuStudio/AudioWorkflowExamples (last edited 2013-06-25 19:21:06 by h-4-180)</p>
+</div><!-- .entry-content -->
+</article><!-- #post-5929 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget widget_block" id="block-2">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<a href="https://x.com/ubuntustudio">X</a> ·  <a href="https://mastodon.art/ubuntustudio">Mastodon</a>  · <a href="https://bsky.app/profile/ubuntustudio.org">Bluesky</a>
+</div>
+</div>
+</section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2026 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>
+<!--
+	generated in 0.215 seconds
+	60515 bytes batcached for 300 seconds
+-->

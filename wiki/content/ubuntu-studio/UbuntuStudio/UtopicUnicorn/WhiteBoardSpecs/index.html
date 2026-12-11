@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>UbuntuStudio/UtopicUnicorn/WhiteBoardSpecs - Ubuntu Wiki – Ubuntu Studio</title>
+
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify{text-align:justify;}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<link href="../../../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-d638fee3bb862cc214877a9300440647" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+
+</style>
+<link href="../../../../../../assets/archive/bundle-7d44f21690.css" id="all-css-726adca2a557b8ac50697f7a6c62e85f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+
+
+<link href="../../../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+
+<!-- Jetpack Open Graph Tags -->
+
+
+
+
+<meta content="2026-05-13T23:57:44+00:00" property="article:published_time"/>
+<meta content="2026-05-13T23:57:44+00:00" property="article:modified_time"/>
+
+
+
+
+
+
+
+
+
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+
+</style>
+<link href="../../../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../../../assets/mirror.js"></script></head>
+<body class="wp-singular page-template page-template-page-full-width page-template-page-full-width-php page page-id-5929 page-parent wp-custom-logo wp-theme-ubuntustudio-websitewp_ubuntustudio">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9536 nav-item" id="menu-item-9536" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../tour/" title="Tour">Tour</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-9481 nav-item" id="menu-item-9481" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-9481" title="Use Cases">Use Cases</a>
+<ul aria-labelledby="menu-item-dropdown-9481" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9480 nav-item" id="menu-item-9480" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-audio-engineers/" title="Audio Engineers">Audio Engineers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9477 nav-item" id="menu-item-9477" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-musicians/" title="Musicians">Musicians</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9474 nav-item" id="menu-item-9474" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-recording-studios/" title="Recording Studios">Recording Studios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9473 nav-item" id="menu-item-9473" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-video-production/" title="Video Production">Video Production</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476 nav-item" id="menu-item-9476" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-photographers/" title="Photographers">Photographers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9479 nav-item" id="menu-item-9479" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-graphic-artists/" title="Graphic Artists">Graphic Artists</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475 nav-item" id="menu-item-9475" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-publishers/" title="Publishers">Publishers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478 nav-item" id="menu-item-9478" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-for-houses-of-worship/" title="Houses of Worship">Houses of Worship</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children dropdown active menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9281 nav-item" id="menu-item-9281" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5929 current_page_item active menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">wiki</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-12" id="primary">
+<main class="site-main" id="main">
+<article class="post-5929 page type-page status-publish hentry" id="archived-document">
+<header class="entry-header"><h1 class="entry-title" id="ubuntustudioutopicunicornwhiteboardspecs---ubuntu-wiki">UbuntuStudio/UtopicUnicorn/WhiteBoardSpecs - Ubuntu Wiki</h1>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p>Source: https://wiki.ubuntu.com/UbuntuStudio/UtopicUnicorn/WhiteBoardSpecs</p>
+<h2 id="whiteboardspecs"><a href="./">WhiteBoardSpecs</a></h2>
+<p><a href="../../../../../../help/">UbuntuStudio</a></p>
+<p><a href="../../">/UbuntuStudio</a></p>
+<p><a href="../../../../../../help/content/community/UbuntuStudio--Community/">UbuntuStudio/Community</a>
+<strong><a href="../../">Home</a></strong></p>
+<p><strong><a href="../../../ubuntustudio/testing/">Testing</a></strong></p>
+<p><strong><a href="../../../ubuntustudio/publicrelationsdocumentation/">PR &amp; Support</a></strong></p>
+<p><strong><a href="../../../ubuntustudio/artwork/">Artwork</a></strong></p>
+<p><strong><a href="../../../ubuntustudio/development/">Packaging/Development</a></strong></p>
+<p><strong><a href="../../Documentation/">Documentation</a></strong></p>
+<p><strong><a href="../../../ubuntustudio/organization/">Organization</a></strong></p>
+<p>Contents</p>
+<ol>
+<li>
+<p><a href="./#Core_Topic">Core Topic</a> <a href="./#rtprio.2C_memlock_and_ffado_privileges">rtprio, memlock and ffado privileges</a> <a href="./#The_Ubuntu_Studio_Desktop_.28ubuntustudio-desktop.2C_and_possible_additions.29">The Ubuntu Studio Desktop (ubuntustudio-desktop, and possible additions)</a> <a href="./#Package_selection_for_ubuntustudio-.7Baudio.7Cvideo.7Cgraphics.7Cphotography.7Cpublishing.7D">Package selection for ubuntustudio-{audio|video|graphics|photography|publishing}</a> <a href="./#Workflow_Categorization_for_ubuntustudio-.7Baudio.7Cgraphics.7Cvideo.7Cpublishing.7Cphotography.7D">Workflow Categorization for ubuntustudio-{audio|graphics|video|publishing|photography}</a> <a href="./#freedesktoop_categories_explained">freedesktoop categories explained</a> <a href="./#debtags_explained">debtags explained</a> <a href="./#ubuntustudio-audio-minimal">ubuntustudio-audio-minimal</a> <a href="./#Linux_RT">Linux RT</a> <a href="./#ubuntu-live_.28ubiquity_plugins.29">ubuntu-live (ubiquity plugins)</a> <a href="./#desktop-selection_plugin">desktop-selection plugin</a> <a href="./#package-selection_plugin">package-selection plugin</a></p>
+</li>
+<li>
+<p><a href="./#Documentation_Topic">Documentation Topic</a> <a href="./#User_Documentation">User Documentation</a> <a href="./#Developer_Documentation">Developer Documentation</a></p>
+</li>
+<li>
+<p><a href="./#Art_Topic">Art Topic</a> <a href="./#Wallpaper_contribution">Wallpaper contribution</a> <a href="./#Thematic_changes_for_16.04">Thematic changes for 16.04</a></p>
+</li>
+<li>
+<p><a href="./#Testing_Topic">Testing Topic</a></p>
+</li>
+<li>
+<p><a href="./#Application_Topic">Application Topic</a> <a href="./#ubuntustudio-controls">ubuntustudio-controls</a> <a href="./#ubuntustudio-installer">ubuntustudio-installer</a> <a href="./#ubuntustudio-menu">ubuntustudio-menu</a></p>
+</li>
+<li>
+<p><a href="./#Public_Relations_and_Support_Topic">Public Relations and Support Topic</a></p>
+</li>
+<li>
+<p><a href="./#rtprio.2C_memlock_and_ffado_privileges">rtprio, memlock and ffado privileges</a></p>
+</li>
+<li>
+<p><a href="./#The_Ubuntu_Studio_Desktop_.28ubuntustudio-desktop.2C_and_possible_additions.29">The Ubuntu Studio Desktop (ubuntustudio-desktop, and possible additions)</a></p>
+</li>
+<li>
+<p><a href="./#Package_selection_for_ubuntustudio-.7Baudio.7Cvideo.7Cgraphics.7Cphotography.7Cpublishing.7D">Package selection for ubuntustudio-{audio|video|graphics|photography|publishing}</a></p>
+</li>
+<li>
+<p><a href="./#Workflow_Categorization_for_ubuntustudio-.7Baudio.7Cgraphics.7Cvideo.7Cpublishing.7Cphotography.7D">Workflow Categorization for ubuntustudio-{audio|graphics|video|publishing|photography}</a> <a href="./#freedesktoop_categories_explained">freedesktoop categories explained</a> <a href="./#debtags_explained">debtags explained</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-audio-minimal">ubuntustudio-audio-minimal</a></p>
+</li>
+<li>
+<p><a href="./#Linux_RT">Linux RT</a></p>
+</li>
+<li>
+<p><a href="./#ubuntu-live_.28ubiquity_plugins.29">ubuntu-live (ubiquity plugins)</a> <a href="./#desktop-selection_plugin">desktop-selection plugin</a> <a href="./#package-selection_plugin">package-selection plugin</a></p>
+</li>
+<li>
+<p><a href="./#freedesktoop_categories_explained">freedesktoop categories explained</a></p>
+</li>
+<li>
+<p><a href="./#debtags_explained">debtags explained</a></p>
+</li>
+<li>
+<p><a href="./#desktop-selection_plugin">desktop-selection plugin</a></p>
+</li>
+<li>
+<p><a href="./#package-selection_plugin">package-selection plugin</a></p>
+</li>
+<li>
+<p><a href="./#User_Documentation">User Documentation</a></p>
+</li>
+<li>
+<p><a href="./#Developer_Documentation">Developer Documentation</a></p>
+</li>
+<li>
+<p><a href="./#Wallpaper_contribution">Wallpaper contribution</a></p>
+</li>
+<li>
+<p><a href="./#Thematic_changes_for_16.04">Thematic changes for 16.04</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-controls">ubuntustudio-controls</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-installer">ubuntustudio-installer</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-menu">ubuntustudio-menu</a></p>
+</li>
+</ol>
+<p>Feature Specification Planning for Ubuntu Studio 14.10</p>
+<h1 id="core-topic">Core Topic</h1>
+<p>Our core packages (ubuntustudio-meta – the source for all of our meta packages, ubuntustudio-default-settings, ubuntustudio-live, linux-lowlatency and the possible linux-rt package).</p>
+<h2 id="rtprio-memlock-and-ffado-privileges">rtprio, memlock and ffado privileges</h2>
+<p>We need to do something about how realtime is administered to users. There are a few possibilites to change that, so that any Debian derived distro can get realtime just by installing jack.</p>
+<ul>
+<li>Use rt-kit (needs to be researched and tested)</li>
+<li>We introduce a new group for jack, and perhaps also a new group for ffado in both Debian and Ubuntu (audio groups is not allowed as a default group for user on Ubuntu vanilla, since it's used for other things. For example, groups "jack" and "ffado".</li>
+</ul>
+<h2 id="the-ubuntu-studio-desktop-ubuntustudio-desktop-and-possible-additions">The Ubuntu Studio Desktop (ubuntustudio-desktop, and possible additions)</h2>
+<p>I'm proposing we begin basing the Ubuntu Studio desktop on other existing DE metas, so that we do as little DE specific maintenance as possible (since it is not our main focus), and by doings so we can also make it possible for the user to choose which ever DE they want during installation (we'll need to create an additional ubiquity plugin for this). We should only ship one DE on our ISO, so installing other than our chosen default DE (currently XFCE) would require internet connection.</p>
+<p>In the case of other DEs than unity, there are two types of metas we could go with, the plain DE metas - such as lxde, or we could base on existing Ubuntu flavor desktop metas - such as lubuntu-desktop).</p>
+<p>In the former case, using our own artwork, and desktop sessions, we could go with names for metas such as:</p>
+<ul>
+<li>ubuntustudio-desktop-unity</li>
+<li>ubuntustudio-desktop-lxde</li>
+<li>ubuntustudio-desktop-kde</li>
+<li>ubuntustudio-desktop-xfce</li>
+<li>ubuntustudio-desktop-gnome</li>
+<li>ubuntustudio-desktop (which ever would be our default - currently xfce)</li>
+</ul>
+<p>In the latter case, we could also discuss the possibility to name metas in this fashion (and investigate any legal issues with using these names).</p>
+<ul>
+<li>ubuntustudio-desktop</li>
+<li>xubuntustudio-desktop</li>
+<li>kubuntustudio-desktop</li>
+<li>lubuntustudio-desktop</li>
+<li>ubuntugnomestudio-desktop (or gnomestudio-desktop)</li>
+</ul>
+<p>If it is decided that there is a need for a special Ubuntu Studio DE, we could look at providing our own minimal DE choice. Currently, I would say we don't really have one. We've mostly based our DE on Xubuntu, but by just stripping away some packages, and in some cases not following their changes well enough, causing bugs in our own setup.</p>
+<h2 id="package-selection-for-ubuntustudio-audiovideographicsphotographypublishing">Package selection for ubuntustudio-{audio|video|graphics|photography|publishing}</h2>
+<p>Currently, the philosophy for accepting packages to be included in our default installation is that we don't already have a better package for the workflows it covers.</p>
+<p>We don't have any specific package selection process. Since there are so few developers involved, we tend to just talk it through between the few of us on our irc channel. So, this is something that could be worked at. How should we go about choosing packages for our default install?</p>
+<h2 id="workflow-categorization-for-ubuntustudio-audiographicsvideopublishingphotography">Workflow Categorization for ubuntustudio-{audio|graphics|video|publishing|photography}</h2>
+<p>I'm proposing we start using <a href="https://wiki.debian.org/Debtags">debtags</a> and <a href="http://standards.freedesktop.org/menu-spec/latest/apa.html">freedesktop categories</a> for categorizing Ubuntu Studio workflows. The two are not the same, but it would make sense to have them work in paralell as far as possible.</p>
+<p>In order to do that, we will need to work with upstream, possibly defining new tags and categories that we need. The benefit in doing so is that the work we do becomes available on all Debian based distros, and in the case with freedesktop categories - also in the whole of Linux audio world.</p>
+<p>Our main workflows are defined as: audio, graphics, video, publishing and photography. This is not enough when wanting to search or browse through applications, counting the applications that we don't provide in our default install. We need subcategories (such as the ones we have in our custom menu). Categories such as: audio:plugins, audio:sequencers, etc.</p>
+<h3 id="freedesktoop-categories-explained">freedesktoop categories explained</h3>
+<p>Freedesktop categories are used in .desktop files found in /usr/share/applications/, and are used for creating a menu structure in DEs that still use menus, such as KDE, LXDE and Xubuntu.</p>
+<p>The menus aren't strictly created using freedesktop categories, and in our case with ubuntustudio-menu, the structure is very much customized. By using freedesktop categories we could instead automate the build of the menu, and not place applications in correct categories one by one.</p>
+<p>Here's a list of all standard categories <a href="http://standards.freedesktop.org/menu-spec/latest/apa.html">http://standards.freedesktop.org/menu-spec/latest/apa.html</a></p>
+<h3 id="debtags-explained">debtags explained</h3>
+<p><em>debtags</em> are potentially useful when searching or browsing for packages. Each package can have multiple tags. Read more about <em>debtags</em> here <a href="https://wiki.debian.org/Debtags">https://wiki.debian.org/Debtags</a>.</p>
+<p>Debian packages use <em>debtags</em> to fine tune categorization. But, not all packages are currently using a rich set of correct debtags.</p>
+<p>Debtags for the Debian Multimedia Blend packages can be edited here (select a task, and for the package, select “edit debtags”) <a href="http://blends.debian.org/multimedia/tasks/index">http://blends.debian.org/multimedia/tasks/index</a>.</p>
+<p>To see debtags locally, install the package <strong>debtags</strong> and use this command (replace <package> with something that you have installed):</package></p>
+<pre><code>debtags show &lt;package&gt;
+</code></pre>
+<hr/>
+<p><strong>WORKITEMS for workflow categorization:</strong></p>
+<p>So, I propose we:</p>
+<ul>
+<li>Assemble all debtags and freedesktop categories that relate to our workflows into a list.</li>
+<li>Define new ones, if needed, and implement them upstrean.</li>
+<li>Edit debtags and desktop files correctly for all packages, in the Debian <em>sections</em>: sound, graphics, video and at least a select number of applications that relate to publishing and photography (there are no clear Debian sections that correlate with these main Ubuntu Studio categories/workflows).</li>
+</ul>
+<p>Edit debtags and desktop files correctly for all packages, in the Debian <em>sections</em>: sound, graphics, video and at least a select number of applications that relate to publishing and photography (there are no clear Debian sections that correlate with these main Ubuntu Studio categories/workflows).</p>
+<p>*Here's a list of sections for Ubuntu trusty packages <a href="http://packages.ubuntu.com/trusty/">http://packages.ubuntu.com/trusty/</a> *</p>
+<p>This is a fair bit of work, but will make further work a lot easier. Tags could be used in package installers (such as ubuntustudio-installer), while freedesktop categories make it easier to structure menus or search for applications in non-menu based gui shells, such as unity or gnome.</p>
+<h2 id="ubuntustudio-audio-minimal">ubuntustudio-audio-minimal</h2>
+<p>I'm proposing the addition of a ubuntustudio-audio-minimal package, to install only the core audio related packages, such as jack and linux-lowlatency.</p>
+<p>I also think we should keep working on our customization of the ubiquity installer and add more options, helping the user better fine tune their installation, and in the case where you only want the system configured to audio, but not have any of the apps - except for the obligatory ones, ubuntustudio-audio-minimal would make a lot of sense.</p>
+<h2 id="linux-rt">Linux RT</h2>
+<p>Including linux-rt is somewhat of a maintenance burden. But, perhaps there is enough will to make this happen?</p>
+<p>We appear to be at a wait and see place. The RT patch set will not be maintained after 2014. The finished bits will be rolled into the main kernel and the rest will be gone. There is also some question as to the relevance of the RT patch in light of hardware changes such as multi-core processors where some cores can be ignored by the OS and realtime can be achieved that way. Also, on a properly tuned machine, the low latency performance is already as good as the audio cards and drivers can handle.</p>
+<p>There are at least two options:</p>
+<ul>
+<li>sync linux-rt from Debian (this has not been investigated at all – a ppa should be setup for testing this)</li>
+<li>Build against the Ubuntu source, which would of course be the best option, but the realtime patch is usually only supported on every other kernel version, and that makes things a bit tricky.</li>
+</ul>
+<h2 id="ubuntu-live-ubiquity-plugins">ubuntu-live (ubiquity plugins)</h2>
+<h3 id="desktop-selection-plugin">desktop-selection plugin</h3>
+<p>As mentioned earlier, if we want the ability to choose any DE, we need a ubiquity plugin for that.</p>
+<h3 id="package-selection-plugin">package-selection plugin</h3>
+<p>The existing package select plugin might need some improvement. For instance, if de-selecting all metas, none of the recommends in those metas should be installed. Currently, there is a problem deselecting packages that are found in several metas - they need to be deselected one by one.</p>
+<p>One possibility is simplify the plugin to only show selections for a few choices. For example:</p>
+<ul>
+<li>
+<p>audio audio-minimal (only core packages, such as jack and linux-lowlatency) audio-plugins (ubuntustudio-audio-plugins meta) audio-full (ubuntustudio-audio meta)</p>
+</li>
+<li>
+<p>graphics only fonts (ubuntustudio-fonts meta)</p>
+</li>
+<li>
+<p>video</p>
+</li>
+<li>
+<p>photography</p>
+</li>
+<li>
+<p>publishing only fonts (ubuntustudio-fonts meta)</p>
+</li>
+<li>
+<p>audio-minimal (only core packages, such as jack and linux-lowlatency)</p>
+</li>
+<li>
+<p>audio-plugins (ubuntustudio-audio-plugins meta)</p>
+</li>
+<li>
+<p>audio-full (ubuntustudio-audio meta)</p>
+</li>
+<li>
+<p>only fonts (ubuntustudio-fonts meta)</p>
+</li>
+<li>
+<p>only fonts (ubuntustudio-fonts meta)</p>
+</li>
+</ul>
+<h1 id="documentation-topic">Documentation Topic</h1>
+<h2 id="user-documentation">User Documentation</h2>
+<p>Things that we should do:</p>
+<ul>
+<li>Written user documentation at <a href="../../../../../../help/">UbuntuStudio</a></li>
+<li>Tutorial videos at <a href="https://www.youtube.com/channel/UC_mFIyCen9AF7a36WX5QD6g">https://www.youtube.com/channel/UC_mFIyCen9AF7a36WX5QD6g</a></li>
+<li>Links to the above, and a simple, friendly user guide with pictures at <a href="../../../../../../">http://ubuntustudio.org</a></li>
+</ul>
+<p>Written user documentation at <a href="../../../../../../help/">UbuntuStudio</a></p>
+<p>Tutorial videos at <a href="https://www.youtube.com/channel/UC_mFIyCen9AF7a36WX5QD6g">https://www.youtube.com/channel/UC_mFIyCen9AF7a36WX5QD6g</a></p>
+<p>Links to the above, and a simple, friendly user guide with pictures at <a href="../../../../../../">http://ubuntustudio.org</a></p>
+<p>So, if anyone is up to it, please join us in this effort.</p>
+<h2 id="developer-documentation">Developer Documentation</h2>
+<p>I've been slowly working at creating some for of Ubuntu Studio developer documentation at <a href="../../">UbuntuStudio</a>. If anyone wants to assist in this, you are welcome.</p>
+<h1 id="art-topic">Art Topic</h1>
+<h2 id="wallpaper-contribution">Wallpaper contribution</h2>
+<p>We need to find a democratic way to get community created wallpapers for Ubuntu Studio. Someone needs to work out how.</p>
+<h2 id="thematic-changes-for-1604">Thematic changes for 16.04</h2>
+<p>Things to be done for 16.04:</p>
+<ul>
+<li>refresh the CoF (Dircle of Friends)</li>
+<li>refresh the logo</li>
+<li>refresh website and social sites with new thematic material</li>
+<li>possible custom gtk and qt themes, as well as window borders for various DEs, based on the new thematic material.</li>
+<li>finalize special colors for our workflows: audio, graphics, video, photography and publishing (as they are in ubuntustudio-menu) - the colors are then to be used graphically in documentation and other places.</li>
+</ul>
+<h1 id="testing-topic">Testing Topic</h1>
+<p>Currently, we don't have a good routine for testing. elfy in the Xubuntu team has promised to give us a hand, and he has a lot of experience in testing an Ubuntu flavor, though not as much when it comes to testing multimedia applications such as the ones we use in Ubuntu Studio.</p>
+<p>During this cycle we need to at least lay down some barebones for how we organize testing, documenting all the tools that we can use, and start putting them to use.</p>
+<h1 id="application-topic">Application Topic</h1>
+<h2 id="ubuntustudio-controls">ubuntustudio-controls</h2>
+<p>Currently being rewritten from scratch. It will be a systray/indicator app, with jack and pulseaudio controls, and with a complementary system settings application for static settings. Possible shortcuts in the systray/indicator-menu to the system settings application, patchage and ubuntustudio-installer.</p>
+<p><em>There is a control application written by falktx that has many of these features, but may not be focusing on the same end goals. In either case, before going too far in developing this application, we should probably see if we'd rather continue working on falktx application instead.</em></p>
+<p>First version, which will also be uploaded to trusty should at least feature:</p>
+<ul>
+<li>administering of user realtime privilege</li>
+</ul>
+<p>Additional possible features for this same version:</p>
+<ul>
+<li>System diagnostic script - an easy way to gather important information about the system regarding multimedia. Makes it easy to give support to users when they can use the output of this script to show how their system is configured. This can also be automated at each boot, and a report can alert the user if something is not configured right.</li>
+</ul>
+<p>Additional long term feature goals:</p>
+<ul>
+<li>
+<p>jack controls and settings (with emphasis on jackdbus, since this is a graphical tool for desktops - but should support all forms of jack) autostart jack at login (toggle) start/stop set audio device, samplerate and buffer size connections (patchage - perhaps customized) autostart a2jmidid</p>
+</li>
+<li>
+<p>pulseaudio controls set audio device level control</p>
+</li>
+<li>
+<p>jack/pulseaudio integration settings enable jack sink and source for pulseaudio auto-set pulseaudio I/O to jack sink and source, if jack grabs the same device autoconnect yes/no number of channels for the jack sink and source modules</p>
+</li>
+<li>
+<p>CPU governor control set to performance when jack is started manual control</p>
+</li>
+<li>
+<p>autostart jack at login (toggle)</p>
+</li>
+<li>
+<p>start/stop</p>
+</li>
+<li>
+<p>set audio device, samplerate and buffer size</p>
+</li>
+<li>
+<p>connections (patchage - perhaps customized)</p>
+</li>
+<li>
+<p>autostart a2jmidid</p>
+</li>
+<li>
+<p>set audio device</p>
+</li>
+<li>
+<p>level control</p>
+</li>
+<li>
+<p>enable jack sink and source for pulseaudio auto-set pulseaudio I/O to jack sink and source, if jack grabs the same device autoconnect yes/no number of channels for the jack sink and source modules</p>
+</li>
+<li>
+<p>auto-set pulseaudio I/O to jack sink and source, if jack grabs the same device</p>
+</li>
+<li>
+<p>autoconnect yes/no</p>
+</li>
+<li>
+<p>number of channels for the jack sink and source modules</p>
+</li>
+<li>
+<p>set to performance when jack is started</p>
+</li>
+<li>
+<p>manual control</p>
+</li>
+</ul>
+<h2 id="ubuntustudio-installer">ubuntustudio-installer</h2>
+<p>There are many ideas for a future version of this installer. We might even come to realize that while we are defining a bunch of great features for this application, the easiest and most generic way to implement them would be to improve Ubuntu Software Center, or Lubuntu Software Center, or any other existing package installer application.</p>
+<p>In it's most basic form ubuntustudio-installer should be able to install Ubuntu Studio related applications (which it does now). There are a few oddities in the implementation of the current version, and those could be improved.</p>
+<p>One way to populate the installer with packages could be using debtags, which I bring up in the subject of workflow categorization for our metas. But, first, we need to make sure all multimedia applications have their correct debtags upstream in Debian.</p>
+<h2 id="ubuntustudio-menu">ubuntustudio-menu</h2>
+<p>Currently, this is a customized menu addition that is trying to be as generic as possible, so that it would work on any DE that has menus. One possible long term goal is to streamline it to use freedesktop categories for populating the different categories in the menu, so that we don't have to have any custom entries aside from the categories themselves, but for that to work we must first make sure we have defined a good set of freedesktop categories upstream (if needed), and made sure all multimedia packages with desktop files are tagged with correct freedesktop categories.</p>
+<p><em>This is more of a settings package then an application.</em></p>
+<h1 id="public-relations-and-support-topic">Public Relations and Support Topic</h1>
+<p>We need to get more people involved. How do we reach out to people about this in the best way?</p>
+<p>UbuntuStudio/UtopicUnicorn/WhiteBoardSpecs (last edited 2014-06-25 21:14:31 by <a href="https://launchpad.net/~len-ovenwerks">len-ovenwerks</a>)</p>
+</div><!-- .entry-content -->
+</article><!-- #post-5929 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget widget_block" id="block-2">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<a href="https://x.com/ubuntustudio">X</a> ·  <a href="https://mastodon.art/ubuntustudio">Mastodon</a>  · <a href="https://bsky.app/profile/ubuntustudio.org">Bluesky</a>
+</div>
+</div>
+</section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2026 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>
+<!--
+	generated in 0.215 seconds
+	60515 bytes batcached for 300 seconds
+-->

@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>Known Issues – Page 2 – Ubuntu Studio</title>
+<meta content="max-image-preview:large" name="robots"/>
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+.has-text-align-justify{text-align:justify;}
+
+
+</style>
+<style id="wp-block-preformatted-inline-css">
+.wp-block-preformatted{box-sizing:border-box;white-space:pre-wrap}:where(.wp-block-preformatted.has-background){padding:1.25em 2.375em}
+
+</style>
+<style id="wp-block-separator-inline-css">
+@charset "UTF-8";.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}
+
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:#5a5a5a40;border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto #5a5a5a40;outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:#5a5a5a40;border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab:not(.has-text-color){color:inherit!important}.wp-block-tab:not(.has-background){background-color:inherit!important}.wp-block-tab:focus,.wp-block-tab:hover{text-decoration:none}.wp-block-tab:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}
+
+</style>
+<link href="../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-6a4f6f580b6c7875ef58968d49e2462d" media="all" rel="stylesheet" type="text/css"/>
+<style id="wp-global-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
+
+</style>
+<link href="../../../../assets/archive/bundle-48db6111ee.css" id="all-css-1ef89de574a735b1b92a459a379ae48f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+<style>img#wpstats{display:none}</style>
+<link href="../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+<meta content="Posts about Known Issues written by eeickmeyer" name="description"/>
+<!-- Jetpack Open Graph Tags -->
+<meta content="website" property="og:type"/>
+<meta content="Known Issues – Page 2 – Ubuntu Studio" property="og:title"/>
+<meta content="https://ubuntustudio.org/category/issues/" property="og:url"/>
+<meta content="Ubuntu Studio" property="og:site_name"/>
+
+
+
+
+<meta content="en_US" property="og:locale"/>
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><link href="../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../assets/mirror.js"></script></head>
+<body class="archive paged category category-issues category-3 wp-custom-logo paged-2 category-paged-2 wp-theme-ubuntustudio-websitewp_ubuntustudio hfeed">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-63 nav-item" id="menu-item-63" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-63" title="Features">Features</a>
+<ul aria-labelledby="menu-item-dropdown-63" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1770 nav-item" id="menu-item-1770" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../tour/audio/" title="Audio">Audio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1768 nav-item" id="menu-item-1768" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../tour/graphics/" title="Graphics">Graphics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1767 nav-item" id="menu-item-1767" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../tour/photography/" title="Photography">Photography</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769 nav-item" id="menu-item-1769" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../tour/video/" title="Video">Video</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7695 nav-item" id="menu-item-7695" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../wiki/" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-573 nav-item" id="menu-item-573" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../about/" title="About">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-lg-8" id="primary">
+<main class="site-main" id="main">
+<header class="page-header">
+<h2 class="page-title">Category: <span>Known Issues</span></h2> </header><!-- .page-header -->
+<article class="post-2877 post type-post status-publish format-standard hentry category-development category-issues category-news category-planetubuntu category-release-notes category-testing" id="post-2877">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/09/ubuntu-studio-24-10-beta-released/" rel="bookmark">Ubuntu Studio 24.10 Beta Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Sep </div>
+<div class="post-day"> 21 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<div class="wp-block-image" id="block-85f39608-c985-4310-86d5-00b9690ffde7"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2878" decoding="async" fetchpriority="high" height="223" src="../../../../assets/archive/betabanner-5b0bed5f0a.png" width="600"/></figure></div>
+<p class="wp-block-paragraph" id="block-dfae7f3f-d386-4297-b510-560ae7fce8a5">The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 24.10, codenamed “Oracular Oriole”.</p>
+<p class="wp-block-paragraph" id="block-ebf85cba-74ad-4dc6-a731-f595c9f28a72">While this beta is reasonably free of any showstopper installer bugs, you will find some bugs within. This image is, however, mostly representative of what you will find when Ubuntu Studio 24.10 is released on October 10, 2024.</p>
+<h2 class="wp-block-heading" id="block-6ca66e3a-8d42-42a8-a0cf-a8ed86e6025f">Special Notes</h2>
+<p class="wp-block-paragraph" id="block-708043b1-523e-4fb9-92ca-720e3316371a">The Ubuntu Studio 24.10 image (ISO) exceeds 4 GB and cannot be downloaded to some file systems such as FAT32 and may not be readable when burned to a DVD. For this reason, we recommend downloading to a compatible file system. When creating a boot medium, we recommend <a href="https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview">creating a bootable USB stick</a> with the ISO image or burning to a Dual-Layer DVD.</p>
+<p class="wp-block-paragraph" id="block-fa4be379-b904-4919-9502-c73469ca31ef">Images can be obtained from this link: <a href="https://cdimage.ubuntu.com/ubuntustudio/releases/24.10/beta/" rel="noopener noreferrer" target="_blank">https://cdimage.ubuntu.com/ubuntustudio/releases/24.10/beta/</a></p>
+<p class="wp-block-paragraph" id="block-bf39c734-e080-4549-9621-044e9241d48c">Full updated information, including <strong>Upgrade Instructions,</strong> are available in the <strong><a href="../../../../ubuntu-studio-24-10-release-notes/">Release Notes</a></strong><a href="https://wiki.ubuntu.com/GroovyGorilla/Beta/UbuntuStudio">.</a></p>
+<h2 class="wp-block-heading" id="block-aaaf14ed-800d-473e-abc2-4f2db719e0d7">New Features This Release</h2>
+<ul class="wp-block-list" id="block-05beff49-852b-4564-9df3-018c2354c56e"><li><strong>Plasma 6.1</strong> is now the default desktop environment, an upgrade from Plasma 5.27. This may have some unknown bugs that we’re ironing out as we go along, along with theming.</li><li><strong>Ubuntu’s Generic Kernel</strong> is now capable of the same low latency processing as Ubuntu’s lowlatency kernel when certain boot parameters are used. Additionally, the lowlatency kernel is eventually going to be deprecated. With this in mind, we have switched to the generic kernel with the low latency boot parameters enabled by default. These boot parameters can be tweaked in <strong>Ubuntu Studio Audio Configuation</strong>.</li><li><strong>Minimal Install Option</strong> for new installations. This allows users to install Ubuntu Studio and customize what they need later with <strong><a data-id="1972" data-type="page" href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a></strong>.</li><li><strong>Orchis</strong> is now our default theme, which replaces Materia, our default theme since 19.04. Materia has stopped development, so we decided to </li><li><strong>PipeWire</strong> continues to improve with every release and now includes FFADO support. Version 1.2.3</li><li><strong>Ubuntu Studio Installer</strong>‘s included <strong><a data-type="page" href="../../../../ubuntu-studio-installer/#audioconfig">Ubuntu Studio Audio Configuration</a> </strong>utility for fine-tuning the PipeWire setup now includes the ability to create or remove a dummy audio input device. Version 1.30</li><li>The legacy <strong>PulseAudio/JACK </strong>has been deprecated and discontinued, is no longer supported, and is no longer an option to use. Going forward, PipeWire or JACK are the only options. PipeWire’s JACK integration can be disabled from Ubuntu Studio Audio Configuration to use JACK by itself with QJackCtl, or via other means.</li></ul>
+<h2 class="wp-block-heading" id="block-c3e434c7-367a-4777-b799-a3fd6a35e1b3">Major Package Upgrades</h2>
+<ul class="wp-block-list" id="block-e855e703-e523-4f63-940a-d1071d6b8dbf"><li><strong>Ardour</strong> version 8.6.0</li><li><strong>Qtractor</strong> version 1.1</li><li><strong>OBS Studio </strong>version 30.2.3</li><li><strong>Audacity </strong>version 3.6.1</li><li><strong>digiKam</strong> version 8.4.0</li><li><strong>Kdenlive </strong>version 24.08.1</li><li><strong>Krita </strong>version 5.2.3</li></ul>
+<p class="wp-block-paragraph" id="block-5f0d720e-bce2-4330-9654-b7cd8589e194">There are many other improvements, too numerous to list here. We encourage you to look around the freely-downloadable ISO image.</p>
+<h2 class="wp-block-heading" id="block-8f4aa3cc-9bd2-4090-a685-153ad6761131">Known Issues</h2>
+<ul class="wp-block-list" id="block-c6eb8dde-1349-461b-886c-937bdbed611d"><li>Due to the transition to Plasma 6 and Qt6, there may be some theming inconsistencies, especially for those upgrading. To work around these issues, reapply the default theme using System Settings and select “Orchis-dark” from Kvantum Manager.</li><li>Some graphics cards might find the transparency in the Orchis theme difficult to work with. For that reason, you can switch to “Orchis-dark-solid” in the Kvantum Manager. Feedback is welcome, and if the transparency becomes too burdensome, we can switch to the solid theme by default.</li><li>The new minimal install mode will not load the desktop properly with the extra icons (gimp, krita, patchance, etc.) in the top bar, so those had to be removed by default. If you find them useful, you can add them by right-clicking in the menu and clicking “Pin to Task Manager”. We apologize for the inconvenience.</li></ul>
+<p class="wp-block-paragraph" id="block-cac00ac7-cbaa-4df0-a2b1-579dfba8e8a8">Official Ubuntu Studio release notes can be found at <a href="../../../../ubuntu-studio-24-10-release-notes/">https://ubuntustudio.org/ubuntu-studio-24-10-release-notes/</a></p>
+<p class="wp-block-paragraph" id="block-8127ec85-81e1-49ae-8132-7d07e86e6647">Further known issues, mostly pertaining to the desktop environment, can be found at <a href="https://wiki.ubuntu.com/OracularOriole/ReleaseNotes/Kubuntu">https://wiki.ubuntu.com/OracularOriole/ReleaseNotes/Kubuntu</a></p>
+<p class="wp-block-paragraph" id="block-547b9794-57c5-49eb-a8cb-884c89bb51a8">Additionally, the main Ubuntu release notes contain more generic issues: <a href="https://discourse.ubuntu.com/t/oracular-oriole-release-notes/44878">https://discourse.ubuntu.com/t/oracular-oriole-release-notes/44878</a></p>
+<h2 class="wp-block-heading" id="block-82f8513f-6640-43f9-bde7-5c17da0aa520">How You Can Help</h2>
+<p class="wp-block-paragraph">Please test using the test cases on <a href="https://iso.qa.ubuntu.com">https://iso.qa.ubuntu.com</a>. All you need is a <a href="https://launchpad.net">Launchpad</a> account to get started.</p>
+<p class="wp-block-paragraph">Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. <a data-id="56" data-type="page" href="../../../../contribute/">Go here</a> to see how you can contribute financially (options are also in the sidebar).</p>
+<h2 class="wp-block-heading" id="block-c7a21be7-9349-421e-a098-c0d2919f320a">Frequently Asked Questions</h2>
+<p class="wp-block-paragraph" id="block-163f794a-f451-40b0-bbbd-6f26c6cbe8e8"><strong>Q:</strong> Does Ubuntu Studio contain snaps?<br/><strong>A:</strong> Yes. Mozilla’s distribution agreement with Canonical changed, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.</p>
+<p class="wp-block-paragraph">Thunderbird is also a snap this cycle in order for the maintainers to get security patches delivered faster.</p>
+<p class="wp-block-paragraph" id="block-342134d3-a024-4b7b-b768-76c758b20acd">Additionally, Freeshow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system in Launchpad, which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded and included. Therefore, for Freeshow to be included in Ubuntu Studio, it had to be packaged as a snap.<br/><br/>Also, to keep theming consistent, all included themes are snapped in addition to the included .deb versions so that snaps stay consistent with out themes.</p>
+<p class="wp-block-paragraph">We are working with Canonical to make sure that the quality of snaps goes up with each release, so we please ask that you give snaps a chance instead of writing them off completely.</p>
+<p class="wp-block-paragraph" id="block-c5b30c83-d27b-4fd0-a958-bc418f83bf2a"><strong>Q:</strong> If I install this Beta release, will I have to reinstall when the final release comes out?<br/><strong>A:</strong> No. If you keep it updated, your installation will automatically become the final release. However, if Audacity returns to the Ubuntu repositories before final release, then you might end-up with a double-installation of Audacity. Removal instructions of one or the other will be made available in a future post.</p>
+<p class="wp-block-paragraph" id="block-2266cee7-0ea1-49cf-8340-594da42a09d7"><strong>Q</strong>: Will you make an ISO with {my favorite desktop environment}?<br/><strong>A:</strong> To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the <a href="https://ubuntu.com/download/flavours">official flavor for the desktop environment of your choice</a> and use <a href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a> to get Ubuntu Studio – which does *not* convert that flavor to Ubuntu Studio but adds its benefits.</p>
+<p class="wp-block-paragraph" id="block-48669a69-39bc-4971-b46b-c7da87133d24"><strong>Q: </strong>What if I don’t want all these packages installed on my machine?<br/><strong>A: </strong>We now include a minimal install option. Install using the minimal install option, then use <strong>Ubuntu Studio Installer </strong>to install what you need for your very own content creation studio.</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2877 -->
+<article class="post-2872 post type-post status-publish format-standard hentry category-issues category-news category-planetubuntu category-release-notes" id="post-2872">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/08/ubuntu-studio-24-04-1-lts-released/" rel="bookmark">Ubuntu Studio 24.04.1 LTS Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Aug </div>
+<div class="post-day"> 29 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<h1 class="wp-block-heading">Upgrades from 22.04 LTS also enabled!</h1>
+<div class="wp-block-image"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2763" decoding="async" height="223" src="../../../../assets/archive/finalbanner-37cd954bb1.png" width="600"/></figure></div>
+<p class="wp-block-paragraph">The Ubuntu Studio team is pleased to announce the first service release of Ubuntu Studio 24.04 LTS, 24.04.1. This also marks the opening of upgrades from Ubuntu Studio 22.04 LTS to 24.04 LTS.</p>
+<p class="wp-block-paragraph">If you are running Ubuntu Studio 22.04, you should be receiving an upgrade notification in a matter of days upon login.</p>
+<h2 class="wp-block-heading">Notable Bugs Fixed Specific to Ubuntu Studio:</h2>
+<ul class="wp-block-list"><li>Fixed an issue where PipeWire could not send long SysEx messages bridging to some MIDI controllers .</li><li>DisplayCal would not launch as it required an older version of Python than Python 3.12 that was released with Ubuntu 24.04. This was fixed.</li><li>The new installer doesn’t configure users to be part of the audio group by default. However, upon first login, the user that just logged-in is automatically configured, but this requires the system to be completely restarted to take effect. The fix to make this seamless is in progress.</li></ul>
+<p class="wp-block-paragraph">Other bugfixes are in progress and/or fixed and can be found in the <a href="https://discourse.ubuntu.com/t/ubuntu-24-04-lts-noble-numbat-release-notes/39890">Ubuntu release notes</a> or the <a href="https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/Kubuntu">Kubuntu release notes</a> for the desktop environment.</p>
+<h2 class="wp-block-heading">How to get Ubuntu Studio 24.04.1 LTS</h2>
+<p class="wp-block-paragraph">Ubuntu Studio 24.04.1 LTS can be found <a href="../../../../download/">on our download page</a>.</p>
+<h2 class="wp-block-heading">Upgrading to Ubuntu Studio 24.04.1 LTS</h2>
+<p class="wp-block-paragraph">If you are running Ubuntu Studio 24.04 LTS, you arleady have it.</p>
+<p class="wp-block-paragraph">If you are running Ubuntu Studio 22.04 LTS, wait for a notification in your system tray. Otherwise, see the instructions in the <a href="../../../../ubuntu-studio-24-04-lts-release-notes/">release notes</a>.</p>
+<h2 class="wp-block-heading">Contributing and Donating</h2>
+<p class="wp-block-paragraph">Right now we mostly need financial contributions and donations. As stated before, our project leader’s family is in a time of lead with his wife losing her job unexpectedly. We would like to keep the project running and be able to give above and beyond to help them.</p>
+<p class="wp-block-paragraph">Therefore, if you find Ubuntu Studio useful and can find it in your heart to give what you think it’s worth and then some, please do give.</p>
+<p class="wp-block-paragraph">Ways to donate can be found in the sidebar as well as at <a data-id="https://ubuntustudio.org/contribute" data-type="URL" href="../../../../contribute/">ubuntustudio.org/contribute</a>. </p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2872 -->
+<article class="post-2761 post type-post status-publish format-standard hentry category-issues category-news category-planetubuntu category-release-notes" id="post-2761">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/04/ubuntu-studio-24-04-lts-released/" rel="bookmark">Ubuntu Studio 24.04 LTS Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Apr </div>
+<div class="post-day"> 25 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<div class="wp-block-image"><figure class="aligncenter size-full"><img alt="" class="wp-image-2763" decoding="async" height="297" src="../../../../assets/archive/finalbanner-37cd954bb1.png" width="800"/></figure></div>
+<p class="wp-block-paragraph" id="block-08eb94aa-8521-4ed2-adb1-72f6f4094411">The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04 LTS, code-named “Noble Numbat”. This marks Ubuntu Studio’s 34th release. This release is a Long-Term Support release and as such, it is supported for 3 years (36 months, until April 2027).</p>
+<p class="wp-block-paragraph" id="block-895e2f57-e719-450c-a4c8-9405017a7e75">Since it’s just out, you may experience some issues, so you might want to wait a bit before upgrading. Please see the <a href="../../../../ubuntu-studio-24-04-lts-release-notes/">release notes</a> for a more complete list of changes and known issues. Listed here are some of the major highlights.</p>
+<div class="wp-block-image"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2771" decoding="async" height="383" loading="lazy" src="../../../../assets/archive/VirtualBox_ISOTest_22_04_2024_13_18_58-eca408bcb7.png" width="681"/></figure></div>
+<p class="wp-block-paragraph" id="block-aef9a406-e305-4f97-a130-f522c2f1ce7e">You can download Ubuntu Studio 24.04 LTS from our <a href="../../../../download/">download page</a>.</p>
+<h2 class="wp-block-heading" id="block-6ca66e3a-8d42-42a8-a0cf-a8ed86e6025f">Special Notes</h2>
+<p class="wp-block-paragraph" id="block-708043b1-523e-4fb9-92ca-720e3316371a">The Ubuntu Studio 24.04 LTS disk image (ISO) exceeds 4 GB and cannot be downloaded to some file systems such as FAT32 and may not be readable when burned to a standard DVD. For this reason, we recommend downloading to a compatible file system. When creating a boot medium, we recommend <a href="https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview">creating a bootable USB stick</a> with the ISO image or burning to a Dual-Layer DVD.</p>
+<p class="wp-block-paragraph">Minimum installation media requirements: Dual-Layer DVD or 8GB USB drive.</p>
+<p class="wp-block-paragraph" id="block-fa4be379-b904-4919-9502-c73469ca31ef">Images can be obtained from this link: <a href="https://cdimage.ubuntu.com/ubuntustudio/releases/24.04/beta/" rel="noopener noreferrer" target="_blank">https://cdimage.ubuntu.com/ubuntustudio/releases/24.04/beta/</a></p>
+<p class="wp-block-paragraph" id="block-bf39c734-e080-4549-9621-044e9241d48c">Full updated information, including <strong>Upgrade Instructions,</strong> are available in the <strong><a href="../../../../ubuntu-studio-24-04-lts-release-notes/">Release Notes</a></strong><a href="https://wiki.ubuntu.com/GroovyGorilla/Beta/UbuntuStudio">.</a></p>
+<p class="wp-block-paragraph"><strong>Please note that upgrading from 22.04 before the release of 24.04.1,</strong> <strong>due August 2024, is unsupported.</strong></p>
+<p class="wp-block-paragraph">Upgrades from 23.10 should be enabled within a month after release, so we appreciate your patience.</p>
+<h2 class="wp-block-heading">New This Release</h2>
+<h3 class="wp-block-heading">All-New System Installer</h3>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2765" decoding="async" height="199" loading="lazy" src="../../../../assets/archive/VirtualBox_ISOTest_22_04_2024_10_00_48-15fb9358dd.png" width="317"/></figure></div>
+<p class="wp-block-paragraph">In cooperation with the Ubuntu Desktop Team, we have an all-new Desktop installer. This installer uses the underlying code of the Ubuntu Server installer (“Subiquity”) which has been in-use for years, with a frontend coded in “Flutter”. This took a large amount of work for this release, and we were able to help a lot of other official Ubuntu flavors transition to this new installer.</p>
+<p class="wp-block-paragraph">Be on the lookout for a special easter egg when the graphical environment for the installer first starts. For those of you who have been long-time users of Ubuntu Studio since our early days (even before Xfce!), you will notice exactly what it is.</p>
+<h3 class="wp-block-heading">PipeWire 1.0.4</h3>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2766" decoding="async" height="70" loading="lazy" src="../../../../assets/archive/Pipewire_logo.svg_-c016ceba8d.png" width="324"/></figure></div>
+<p class="wp-block-paragraph">Now for the big one: PipeWire is now mature, and this release contains <strong>PipeWire 1.0</strong>. With PipeWire 1.0 comes the stability and compatibility you would expect from multimedia audio. In fact, at this point, <strong>we recommend PipeWire usage for both Professional, Prosumer, and Everyday audio needs</strong>. At Ubuntu Summit 2023 in Riga, Latvia, our project leader Erich Eickmeyer used PipeWire to demonstrate live audio mixing with much success and has since done some audio mastering work using it. JACK developers even consider it to be “JACK 3”.</p>
+<p class="wp-block-paragraph">PipeWire’s JACK compatibility is configured to use out-of-the-box and is zero-latency internally. System latency is configurable via Ubuntu Studio Audio Configuration.</p>
+<p class="wp-block-paragraph">However, if you would rather use straight JACK 2 instead, that’s also possible. Ubuntu Studio Audio Configuration can disable and enable PipeWire’s JACK compatibility on-the-fly. From there, you can simply use JACK via QJackCtl.</p>
+<p class="wp-block-paragraph">With this, we consider audio production with Ubuntu Studio so mature that it can now rival operating systems such as macOS and Windows in ease-of-use since it’s ready to go out-of-the-box.</p>
+<h4 class="wp-block-heading">Deprecation of PulseAudio/JACK setup/Studio Controls</h4>
+<p class="wp-block-paragraph">Due to the maturity of PipeWire, we now consider the traditional PulseAudio/JACK setup, where JACK would be started/stopped by Studio Controls and bridged to PulseAudio, deprecated. This configuration is still installable via Ubuntu Studio Audio Configuration, but we do not recommend it. Studio Controls may return someday as a PipeWire fine-tuning solution, but for now it is unsupported by the developer. <strong>For that reason, we recommend users not use this configuration. If you do, it is at your own risk and no support will be given.</strong> In fact, it’s likely to be dropped for 24.10.</p>
+<h3 class="wp-block-heading">Ardour 8.4</h3>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-1977" decoding="async" height="73" loading="lazy" src="../../../../assets/archive/ardour-b0a33ce0cb.png" width="84"/></figure></div>
+<p class="wp-block-paragraph">While this does not represent the latest release of Ardour, Ardour 8.4 is a great release. If you would like the latest release, we highly recommend <a href="https://community.ardour.org/download?platform=linux&amp;architecture=x86_64&amp;type=compiled&amp;paymentSelection=options">purchasing one-time or subscribing to Ardour</a> directly from the developers to help support this wonderful application. Also, for that reason, this will be an application we will not directly backport. More on that later.</p>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2767" decoding="async" height="261" loading="lazy" src="../../../../assets/archive/Screenshot_20240422_104529-b109e7eae8.png" width="361"/></figure></div>
+<h3 class="wp-block-heading">Ubuntu Studio Audio Configuration</h3>
+<p class="wp-block-paragraph">Ubuntu Studio Audio Configuration has undergone a UI overhaul and contains the ability to start and stop a Dummy Audio Device which can also be configured to start or stop upon login. When assigned as the default, this will free-up channels that would normally be assigned to your system audio to be assigned to a null device.</p>
+<h3 class="wp-block-heading">Meta Package for Music Education</h3>
+<p class="wp-block-paragraph">In cooperation with <a href="https://edubuntu.org" rel="noopener noreferrer" target="_blank">Edubuntu</a>, we have created a metapackage for music education. This package is installable from <strong>Ubuntu Studio Installer</strong> and includes the following packages:</p>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2768" decoding="async" height="85" loading="lazy" src="../../../../assets/archive/Edbuntu-logo-2022_RGB-5c0aef0bb5.png" width="311"/></figure></div>
+<ul class="wp-block-list"><li><strong>FMIT</strong>: Free Musical Instrument Tuner, a tool for tuning musical Instruments (also included by default)</li><li><strong>GNOME Metronome</strong>: Exactly what it sounds like (pun unintended): a metronome.</li><li><strong>Minuet: </strong>Ear training for intervals, chords, scales, and more.</li><li><strong>MuseScore: </strong>Create, playback, and print sheet music for free (this one is no stranger to the Ubuntu Studio community)</li><li><strong>Piano Booster: </strong>MIDI player/game that displays musical notes and teaches you how to play piano, optionally using a MIDI keyboard.</li><li><strong>Solfege: </strong>Ear training program for harmonic and melodic intervals, chords, scales, and rhythms.</li></ul>
+<h3 class="wp-block-heading">New Artwork</h3>
+<p class="wp-block-paragraph">Thanks to the work of Eylul and the submissions to the <a href="../../../../2024/03/wallpaper-competition-winners-24-04-lts/">Ubuntu Studio Noble Numbat Wallpaper Contest</a>, we have a number of wallpapers to choose from and a new default wallpaper. </p>
+<h2 class="wp-block-heading">Deprecation of Ubuntu Studio Backports Is In Effect</h2>
+<p class="wp-block-paragraph">As stated in the Ubuntu 23.10 Release Announcement, the Ubuntu Studio Backports PPA is now deprecated in favor of the official Ubuntu Backports repository. However, the Backports repository only works for LTS releases and for good reason. There are a few requirements for backporting:</p>
+<ul class="wp-block-list"><li>It must be an application which already exists in the Ubuntu repositories</li><li>It must be an application which would not otherwise qualify for a simple bugfix, which would then qualify it to be a Stable Release Update. This means it must have new features.</li><li>It must not rely on new libraries or new versions of libraries.</li><li>It must exist within a later supported release or the development release of Ubuntu.</li></ul>
+<p class="wp-block-paragraph">If you have a suggestion for an application for which to backport that meets those requirements, feel free to <a href="https://lists.ubuntu.com/archives/ubuntu-studio-users/">join and email the Ubuntu Studio Users Mailing List</a> with your suggestion with the tag “[BPO]” at the beginning of the subject line. <strong>Backports to 22.04 LTS are now closed</strong> <strong>and backports to 24.04 LTS are now open.</strong> Additionally, <strong>suggestions must pertain to Ubuntu Studio and preferably must be applications included with Ubuntu Studio. Suggestions can be rejected at the Project Leader’s discretion.</strong></p>
+<p class="wp-block-paragraph">One package that is exempt to backporting is Ardour. To help support Ardour’s funding, you may obtain later versions directly from them. To do so, please <a data-id="https://ardour.org" data-type="URL" href="https://ardour.org">one-time purchase or subscribe to Ardour from their website.</a> If you wish to get later versions of Ardour from us, you will have to wait until the next regular release of Ubuntu Studio, due in October 2024.</p>
+<h2 class="wp-block-heading">We’re back on Matrix</h2>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2722" decoding="async" height="127" loading="lazy" src="../../../../assets/archive/matrix-chat-5a11ea2d17.png" width="126"/></figure></div>
+<p class="wp-block-paragraph">You’ll notice that the menu links to our support chat and on our website will now take you to a Matrix chat. This is due to the Ubuntu community carving its own space within the Matrix federation.</p>
+<p class="wp-block-paragraph">However, this is not only a support chat. This is also a creativity discussion chat. You can pass ideas to each other and you’re welcome to it if the topic remains within those confines. However, if a moderator or admin warns you that you’re getting off-topic (or the intention for the chat room), please heed the warning.</p>
+<p class="wp-block-paragraph">This is a persistent connection, meaning if you close the window (or chat), it won’t lose your place as you may only need to sign back in to resume the chat.</p>
+<h2 class="wp-block-heading" id="block-c7a21be7-9349-421e-a098-c0d2919f320a">Frequently Asked Questions</h2>
+<p class="wp-block-paragraph" id="block-163f794a-f451-40b0-bbbd-6f26c6cbe8e8"><strong>Q:</strong> Does Ubuntu Studio contain snaps?<br/><strong>A:</strong> Yes. Mozilla’s distribution agreement with Canonical changed, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.</p>
+<p class="wp-block-paragraph">Thunderbird also became a snap during this cycle for the maintainers to get security patches delivered faster.</p>
+<p class="wp-block-paragraph" id="block-342134d3-a024-4b7b-b768-76c758b20acd">Additionally, Freeshow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system in Launchpad, which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded and included. Therefore, for Freeshow to be included in Ubuntu Studio, it had to be packaged as a snap.</p>
+<p class="wp-block-paragraph" id="block-2266cee7-0ea1-49cf-8340-594da42a09d7"><strong>Q</strong>: Will you make an ISO with {my favorite desktop environment}?<br/><strong>A:</strong> To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the <a href="https://ubuntu.com/download/flavours">official flavor for the desktop environment of your choice</a> and use <a href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a> to get Ubuntu Studio – which does *not* convert that flavor to Ubuntu Studio but adds its benefits.</p>
+<p class="wp-block-paragraph" id="block-48669a69-39bc-4971-b46b-c7da87133d24"><strong>Q: </strong>What if I don’t want all these packages installed on my machine?<br/><strong>A: </strong>Simply use the <strong>Ubuntu Studio Installer</strong> to remove the features of Ubuntu Studio you don’t want or need!</p>
+<h1 class="wp-block-heading">Looking Toward the Future</h1>
+<h2 class="wp-block-heading">Plasma 6</h2>
+<p class="wp-block-paragraph">Ubuntu Studio, in cooperation with Kubuntu, will be switching to Plasma 6 during the 24.10 development cycle. Likewise, Lubuntu will be switching to LXQt 2.0 and Qt 6, so the three flavors will be cooperating to do the move.</p>
+<h2 class="wp-block-heading">New Look</h2>
+<p class="wp-block-paragraph">Ubuntu Studio has been using the same theming, “Materia” (except for the 22.04 LTS release which was a re-colored Breeze theme) since 19.04. However, Materia has gone dead upstream. To stay consistent, we found a fork called “Orchis” which seems to match closely and will be switching to that. More on that soon.</p>
+<h2 class="wp-block-heading">Minimal Installation</h2>
+<p class="wp-block-paragraph">The new system installer has the capability to do minimal installations. This was something we did not have time to implement this cycle but intend to do for 24.10. This will let users install a minimal desktop to get going and then install what they need via Ubuntu Studio Installer. This will make a faster installation process but will not make the installation .iso image smaller. However, we have an idea for that as well.</p>
+<h2 class="wp-block-heading">Minimal Installation .iso Image</h2>
+<p class="wp-block-paragraph">We are going to research what it will take to create a minimal installer .iso image that will function much like the regular .iso image minus the ability to install everything and allow the user to customize the installation via Ubuntu Studio Installer. This should lead to a much smaller initial download. Unlike creating a version with a different desktop environment, the Ubuntu Technical Board has been on record as saying this would not require going through the new flavor creation process. Our friends at Xubuntu recently did something similar.</p>
+<h2 class="wp-block-heading">Get Involved!</h2>
+<p class="wp-block-paragraph">A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! <a href="../../../../contribute/">Check out all the ways you can contribute!</a></p>
+<p class="wp-block-paragraph">Our project leader, Erich Eickmeyer, is now working on Ubuntu Studio at least part-time, and is hoping that the users of Ubuntu Studio can give enough to generate a monthly part-time income. Your donations are appreciated! If other distributions can do it, surely we can! See the sidebar for ways to give!</p>
+<h2 class="wp-block-heading">Special Thanks</h2>
+<p class="wp-block-paragraph">Huge special thanks for this release go to:</p>
+<ul class="wp-block-list"><li><strong>Eylul Dogruel</strong>: Artwork, Graphics Design</li><li><strong>Ross Gammon</strong>: Upstream Debian Developer, Testing, Email Support</li><li><strong>Sebastien Ramacher</strong>:<strong> </strong>Upstream Debian Developer</li><li><strong>Dennis Braun</strong>: Upstream Debian Developer</li><li><strong>Rik Mills</strong>: Kubuntu Council Member, help with Plasma desktop</li><li><strong>Scarlett Moore: </strong>Kubuntu Project Lead, help with Plasma desktop</li><li><b>Z</b><strong>ixing Liu</strong>: Simplified Chinese translations in the installer</li><li><strong>Simon Quigley</strong>: Lubuntu Release Manager, help with Qt items, Core Developer stuff, keeping Erich sane and focused</li><li><strong>Steve Langasek</strong>: Help with livecd-rootfs changes to make the new installer work properly.</li><li><strong>Dan Bungert</strong>: Subiquity, seed fixes</li><li><strong>Dennis Loose</strong>: Ubuntu Desktop Provision (installer)</li><li><strong>Lukas Klingsbo</strong>: Ubuntu Desktop Provision (installer)</li><li><strong>Len Ovens:</strong> Testing, insight</li><li><strong>Wim Taymans</strong>: Creator of PipeWire</li><li><strong>Mauro Gaspari</strong>: Tutorials, Promotion, and Documentation, Testing, keeping Erich sane</li><li><strong>Krytarik Raido</strong>: IRC Moderator, Mailing List Moderator</li><li><strong>Erich Eickmeyer</strong>: Project Leader, Packaging, Development, Direction, Treasurer</li></ul>
+<h1 class="wp-block-heading">A Note from the Project Leader</h1>
+<p class="wp-block-paragraph"><em>When I started out working on Ubuntu Studio six years ago, I had a vision of making it not only the easiest Linux-based operating system for content creation, but the easiest content creation operating system… full-stop.</em></p>
+<p class="wp-block-paragraph"><em>With the release of <strong>Ubuntu Studio 24.04 LTS, </strong>I believe we have achieved that goal. No longer do we have to worry about whether an application is JACK or PulseAudio or… whatever. It all just works! Audio applications can be patched to each other!</em></p>
+<p class="wp-block-paragraph"><em>If an audio device doesn’t depend on complex drivers (i.e. if the device is class-compliant), it will just work. If a user wishes to lower the latency or change the sample rate, we have a utility that does that (Ubuntu Studio Audio Configuration). If a user wants to have finer control use pure JACK via QJackCtl, they can do that too!</em></p>
+<p class="wp-block-paragraph"><em>I honestly don’t know how I would replicate this on Windows, and replicating on macOS would be much harder without downloading all sorts of applications. With Ubuntu Studio 24.04 LTS, it’s ready to go and you don’t have to worry about it.</em></p>
+<p class="wp-block-paragraph"><em>Where we are now is a dream come true for me, and something I’ve been hoping to see Ubuntu Studio become. And now, we’re finally here, and I feel like it can only get better.</em></p>
+<p class="has-text-align-right wp-block-paragraph">-Erich Eickmeyer</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2761 -->
+<article class="post-2742 post type-post status-publish format-standard hentry category-development category-issues category-news category-planetubuntu category-release-notes category-testing" id="post-2742">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/04/ubuntu-studio-24-04-lts-beta-released/" rel="bookmark">Ubuntu Studio 24.04 LTS Beta Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Apr </div>
+<div class="post-day"> 12 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<div class="wp-block-image" id="block-85f39608-c985-4310-86d5-00b9690ffde7"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2749" decoding="async" height="223" loading="lazy" src="../../../../assets/archive/betabanner-ea518a1ef3.png" width="600"/></figure></div>
+<p class="wp-block-paragraph" id="block-dfae7f3f-d386-4297-b510-560ae7fce8a5">The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 24.04 LTS, codenamed “Noble Numbat”.</p>
+<p class="wp-block-paragraph" id="block-ebf85cba-74ad-4dc6-a731-f595c9f28a72">While this beta is reasonably free of any showstopper installer bugs, you will find some bugs within. This image is, however, mostly representative of what you will find when Ubuntu Studio 24.04 is released on April 25, 2024.</p>
+<h2 class="wp-block-heading" id="block-6ca66e3a-8d42-42a8-a0cf-a8ed86e6025f">Special Notes</h2>
+<p class="wp-block-paragraph" id="block-708043b1-523e-4fb9-92ca-720e3316371a">The Ubuntu Studio 24.04 LTS disk image (ISO) exceeds 4 GB and cannot be downloaded to some file systems such as FAT32 and may not be readable when burned to a DVD. For this reason, we recommend downloading to a compatible file system. When creating a boot medium, we recommend <a href="https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview">creating a bootable USB stick</a> with the ISO image or burning to a Dual-Layer DVD.</p>
+<p class="wp-block-paragraph" id="block-fa4be379-b904-4919-9502-c73469ca31ef">Images can be obtained from this link: <a href="https://cdimage.ubuntu.com/ubuntustudio/releases/24.04/beta/" rel="noopener noreferrer" target="_blank">https://cdimage.ubuntu.com/ubuntustudio/releases/24.04/beta/</a></p>
+<p class="wp-block-paragraph" id="block-bf39c734-e080-4549-9621-044e9241d48c">Full updated information, including <strong>Upgrade Instructions,</strong> are available in the <strong><a href="../../../../ubuntu-studio-24-04-lts-release-notes/">Release Notes</a></strong><a href="https://wiki.ubuntu.com/GroovyGorilla/Beta/UbuntuStudio">.</a></p>
+<p class="wp-block-paragraph"><strong>Please note that upgrading before the release of 24.04.1,</strong> <strong>due August 2024, is unsupported.</strong></p>
+<h2 class="wp-block-heading" id="block-aaaf14ed-800d-473e-abc2-4f2db719e0d7">New Features This Release</h2>
+<ul class="wp-block-list" id="block-05beff49-852b-4564-9df3-018c2354c56e"><li><strong>PipeWire</strong> continues to improve with every release and is so robust it can be used for professional and prosumer use. Version 1.0.4</li><li><strong>Ubuntu Studio Installer</strong>‘s included <strong><a data-type="page" href="../../../../ubuntu-studio-installer/#audioconfig">Ubuntu Studio Audio Configuration</a> </strong>utility for fine-tuning the PipeWire setup or changing the configuration altogether now includes the ability to create or remove a dummy audio device. Version 1.9</li></ul>
+<h2 class="wp-block-heading" id="block-c3e434c7-367a-4777-b799-a3fd6a35e1b3">Major Package Upgrades</h2>
+<ul class="wp-block-list" id="block-e855e703-e523-4f63-940a-d1071d6b8dbf"><li><strong>Ardour</strong> version 8.4.0</li><li><strong>Qtractor</strong> version 0.9.39</li><li><strong>OBS Studio </strong>version 30.0.2</li><li><strong>Audacity </strong>version 3.4.2</li><li><strong>digiKam</strong> version 8.2.0</li><li><strong>Kdenlive </strong>version 23.08.5</li><li><strong>Krita </strong>version 5.2.2</li></ul>
+<p class="wp-block-paragraph" id="block-5f0d720e-bce2-4330-9654-b7cd8589e194">There are many other improvements, too numerous to list here. We encourage you to look around the freely-downloadable ISO image.</p>
+<h2 class="wp-block-heading" id="block-8f4aa3cc-9bd2-4090-a685-153ad6761131">Known Issues</h2>
+<ul class="wp-block-list" id="block-c6eb8dde-1349-461b-886c-937bdbed611d"><li>Ubuntu Studio’s classic PulseAudio-JACK configuration cannot be used on Ubuntu Desktop (GNOME) due to a known issue with the ubuntu-desktop metapackage. (LP: #<a href="https://launchpad.net/bugs/2033440">2033440</a>)</li><li>We now discourage the use of the aforementioned classic PulseAudio-JACK configuration as PulseAudio is becoming deprecated with time in favor of PipeWire. PipeWire’s JACK configuration can be disabled to use JACK2 via QJackCTL for advanced users.</li><li>Due to the Ubuntu repositories being in-flux following the time_t transition and xz-utils security issue resolution, some items in the repository are uninstallable or causing other packaging conflicts. The Ubuntu Release Team is working around the clock to help resolve these issues, so patience is required.</li></ul>
+<p class="wp-block-paragraph" id="block-cac00ac7-cbaa-4df0-a2b1-579dfba8e8a8">Official Ubuntu Studio release notes can be found at <a href="../../../../ubuntu-studio-24-04-lts-release-notes/">https://ubuntustudio.org/ubuntu-studio-24-04-LTS-release-notes/</a></p>
+<p class="wp-block-paragraph" id="block-8127ec85-81e1-49ae-8132-7d07e86e6647">Further known issues, mostly pertaining to the desktop environment, can be found at <a href="https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/Kubuntu">https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/Kubuntu</a></p>
+<p class="wp-block-paragraph" id="block-547b9794-57c5-49eb-a8cb-884c89bb51a8">Additionally, the main Ubuntu release notes contain more generic issues: <a href="https://discourse.ubuntu.com/t/noble-numbat-release-notes/39890">https://discourse.ubuntu.com/t/noble-numbat-release-notes/39890</a></p>
+<h2 class="wp-block-heading" id="block-82f8513f-6640-43f9-bde7-5c17da0aa520">How You Can Help</h2>
+<p class="wp-block-paragraph">Please test using the test cases on <a href="https://iso.qa.ubuntu.com">https://iso.qa.ubuntu.com</a>. All you need is a <a href="https://launchpad.net">Launchpad</a> account to get started.</p>
+<p class="wp-block-paragraph">Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. See <a data-id="2615" data-type="post" href="../../../../2023/09/a-message-from-the-project-lead/">this post</a> as to the reasons why and <a data-id="56" data-type="page" href="../../../../contribute/">go here</a> to see how you can contribute financially (options are also in the sidebar).</p>
+<h2 class="wp-block-heading" id="block-c7a21be7-9349-421e-a098-c0d2919f320a">Frequently Asked Questions</h2>
+<p class="wp-block-paragraph" id="block-163f794a-f451-40b0-bbbd-6f26c6cbe8e8"><strong>Q:</strong> Does Ubuntu Studio contain snaps?<br/><strong>A:</strong> Yes. Mozilla’s distribution agreement with Canonical changed, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.</p>
+<p class="wp-block-paragraph">Thunderbird has become a snap this cycle in order for the maintainers to get security patches delivered faster.</p>
+<p class="wp-block-paragraph" id="block-342134d3-a024-4b7b-b768-76c758b20acd">Additionally, Freeshow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system in Launchpad, which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded and included. Therefore, for Freeshow to be included in Ubuntu Studio, it had to be packaged as a snap.</p>
+<p class="wp-block-paragraph" id="block-c5b30c83-d27b-4fd0-a958-bc418f83bf2a"><strong>Q:</strong> If I install this Beta release, will I have to reinstall when the final release comes out?<br/><strong>A:</strong> No. If you keep it updated, your installation will automatically become the final release. However, if Audacity returns to the Ubuntu repositories before final release, then you might end-up with a double-installation of Audacity. Removal instructions of one or the other will be made available in a future post.</p>
+<p class="wp-block-paragraph" id="block-2266cee7-0ea1-49cf-8340-594da42a09d7"><strong>Q</strong>: Will you make an ISO with {my favorite desktop environment}?<br/><strong>A:</strong> To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the <a href="https://ubuntu.com/download/flavours">official flavor for the desktop environment of your choice</a> and use <a href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a> to get Ubuntu Studio – which does *not* convert that flavor to Ubuntu Studio but adds its benefits.</p>
+<p class="wp-block-paragraph" id="block-48669a69-39bc-4971-b46b-c7da87133d24"><strong>Q: </strong>What if I don’t want all these packages installed on my machine?<br/><strong>A: </strong>Simply use the <strong>Ubuntu Studio Installer</strong> to remove the features of Ubuntu Studio you don’t want or need!</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2742 -->
+<article class="post-2717 post type-post status-publish format-standard hentry category-development category-issues category-news category-planetubuntu category-testing" id="post-2717">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/02/updates-for-february-2024/" rel="bookmark">Updates for February 2024</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Feb </div>
+<div class="post-day"> 23 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p class="wp-block-paragraph">As we get to the close of February 2024, we’re also getting close to Feature Freeze for Ubuntu Studio 2024 and, therefore, a closer look at what Ubuntu Studio 24.04 LTS will look like!</p>
+<p class="wp-block-paragraph">Before we get to that, however, we do want to let everyone know that community donations are down. We understand these are trying times for us all, and we just want to remind everyone that the creation and maintenance of Ubuntu Studio does come at some expense, such as electricity, internet, and equipment costs. All of that is in addition to the tireless hours our project leader, Erich Eickmeyer, is putting into this project daily.</p>
+<p class="wp-block-paragraph">Additionally, some recurring donations are failing. We’re not sure if they’re due to expired payment methods or inadequate funds, but we have no way to reach the people whose recurring donations have failed other than this method. So, if you have received any kind of notice, we kindly ask that you would check to see why those donations are failing. If you’d like to cancel, then that’s not a problem either.</p>
+<p class="wp-block-paragraph">If you find Ubuntu Studio useful or agree with its mission, we would ask that you would ask that you would contribute a donation or subscribe using one of the methods below.</p>
+<p class="wp-block-paragraph"><strong>Ubuntu Studio Will Always Remain a Free Download. That Will Not Change. </strong>The work that goes into producing it, however, is <em>not</em> free, and for that reason, we ask for voluntary donations.</p>
+<table align="center" border="0" width="100%"><tr><td align="center" valign="center" width="33%">Donate using PayPal<br/>Donations are Monthly or One-Time</td><td align="center" valign="center" width="33%">Donate using Liberapay<br/><a href="https://liberapay.com/ubuntustudio/donate"><span class="archive-unavailable">Donate using Liberapay</span></a><br/>Donations are<br/>Weekly, Monthly, or Annually</td><td align="center" valign="center" width="33%">Donate using Patreon<br/><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a>Donations are<br/>Monthly</td></tr></table><br/>
+<hr class="wp-block-separator"/>
+<h2 class="wp-block-heading">The New Installer</h2>
+<p class="wp-block-paragraph">Progress has been made on the new installer, and for a while, it <em>was</em> working. However, at this time, the code is entirely in the hands of the Ubuntu Desktop Team at Canonical and we at Ubuntu Studio have no control over it.</p>
+<div class="wp-block-image"><figure class="aligncenter is-resized"><figcaption>This is currently where it gets stuck. We have no control over this at present.</figcaption></figure></div>
+<p class="wp-block-paragraph">Additionally, while we do appreciate testing, no amount of testing or bug reporting will fix this, so we ask that you be patient.</p>
+<h2 class="wp-block-heading">Wallpaper Competition</h2>
+<div class="wp-block-image"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2711" decoding="async" height="360" loading="lazy" src="../../../../assets/archive/wallpapercompetition-24826a50a6.png" width="640"/></figure></div>
+<p class="wp-block-paragraph">Our <a data-id="2709" data-type="post" href="../../../../2024/02/ubuntu-studio-24-04-lts-wallpaper-competition/">Wallpaper Competition</a> for Ubuntu Studio 24.04 LTS is underway! We’ve received a handful of submissions but would love to see more!</p>
+<h2 class="wp-block-heading">Moving from IRC back to Matrix</h2>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-1709" decoding="async" height="129" loading="lazy" src="../../../../assets/archive/1200px-Matrix_logo.svg_-faf021093a.png" width="300"/></figure></div>
+<p class="wp-block-paragraph">Our support chat is moving back from IRC to Matrix! As you may recall, we had a Matrix room as our support chat until recently. However, the entire Ubuntu community has now begun a migration to Matrix for our communication needs, and Ubuntu Studio will be following. Stay tuned for more information to that, but also our links will be changing on the website, and the menu links will default to Matrix in Ubuntu Studio 24.04 LTS’s release.</p>
+<h2 class="wp-block-heading">PulseAudio-Jack/Studio Controls Deprecation</h2>
+<p class="wp-block-paragraph">Beginning in Ubuntu Studio 24.04 LTS, the old PulseAudio-JACK bridging/configuration, while still installable and usable with Studio Controls, will no longer be supported and will not be recommended for use. For most people, the default configuration using PipeWire with the PipeWire-JACK configuration enabled, which can be disabled on-the-fly if one wishes to use JACKd2 with QJackCtl.</p>
+<p class="wp-block-paragraph">While Studio Controls started out as our in-house-built Ubuntu Studio Controls, it is no longer useful as its functionality has largely been replaced by the full low-latency audio integration and bridging PipeWire has provided.</p>
+<hr class="wp-block-separator"/>
+<p class="wp-block-paragraph">With that, we hope our next update will provide you with better news regarding the installer, so keep your eyes on this space!</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2717 -->
+<article class="post-2699 post type-post status-publish format-standard hentry category-development category-issues category-news category-testing" id="post-2699">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2024/02/noble-numbat-updates-for-february/" rel="bookmark">Noble Numbat updates for February</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Feb </div>
+<div class="post-day"> 07 </div>
+<div class="post-year"> 2024 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p class="wp-block-paragraph">Greetings Ubuntu Studio Community!</p>
+<p class="wp-block-paragraph">The GREAT news is that the installer is now working! You can see from the screenshots below that, when you boot, you will be presented with a brand new installer that should be functional.</p>
+<div class="wp-block-image">
+<figure class="aligncenter is-resized"></figure>
+</div>
+<p class="wp-block-paragraph">Unfortunately, when you get to this screen, the branding is a little “off”:</p>
+<div class="wp-block-image">
+<figure class="aligncenter is-resized"></figure>
+</div>
+<p class="wp-block-paragraph">That said, for testing purposes, it should still function, but it does have some rough edges, so we do not recommend installing on a production machine.</p>
+<p class="wp-block-paragraph">Here’s another screenshot:</p>
+<div class="wp-block-image">
+<figure class="aligncenter is-resized"></figure>
+</div>
+<p class="wp-block-paragraph">That said, per <a href="https://discourse.ubuntu.com/t/a-dev-progress-update-on-ubuntu-desktop-provisioning/42183">this discourse discussion</a>, there will be more iterations coming on this installer. So stay tuned.</p>
+<hr class="wp-block-separator has-css-opacity"/>
+<p class="wp-block-paragraph">We’ve got a nice little feature coming to <strong>Ubuntu Studio Audio Configuration </strong>that will help people with their audio routing needs. Currently, in Ubuntu Studio 23.10, your audio will automatically route to the first two channels on your default audio device, which might not be desired.</p>
+<p class="wp-block-paragraph">In <strong>Ubuntu Studio 24.04, </strong>We’re including the ability to create a <strong>Dummy Audio Device</strong> that can be started upon login depending upon your needs. When assigned as the default, this will free-up channels that would normally be assigned to your system audio to be assigned to a null device.</p>
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2700" decoding="async" height="522" loading="lazy" sizes="auto, (max-width: 722px) 100vw, 722px" src="../../../../assets/archive/image-99ae4511a8.png" srcset="../../../../assets/archive/image-99ae4511a8.png 722w" style="width:722px;height:522px" width="722"/></figure>
+</div>
+<p class="wp-block-paragraph">You’ll also notice a brand new interface for Ubuntu Studio Audio Configuration due to GNOME’s new <em>libadwaita</em> engine. This was unintentional, but since it’s very dialog-driven, the change is very intuitive.</p>
+<hr class="wp-block-separator has-css-opacity"/>
+<p class="wp-block-paragraph">We have been working with the Edubuntu Team on providing a new metapackage for Music Education. This is going to be<code> ubuntu-edu-music</code> and includes quite a few educational music packages:</p>
+<ul class="wp-block-list">
+<li><strong>FMIT</strong>: Free Musical Instrument Tuner, a tool for tuning musical Instruments (will be included in <code>ubuntustudio-audio</code> as well!)</li>
+<li><strong>GNOME Metronome</strong>: Exactly what it sounds like (pun unintended): a metronome.</li>
+<li><strong>Minuet: </strong>Ear training for intervals, chords, scales, and more.</li>
+<li><strong>MuseScore: </strong>Create, playback, and print sheet music for free (this one is no stranger to the Ubuntu Studio community)</li>
+<li><strong>Piano Booster: </strong>MIDI player/game that displays musical notes and teaches you how to play piano, optionally using a MIDI keyboard.</li>
+<li><strong>Solfege: </strong>Ear training program for harmonic and melodic intervals, chords, scales, and rhythms.</li>
+</ul>
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2701" decoding="async" height="842" loading="lazy" sizes="auto, (max-width: 922px) 100vw, 922px" src="../../../../assets/archive/image-99ae4511a8.png" srcset="../../../../assets/archive/image-99ae4511a8.png 922w, ../../../../assets/archive/image-768x701-93d94d8bc4.png 768w" style="width:692px;height:542px" width="922"/></figure>
+</div>
+<p class="wp-block-paragraph"><em>We do want to note how closely tied we are to the Edubuntu project: Our project leader, Erich Eickmeyer, and Edubuntu’s project leader, Amy Eickmeyer, are a married couple. In addition to being our project leader, Erich does a lot of the day-to-day operations as the Technical Lead for Edubuntu.</em></p>
+<hr class="wp-block-separator has-css-opacity"/>
+<p class="wp-block-paragraph">That’s what we have for now. We are getting closer to release and 24.04 LTS is turning out to be an amazing release. With the improvements coming, we hope everything you could possibly need for content creation will be configured for you to use out of the box.</p>
+<hr class="wp-block-separator has-css-opacity"/>
+<p class="wp-block-paragraph">None of these improvements could be done without your financial support. If you could, we ask that you please consider giving a donation, joining our Patreon, or consider donating monthly <a data-id="56" data-type="page" href="../../../../contribute/">here</a> or at the links on the sidebar.</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2699 -->
+<article class="post-2685 post type-post status-publish format-standard hentry category-development category-issues category-news category-planetubuntu category-testing" id="post-2685">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2023/12/noble-numbat-updates-for-december/" rel="bookmark">Noble Numbat Updates for December</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Dec </div>
+<div class="post-day"> 14 </div>
+<div class="post-year"> 2023 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p class="wp-block-paragraph"><strong>UPDATE: </strong>The boot issues have been fixed, however, the installer frontend is not yet working <a href="https://launchpad.net/bugs/2043915">due to a known bug</a>. This is true for Ubuntu Desktop Noble Numbat as well. If you wish to test the installation, it must be tested with subiquity. This can be done with:</p>
+<pre class="wp-block-preformatted">sudo snap install subiquity --classic
+sudo subiquity</pre>
+<p class="wp-block-paragraph">However, the live .iso image is now functioning.</p>
+<hr class="wp-block-separator"/>
+<div class="wp-block-image"><figure class="alignright size-full is-resized"><img alt="" class="wp-image-2374" decoding="async" height="197" loading="lazy" src="../../../../assets/archive/studiotag-a00a2b631e.png" width="128"/></figure></div>
+<p class="wp-block-paragraph">Greetings to our community!</p>
+<p class="wp-block-paragraph">We’re working diligently on getting ready for the next Long-Term Support release of Ubuntu Studio, right now codenamed Noble Numbat, which will become 24.04 LTS in April.</p>
+<p class="wp-block-paragraph">One of the things we are putting our energy into is moving away from the Ubiquity Installer, due to be sunset, and to the modern Subiquity installer, which has a technical caveat: it’s text-only. However, the Ubuntu Desktop team came up with a wonderful solution: Ubuntu Desktop Installer. It’s a flutter-based frontend to Subiquity which was released as the default installer experience for Ubuntu Desktop 23.04. Along with that, Ubuntu Budgie also released their own version, the Ubuntu Budgie Installer, which is done as an add-on to the Ubuntu Desktop Installer, and released that as their default installation experience for Ubuntu Budgie 23.10.</p>
+<p class="wp-block-paragraph">In following that lead, we have decided to change our installation experience to the Ubuntu Studio System Installer, which is built upon the work that Ubuntu Budgie and Ubuntu Desktop teams have already done. This will make us the first non-GNOME-based flavor to use this installation. However, in doing the switchover on our daily builds, we have run into some breakage.</p>
+<p class="wp-block-paragraph">Right now, <strong><a data-id="http://launchpad.net/bugs/2046386" data-type="URL" href="http://launchpad.net/bugs/2046386" rel="noopener noreferrer" target="_blank">our daily .iso images boot to a black screen with a mouse cursor.</a></strong> In other words, they do not work. Additionally, you cannot login to a virtual terminal to diagnose the issue via logs. This is because, upon extracting the .iso image and included squashfs file, we found out that the default live user (normally named “ubuntu-studio”) is not being created upon image build.</p>
+<p class="wp-block-paragraph">We do not expect this issue to be resolved until January. This is because the people that we need help to resolve this issue (Ubuntu Desktop team and Ubuntu Foundations team) are employees at Canonical. Canonical’s developers are mandated to take the final two weeks of every year off, which is why the yy.04 cycles are slightly longer than the yy.10 cycles.</p>
+<p class="wp-block-paragraph">If, for whatever reason, we cannot get this resolved, we will find another path. That said, we request that since this is a known bug and that a <a data-id="http://launchpad.net/bugs/2046386" data-type="URL" href="http://launchpad.net/bugs/2046386" rel="noopener noreferrer" target="_blank">bug report exists</a>, please do not file any further bug reports, and please do not attempt any further testing on our .iso images for Noble Numbat (future 24.04) as the .iso images are failing until further notice.</p>
+<p class="wp-block-paragraph">Please watch our accounts on <a data-id="https://x.com/ubuntustudio" data-type="URL" href="https://x.com/ubuntustudio" rel="noopener noreferrer" target="_blank">x (formerly known as twitter)</a> or <a data-id="https://mastodon.art/@ubuntustudio" data-type="URL" href="https://mastodon.art/@ubuntustudio" rel="noopener noreferrer" target="_blank">mastodon.art</a> for further updates.</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2685 -->
+<article class="post-2678 post type-post status-publish format-standard hentry category-issues category-news category-planetubuntu" id="post-2678">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2023/10/community-updates-october-2023/" rel="bookmark">Community Updates October 2023</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Oct </div>
+<div class="post-day"> 24 </div>
+<div class="post-year"> 2023 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p class="wp-block-paragraph">In consideration of some ongoing issues, we thought we’d give some insight into a few things going on right now.</p>
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="Circular icon with arrows indicating refresh or synchronization, featuring a central horizontal bar." class="wp-image-2681" decoding="async" height="128" loading="lazy" src="../../../../assets/archive/system-software-update-8a38230b8b.png" style="width:128px;height:131px" width="126"/></figure>
+</div>
+<h2 class="wp-block-heading">Upgrades to 23.10</h2>
+<p class="wp-block-paragraph">Unfortunately, as of this writing, upgrades to 23.10 have not yet been enabled due to a blocking bug in the release upgrader. The fix is in place, but must be manually verified by the team in charge of the release upgrader only after the new development cycle opens up for 24.04. For more details, please see the <a href="https://discourse.ubuntu.com/t/mantic-minotaur-23-10-release-status-tracking/37887">Ubuntu Discourse</a>.</p>
+<h2 class="wp-block-heading">Closure of Matrix Rooms</h2>
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="[matrix] logo in bold white text, outlined in black, set against a black background." class="wp-image-1709" decoding="async" height="516" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="../../../../assets/archive/1200px-Matrix_logo.svg_-be0fc1dda3.png" srcset="../../../../assets/archive/1200px-Matrix_logo.svg_-be0fc1dda3.png 1200w, ../../../../assets/archive/1200px-Matrix_logo.svg_-1024x440-337d2cf8a2.png 1024w, ../../../../assets/archive/1200px-Matrix_logo.svg_-768x330-a7cf9e17b3.png 768w" style="width:198px;height:85px" width="1200"/></figure>
+</div>
+<p class="wp-block-paragraph">Due to the disabling of Libera’s Matrix to IRC bridge, we had to make the hard decision to close the Matrix rooms since we want to keep our support and communication rooms unified. While we would like to return to Matrix someday, this is something that is on hold for now. There are plans in the larger Ubuntu community, in cooperation with Canonical, to unify all communication platforms between the community and Canonical, so stay tuned for that.</p>
+<h2 class="wp-block-heading">Closure of the Ubuntu Studio Café (offtopic chat)</h2>
+<div class="wp-block-image">
+<figure class="alignright size-full"><img alt="Two speech bubbles in blue and light blue colors, representing communication or messaging." class="wp-image-2680" decoding="async" height="121" loading="lazy" src="../../../../assets/archive/internet-chat-2449422fed.png" width="128"/></figure>
+</div>
+<p class="wp-block-paragraph">What started out as the <code>#ubuntustudio-offtopic</code> channel on IRC, the Ubuntu Studio Café was intended to be a place where the community could simply socialize and chat about whatever they wanted so long as the <a href="https://wiki.ubuntu.com/IRC/Guidelines">IRC Guidelines</a> and the <a href="https://ubuntu.com/community/ethos/code-of-conduct">Ubuntu Code of Conduct</a> were still followed. However, we started to realize that people became confused between this channel and the support channel, <code>#ubuntustudio</code>, and would often use them interchangeably. While support wasn’t allowed in the <em>offtopic</em> channel, people were asking for support in the offtopic channel, and often going offtopic (chatting without support specifically) in the <em>support</em> channel.</p>
+<p class="wp-block-paragraph">Additionally, neither channel sees much traffic, with the support channel understandably seeing most of the traffic.</p>
+<p class="wp-block-paragraph">Therefore, after a discussion on the <a href="https://lists.ubuntu.com/archives/ubuntu-studio-users/2023-October/011872.html">Ubuntu Studio Users Mailing List</a>, it has been decided to close <code>#ubuntustudio-offtopic</code> and combine much of its function with the main support channel, making the the support channel an <em>on-topic</em> <em>support and discussion </em>channel, as long as the discussion is related to Ubuntu Studio and creativity, meaning using its tools and helping each other use the included tools. For offtopic non-Ubuntu Studio discussion, the <code>#ubuntu-offtopic</code> channel exists and anyone is welcome.</p>
+<p class="wp-block-paragraph">This closure will occur this Friday, October 27th, 2023.</p>
+<h2 class="wp-block-heading">More on Backports</h2>
+<p class="wp-block-paragraph">As stated in the Ubuntu 23.10 Release Announcement, the Ubuntu Studio Backports PPA is in the process of being sunset in favor of using the official Ubuntu Backports repository. However, the Backports repository only works for LTS releases and for good reason. There are a few requirements for backporting:</p>
+<ul class="wp-block-list">
+<li>It must be an application which already exists in the Ubuntu repositories</li>
+<li>It must be an application which would not otherwise qualify for a simple bugfix, which would then qualify it to be a Stable Release Update. This means it must have new features.</li>
+<li>It must not rely on new libraries or new versions of libraries.</li>
+<li>It must exist within a later supported release or the development release of Ubuntu.</li>
+</ul>
+<p class="wp-block-paragraph">If you have a suggestion for an application for which to backport that meets those requirements, feel free to <a href="https://lists.ubuntu.com/archives/ubuntu-studio-users/">join and email the Ubuntu Studio Users Mailing List</a> with your suggestion with the tag “[BPO]” at the beginning of the subject line. <strong>Backports to 22.04 LTS will close with the</strong> <strong>release of 24.04 LTS at which time backports to 24.04 LTS will open.</strong> Additionally, <strong>suggestions must pertain to Ubuntu Studio and preferably must be applications included with Ubuntu Studio. Suggestions can be rejected at the Project Leader’s discretion.</strong></p>
+<p class="wp-block-paragraph">We are also considering sunsetting the Ardour Backports PPA in favor of only backporting Ardour’s point releases. For major upgrades, we recommend subscribing to Ardour’s official releases at <a href="https://ardour.org">ardour.org</a> for as little as $1 USD per month.</p>
+<hr class="wp-block-separator has-css-opacity"/>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2678 -->
+<article class="post-2661 post type-post status-publish format-standard hentry category-issues category-news category-planetubuntu category-release-notes" id="post-2661">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2023/10/ubuntu-studio-23-10-released/" rel="bookmark">Ubuntu Studio 23.10 Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Oct </div>
+<div class="post-day"> 12 </div>
+<div class="post-year"> 2023 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2657" decoding="async" height="297" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../../../../assets/archive/finalbanner-820ca29170.png" srcset="../../../../assets/archive/finalbanner-820ca29170.png 800w, ../../../../assets/archive/finalbanner-768x285-6937318827.png 768w" style="width:600px;height:223px" width="800"/></figure>
+</div>
+<p class="wp-block-paragraph" id="block-08eb94aa-8521-4ed2-adb1-72f6f4094411">The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 23.10, code-named “Mantic Minotaur”. This marks Ubuntu Studio’s 33rd release. This release is a regular release and as such, it is supported for 9 months (until July 2024).</p>
+<p class="wp-block-paragraph" id="block-895e2f57-e719-450c-a4c8-9405017a7e75">Since it’s just out, you may experience some issues, so you might want to wait a bit before upgrading. Please see the <a href="../../../../ubuntu-studio-23-10-release-notes/">release notes</a> for a more-complete list of changes and known issues.</p>
+<p class="wp-block-paragraph" id="block-aef9a406-e305-4f97-a130-f522c2f1ce7e">You can download Ubuntu Studio 23.10 from our <a href="../../../../download/">download page</a>.</p>
+<h2 class="wp-block-heading">Upgrading</h2>
+<p class="wp-block-paragraph">Instructions for upgrading are included in the <a href="../../../../ubuntu-studio-23-10-release-notes/#upgrading">release notes</a>. </p>
+<h2 class="wp-block-heading" id="block-f6f8611e-6249-4e6d-984d-31bed9991b02">New This Release</h2>
+<h3 class="wp-block-heading">Ubiquity System Installer Returns</h3>
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="" class="wp-image-2664" decoding="async" height="800" loading="lazy" sizes="auto, (max-width: 1280px) 100vw, 1280px" src="../../../../assets/archive/UbiquityDM-e92320742d.png" srcset="../../../../assets/archive/UbiquityDM-e92320742d.png 1280w, ../../../../assets/archive/UbiquityDM-1024x640-ff52b4c776.png 1024w, ../../../../assets/archive/UbiquityDM-768x480-f4c6a28e7a.png 768w, ../../../../assets/archive/UbiquityDM-1200x750-a6e932908f.png 1200w" style="width:513px;height:321px" width="1280"/></figure>
+</div>
+<p class="wp-block-paragraph">In the days where we used Xfce as our default desktop environment, our default system installer was one developed and used by most Ubuntu flavors called Ubiquity. However, when we switched to KDE’s Plasma Desktop as our default desktop environment, we wished to use the Qt version, but we found out it was hardcoded for Kubuntu’s branding. With that, we partnered with Lubuntu, which also uses a Qt-based desktop called LXQt, to use the Qt-based Calamares installer.<br/><br/>Unfortunately, we found that, despite the customization and user experience it provided, it lacked a few features Ubiquity provides:</p>
+<ul class="wp-block-list">
+<li>A language chooser at boot, which changes the language for the live session and installer alike</li>
+<li>An OEM mode for computer manufacturers</li>
+<li>The ability to install without running the live session</li>
+</ul>
+<p class="wp-block-paragraph">This release, we worked hard to make sure the first time you boot Ubuntu Studio 23.10 is a pleasing one and that everything is themed correctly, including pushing changes to Ubiquity itself so that the GTK version of Ubiquity would work with our default theming as well as fixing a bug that affected other Ubuntu flavors with dark themes.</p>
+<p class="wp-block-paragraph">For the next release, we hope to switch to the same installer <a href="https://ubuntu.com/desktop" rel="noopener noreferrer" target="_blank">Ubuntu Desktop</a> (GNOME) and<a href="https://ubuntubudgie.org/" rel="noopener noreferrer" target="_blank"> Ubuntu Budgie</a> are using, which is a graphical frontend for the text-based Subiquity installer used in <a data-id="https://ubuntu.com/server" data-type="URL" href="https://ubuntu.com/server" rel="noopener noreferrer" target="_blank">Ubuntu Server</a>. We believe that unifying under a single codebase makes maintenance easier and creates a higher-quality experience for everyone.</p>
+<h3 class="wp-block-heading">PipeWire Continues to Get Stronger</h3>
+<div class="wp-block-image">
+<figure class="alignright size-large is-resized"><img alt="" class="wp-image-2766" decoding="async" height="223" loading="lazy" sizes="auto, (max-width: 1024px) 100vw, 1024px" src="../../../../assets/archive/Pipewire_logo.svg_-1024x223-7df6de4a2b.png" srcset="../../../../assets/archive/Pipewire_logo.svg_-1024x223-7df6de4a2b.png 1024w, ../../../../assets/archive/Pipewire_logo.svg_-768x168-58fc484313.png 768w, ../../../../assets/archive/Pipewire_logo.svg_-1536x335-23b82743a0.png 1536w, ../../../../assets/archive/Pipewire_logo.svg_-1200x262-decfcfbd0a.png 1200w, ../../../../assets/archive/Pipewire_logo.svg_-821a791c4d.png 1920w" style="width:391px;height:84px" width="1024"/></figure>
+</div>
+<p class="wp-block-paragraph">PipeWire has gained numerous improvements, including fixes for prosumer and professional audio. The JACK compatibility now performs in real-time, and some FireWire features have now been implemented.</p>
+<p class="wp-block-paragraph">We also include a new utility, called the <strong>Ubuntu Studio Audio Configuration</strong> utility, found in the Ubuntu Studio Information menu. This can be used to configure the default <em>PipeWire Quantum</em> value, Enable or Disable the PipeWire-JACK compatibility layer (handy for using JACK by itself), or switch to the classic PulseAudio-JACK setup that was the default prior to 23.04. <a data-type="page" href="../../../../ubuntu-studio-installer/#audioconfig">Click here for more information about that utility</a></p>
+<h3 class="wp-block-heading">In the Repositories: QPrompt</h3>
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="" class="wp-image-2665" decoding="async" height="836" loading="lazy" sizes="auto, (max-width: 1288px) 100vw, 1288px" src="../../../../assets/archive/image-d1e8b1a42c.png" srcset="../../../../assets/archive/image-d1e8b1a42c.png 1288w, ../../../../assets/archive/image-1024x665-c21ba3331b.png 1024w, ../../../../assets/archive/image-768x498-586c360873.png 768w, ../../../../assets/archive/image-1200x779-694324050c.png 1200w" style="width:322px;height:209px" width="1288"/></figure>
+</div>
+<p class="wp-block-paragraph"><strong>QPrompt</strong> is a Qt-based teleprompter application now available in the repositories. While a snap version does exist and is installable from Discover, the version in the repositories is more up-to-date. Since Discover does not see the version in the repositories, it needs to be installed from the command line by issuing the following command:</p>
+<pre class="wp-block-preformatted">sudo apt install qprompt</pre>
+<h2 class="wp-block-heading" id="block-5343b75e-3622-4119-8703-ed42bc88528c">Backports PPA is Now Deprecated</h2>
+<p class="wp-block-paragraph" id="block-b5959b39-e206-4389-8721-dba32c9c68af">As stated in the release announcement of Ubuntu Studio 23.04, that release was the last release in which packages would be backported to the Ubuntu Studio Backports PPA. As of this release, we will no longer be backporting packages from the next release to regular releases such as this release. As such, the backports PPA items have been removed from Ubuntu Studio Installer for this release. This simply means a longer wait for new software and that interval will be six months for regular releases.</p>
+<p class="wp-block-paragraph">In the future, we plan to utilize the official Ubuntu Backports Repository and backporting newer package versions there, except for Ardour Backports when new whole versions are released as they would still be backported to our Ardour Backports PPA. <strong>The Ubuntu Backports Repository only supports LTS releases</strong>. Therefore, we plan to backport only to 22.04 LTS and, in the future, only 24.04 LTS using the backports repository once it releases.</p>
+<p class="wp-block-paragraph">Furthermore, as of today, backports to the Backports PPA for 23.04 have stopped, and software for 23.04 in that PPA will be deleted when 23.04 goes End-Of-Life (EOL) in January 2024. If you would like newer software and are running 23.04, we encourage you to upgrade when you receive the notification.</p>
+<h3 class="wp-block-heading">Plasma Desktop Backports</h3>
+<p class="wp-block-paragraph">Since we share the Desktop Environment with Kubuntu, simply adding the Kubuntu Backports will help you with keeping the desktop environment and its components up to date with the latest versions:</p>
+<ul class="wp-block-list">
+<li><code>sudo add-apt-repository ppa:kubuntu-ppa/backports</code></li>
+<li><code>sudo apt upgrade</code></li>
+</ul>
+<h3 class="wp-block-heading">More Updates</h3>
+<p class="wp-block-paragraph">There are many more updates not covered here but are mentioned in the <a href="../../../../ubuntu-studio-23-10-release-notes/">Release Notes</a>. We highly recommend reading those release notes so you know what has been updated and know any known issues that you may encounter.</p>
+<h2 class="wp-block-heading">Get Involved!</h2>
+<p class="wp-block-paragraph">A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! <a href="../../../../contribute/">Check out all the ways you can contribute!</a></p>
+<p class="wp-block-paragraph">Our project leader, Erich Eickmeyer, is now working on Ubuntu Studio part-time, and is hoping that the users of Ubuntu Studio can give enough to generate a monthly part-time income. Your donations are appreciated! If other distributions can do it, surely we can! See the sidebar for ways to give!</p>
+<h2 class="wp-block-heading">Special Thanks</h2>
+<p class="wp-block-paragraph">Huge special thanks for this release go to:</p>
+<ul class="wp-block-list">
+<li><strong>Eylul Dogruel</strong>: Artwork, Graphics Design</li>
+<li><strong>Ross Gammon</strong>: Upstream Debian Developer, Testing, Email Support</li>
+<li><strong>Sebastien Ramacher</strong>:<strong> </strong>Upstream Debian Developer</li>
+<li><strong>Dennis Braun</strong>: Upstream Debian Maintainer</li>
+<li><strong>Rik Mills</strong>: Kubuntu Council Member, help with Plasma desktop</li>
+<li><strong>Len Ovens:</strong> Studio Controls</li>
+<li><strong>Mauro Gaspari</strong>: Tutorials, Promotion, and Documentation, Testing</li>
+<li><strong>Krytarik Raido</strong>: IRC Moderator, Mailing List Moderator</li>
+<li><strong>Erich Eickmeyer</strong>: Project Leader, Packaging, Development, Direction, Treasurer</li>
+</ul>
+<h2 class="wp-block-heading" id="faq">Frequently Asked Questions</h2>
+<p class="wp-block-paragraph"><strong>Q:</strong> Does Ubuntu Studio contain snaps?<br/><strong>A:</strong> Yes. Mozilla’s distribution agreement with Canonical changed about a year ago, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.</p>
+<p class="wp-block-paragraph">Additionally, FreeShow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded to the snap store. Therefore, for FreeShow to be included in Ubuntu Studio, it had to be packaged as a snap.</p>
+<p class="wp-block-paragraph"><strong>Q</strong>: Will you ever make an ISO image with {my favorite desktop environment}?<br/><strong>A:</strong> To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the <a href="https://ubuntu.com/download/flavours">official flavor for the desktop environment of your choice</a> and use <a href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a> to get Ubuntu Studio. <em>Please note that this process does not convert that flavor to Ubuntu Studio but adds its tools, features, and benefits to the existing flavor installation</em>.</p>
+<p class="wp-block-paragraph"><strong>Q: </strong>What if I don’t want all these packages installed on my machine?<br/><strong>A: </strong>Simply use the <strong><a data-id="1972" data-type="page" href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a></strong> to remove the features of Ubuntu Studio you don’t want or need by unchecking the boxes!</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2661 -->
+<article class="post-2637 post type-post status-publish format-standard hentry category-development category-issues category-news category-planetubuntu category-release-notes category-testing" id="post-2637">
+<header class="entry-header">
+<h2 class="entry-title"><a href="../../../../2023/09/ubuntu-studio-23-10-beta-released/" rel="bookmark">Ubuntu Studio 23.10 Beta Released</a></h2>
+<div class="post-categories"> <span class="cat-links">in <a href="../../../development/" rel="category tag">Development</a>, <a href="../../" rel="category tag">Known Issues</a>, <a href="../../../news/" rel="category tag">News</a>, <a href="../../../planetubuntu/" rel="category tag">Planet Ubuntu</a>, <a href="../../../release-notes/" rel="category tag">Release Notes</a>, <a href="../../../development/testing/" rel="category tag">Testing</a></span> </div>
+<div class="post-date">
+<div class="post-month"> Sep </div>
+<div class="post-day"> 22 </div>
+<div class="post-year"> 2023 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<div class="wp-block-image" id="block-85f39608-c985-4310-86d5-00b9690ffde7"><figure class="aligncenter size-full is-resized"><img alt="" class="wp-image-2621" decoding="async" height="262" loading="lazy" src="../../../../assets/archive/betabanner-f8afd9549a.png" width="708"/></figure></div>
+<p class="wp-block-paragraph" id="block-dfae7f3f-d386-4297-b510-560ae7fce8a5">The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 23.10, codenamed “Mantic Minotaur”.</p>
+<p class="wp-block-paragraph" id="block-ebf85cba-74ad-4dc6-a731-f595c9f28a72">While this beta is reasonably free of any showstopper installer bugs, you may find some bugs within. This image is, however, mostly representative of what you will find when Ubuntu Studio 23.10 is released on October 12, 2023.</p>
+<h2 class="wp-block-heading" id="block-6ca66e3a-8d42-42a8-a0cf-a8ed86e6025f">Special Notes</h2>
+<p class="wp-block-paragraph" id="block-708043b1-523e-4fb9-92ca-720e3316371a">The Ubuntu Studio 23.10 disk image (ISO) exceeds 4 GB and cannot be downloaded to some file systems such as FAT32, and may not be readable when burned to a DVD. For this reason, we recommend downloading to a compatible file system. When creating a boot medium, we recommend <a href="https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview">creating a bootable USB stick</a> with the ISO image, or burning to a Dual-Layer DVD.</p>
+<p class="wp-block-paragraph" id="block-fa4be379-b904-4919-9502-c73469ca31ef">Images can be obtained from this link: <a href="https://cdimage.ubuntu.com/ubuntustudio/releases/23.10/beta/" rel="noopener noreferrer" target="_blank">https://cdimage.ubuntu.com/ubuntustudio/releases/23.10/beta/</a></p>
+<p class="wp-block-paragraph" id="block-bf39c734-e080-4549-9621-044e9241d48c">Full updated information, including <strong>Upgrade Instructions,</strong> are available in the <strong><a href="../../../../ubuntu-studio-23-10-release-notes/">Release Notes</a></strong><a href="https://wiki.ubuntu.com/GroovyGorilla/Beta/UbuntuStudio">.</a></p>
+<h2 class="wp-block-heading" id="block-aaaf14ed-800d-473e-abc2-4f2db719e0d7">New Features This Release</h2>
+<ul class="wp-block-list" id="block-05beff49-852b-4564-9df3-018c2354c56e"><li><strong>PipeWire</strong>‘s JACK support is now drastically improved and includes a real-time bridge between the JACK and ALSA components of PipeWire, and continues to improve with every release. Version 0.3.79</li><li><strong>Ubuntu Studio Installer </strong>now includes an <strong><a data-type="page" href="../../../../ubuntu-studio-installer/#audioconfig">Ubuntu Studio Audio Configuration</a> </strong>utility for fine-tuning the PipeWire setup or changing the configuration altogether. Version 1.9</li><li><strong>QPrompt</strong> is now, while not included in the Ubuntu Studio .iso image, available in the repositories. QPrompt is free teleprompter software for video recording and television studios. Version 1.1.6</li></ul>
+<h2 class="wp-block-heading" id="block-c3e434c7-367a-4777-b799-a3fd6a35e1b3">Major Package Upgrades</h2>
+<ul class="wp-block-list" id="block-e855e703-e523-4f63-940a-d1071d6b8dbf"><li><strong>Ardour</strong> version 7.5.0</li><li><strong>Qtractor</strong> version 0.9.35</li><li><strong>OBS Studio </strong>version 29.1.3</li><li><strong>Audacity </strong>version 3.3.3</li><li><strong>digiKam</strong> version 8.1.0</li><li><strong>Kdenlive </strong>version 23.08.1</li><li><strong>Krita </strong>version 5.1.5</li></ul>
+<p class="wp-block-paragraph" id="block-5f0d720e-bce2-4330-9654-b7cd8589e194">There are many other improvements, too numerous to list here. We encourage you to look around the freely-downloadable ISO image.</p>
+<h2 class="wp-block-heading" id="block-8f4aa3cc-9bd2-4090-a685-153ad6761131">Known Issues</h2>
+<ul class="wp-block-list" id="block-c6eb8dde-1349-461b-886c-937bdbed611d"><li>Ubuntu Studio’s classic PulseAudio-JACK configuration cannot be used on Ubuntu Desktop (GNOME) due to a known issue with the ubuntu-desktop metapackage. (LP: #<a href="https://launchpad.net/bugs/2033440">2033440</a>)</li></ul>
+<p class="wp-block-paragraph" id="block-cac00ac7-cbaa-4df0-a2b1-579dfba8e8a8">Official Ubuntu Studio release notes can be found at <a href="../../../../ubuntu-studio-23-10-release-notes/">https://ubuntustudio.org/ubuntu-studio-23-10-release-notes/</a></p>
+<p class="wp-block-paragraph" id="block-8127ec85-81e1-49ae-8132-7d07e86e6647">Further known issues, mostly pertaining to the desktop environment, can be found at <a href="https://wiki.ubuntu.com/ManticMinotaur/ReleaseNotes/Kubuntu">https://wiki.ubuntu.com/ManticMinotaur/ReleaseNotes/Kubuntu</a></p>
+<p class="wp-block-paragraph" id="block-547b9794-57c5-49eb-a8cb-884c89bb51a8">Additionally, the main Ubuntu release notes contain more generic issues: <a href="https://discourse.ubuntu.com/t/mantic-minotaur-release-notes/35534">https://discourse.ubuntu.com/t/mantic-minotaur-release-notes/35534</a></p>
+<h2 class="wp-block-heading" id="block-82f8513f-6640-43f9-bde7-5c17da0aa520">How You Can Help</h2>
+<p class="wp-block-paragraph">Please test using the test cases on <a href="https://iso.qa.ubuntu.com">https://iso.qa.ubuntu.com</a>. All you need is a <a href="https://launchpad.net">Launchpad</a> account to get started.</p>
+<p class="wp-block-paragraph">Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. See <a data-id="2615" data-type="post" href="../../../../2023/09/a-message-from-the-project-lead/">this post</a> as to the reasons why and <a data-id="56" data-type="page" href="../../../../contribute/">go here</a> to see how you can contribute financially (options are also in the sidebar).</p>
+<h2 class="wp-block-heading" id="block-c7a21be7-9349-421e-a098-c0d2919f320a">Frequently Asked Questions</h2>
+<p class="wp-block-paragraph" id="block-163f794a-f451-40b0-bbbd-6f26c6cbe8e8"><strong>Q:</strong> Does Ubuntu Studio contain snaps?<br/><strong>A:</strong> Yes. Mozilla’s distribution agreement with Canonical changed, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.</p>
+<p class="wp-block-paragraph" id="block-342134d3-a024-4b7b-b768-76c758b20acd">Additionally, Freeshow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system in Launchpad, which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded and included. Therefore, for Freeshow to be included in Ubuntu Studio, it had to be packaged as a snap.</p>
+<p class="wp-block-paragraph" id="block-c5b30c83-d27b-4fd0-a958-bc418f83bf2a"><strong>Q:</strong> If I install this Beta release, will I have to reinstall when the final release comes out?<br/><strong>A:</strong> No. If you keep it updated, your installation will automatically become the final release. However, if Audacity returns to the Ubuntu repositories before final release, then you might end-up with a double-installation of Audacity. Removal instructions of one or the other will be made available in a future post.</p>
+<p class="wp-block-paragraph" id="block-2266cee7-0ea1-49cf-8340-594da42a09d7"><strong>Q</strong>: Will you make an ISO with {my favorite desktop environment}?<br/><strong>A:</strong> To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the <a href="https://ubuntu.com/download/flavours">official flavor for the desktop environment of your choice</a> and use <a href="../../../../ubuntu-studio-installer/">Ubuntu Studio Installer</a> to get Ubuntu Studio.</p>
+<p class="wp-block-paragraph" id="block-48669a69-39bc-4971-b46b-c7da87133d24"><strong>Q: </strong>What if I don’t want all these packages installed on my machine?<br/><strong>A: </strong>Simply use the <strong>Ubuntu Studio Installer</strong> to remove the features of Ubuntu Studio you don’t want or need!</p>
+</div><!-- .entry-content -->
+<footer class="entry-footer">
+</footer><!-- .entry-footer -->
+</article><!-- #post-2637 -->
+<nav aria-label="Posts" class="navigation posts-navigation">
+<h2 class="screen-reader-text">Posts navigation</h2>
+<div class="nav-links"><div class="nav-previous"><a href="https://web.archive.org/web/*/https://ubuntustudio.org/category/issues/page/3/">Older posts</a></div><div class="nav-next"><a href="../../">Newer posts</a></div></div>
+</nav>
+</main><!-- #main -->
+</div><!-- #primary -->
+<aside class="sidebar widget-area col-lg-4" id="secondary" role="complementary">
+<section class="widget widget_search" id="search-2"><h2 class="widget-title">Search</h2><form action="../../../../search/" class="search-form" method="get" role="search">
+<label>
+<span class="screen-reader-text">Search for:</span>
+<input class="search-field" name="s" placeholder="Search …" type="search" value=""/>
+</label>
+<input class="search-submit" type="submit" value="Search"/>
+</form></section>
+<section class="widget widget_recent_entries" id="recent-posts-2">
+<h2 class="widget-title">Recent</h2>
+<ul>
+<li>
+<a href="../../../../2026/05/ubuntu-studios-new-home-whats-changing-and-why/">Ubuntu Studio’s New Home: What’s Changing and Why</a>
+</li>
+<li>
+<a href="../../../../2026/04/ubuntu-studio-26-04-lts-released/">Ubuntu Studio 26.04 LTS Released</a>
+</li>
+<li>
+<a href="../../../../2026/03/ubuntu-studio-26-04-lts-beta-released/">Ubuntu Studio 26.04 LTS Beta Released</a>
+</li>
+<li>
+<a href="../../../../2026/01/ubuntu-studio-25-04-has-reached-end-of-life-eol/">Ubuntu Studio 25.04 Has Reached End-Of-Life (EOL)</a>
+</li>
+<li>
+<a href="../../../../2025/12/coming-to-26-04-lts-three-layouts/">Coming to 26.04 LTS: Three Layouts</a>
+</li>
+</ul>
+</section><section class="widget widget_categories" id="categories-2"><h2 class="widget-title">Categories</h2>
+<ul>
+<li class="cat-item cat-item-6"><a href="../../../development/">Development</a>
+</li>
+<li class="cat-item cat-item-3 current-cat"><a aria-current="page" href="../../">Known Issues</a>
+</li>
+<li class="cat-item cat-item-1"><a href="../../../news/">News</a>
+</li>
+<li class="cat-item cat-item-9"><a href="../../../planetubuntu/">Planet Ubuntu</a>
+</li>
+<li class="cat-item cat-item-4"><a href="../../../release-notes/">Release Notes</a>
+</li>
+<li class="cat-item cat-item-10"><a href="../../../security/">Security</a>
+</li>
+<li class="cat-item cat-item-7"><a href="../../../development/testing/">Testing</a>
+</li>
+</ul>
+</section><section class="widget widget_nav_menu" id="nav_menu-3"><h2 class="widget-title">Places</h2><div class="menu-social-container"><ul class="menu" id="menu-social"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1761" id="menu-item-1761"><a href="https://twitter.com/ubuntustudio">Twitter</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1762" id="menu-item-1762"><a href="https://www.facebook.com/Ubuntustudio">Facebook</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1763" id="menu-item-1763"><a href="https://mastodon.art/@ubuntustudio">Mastodon</a></li>
+</ul></div></section><section class="widget_text widget widget_custom_html" id="custom_html-6"><h2 class="widget-title">Donate</h2><div class="textwidget custom-html-widget"><table align="center" width="100%"><tr><td align="center"><div class="wp-block-image"><figure class="aligncenter is-resized"><img alt="" class="wp-image-2127" height="38" src="../../../../assets/archive/1024px-PayPal_logo.svg_-fbc1c1f374.png" width="143"/></figure></div></td></tr><tr><td align="center">
+<br/></td></tr><tr><td align="center">
+<br/><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></td></tr></table></div></section> </aside>
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget wp_ubuntustudio_social_widget" id="wp_ubuntustudio_social_widget-5"><h2 class="sr-only">Social media links</h2><ul class="social-media"><li>
+<a href="https://twitter.com/ubuntustudio"><span>Twitter  </span></a>
+</li><li>
+<a href="https://www.facebook.com/Ubuntustudio"><span>Facebook  </span></a>
+</li><li>
+<a href="https://mastodon.art/@ubuntustudio"><span>Mastodon  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li></ul></section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2022 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>

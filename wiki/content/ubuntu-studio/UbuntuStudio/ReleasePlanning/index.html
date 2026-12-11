@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>UbuntuStudio/ReleasePlanning - Ubuntu Wiki – Ubuntu Studio</title>
+
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify{text-align:justify;}
+
+</style>
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+
+</style>
+<link href="../../../../../assets/archive/widget-text-be6001aed8.css" id="all-css-d638fee3bb862cc214877a9300440647" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+
+</style>
+<link href="../../../../../assets/archive/bundle-7d44f21690.css" id="all-css-726adca2a557b8ac50697f7a6c62e85f" media="all" rel="stylesheet" type="text/css"/>
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+
+</style>
+
+
+
+
+<link href="../../../../../assets/archive/favicon-96x96-36b105dd29.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../../../../../assets/archive/favicon-d6757a5217.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../../../../assets/archive/favicon-165e4315ba.ico" rel="shortcut icon"/>
+<link href="../../../../../assets/archive/apple-touch-icon-59e493240a.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Ubuntu Studio" name="apple-mobile-web-app-title"/>
+
+<!-- Jetpack Open Graph Tags -->
+
+
+
+
+<meta content="2026-05-13T23:57:44+00:00" property="article:published_time"/>
+<meta content="2026-05-13T23:57:44+00:00" property="article:modified_time"/>
+
+
+
+
+
+
+
+
+
+<!-- End Jetpack Open Graph Tags -->
+<link href="../../../../../assets/archive/cropped-favicon-150x150-0c98ca52c2.png" rel="icon" sizes="32x32"/>
+<link href="../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="icon" sizes="192x192"/>
+<link href="../../../../../assets/archive/cropped-favicon-200x200-ff6f8b98f4.png" rel="apple-touch-icon"/>
+
+<style id="wp-custom-css" type="text/css">.entry-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+.entry-content table th,
+.entry-content table td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+}
+.entry-content table thead tr {
+    background-color: #f2f2f2;
+}</style><style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+
+</style>
+<link href="../../../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../../../assets/mirror.js"></script></head>
+<body class="wp-singular page-template page-template-page-full-width page-template-page-full-width-php page page-id-5929 page-parent wp-custom-logo wp-theme-ubuntustudio-websitewp_ubuntustudio">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="../../../../../assets/archive/Logo2022-8a6136f290.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9536 nav-item" id="menu-item-9536" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../tour/" title="Tour">Tour</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-9481 nav-item" id="menu-item-9481" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-9481" title="Use Cases">Use Cases</a>
+<ul aria-labelledby="menu-item-dropdown-9481" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9480 nav-item" id="menu-item-9480" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-audio-engineers/" title="Audio Engineers">Audio Engineers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9477 nav-item" id="menu-item-9477" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-musicians/" title="Musicians">Musicians</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9474 nav-item" id="menu-item-9474" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-recording-studios/" title="Recording Studios">Recording Studios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9473 nav-item" id="menu-item-9473" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-video-production/" title="Video Production">Video Production</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476 nav-item" id="menu-item-9476" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-photographers/" title="Photographers">Photographers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9479 nav-item" id="menu-item-9479" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-graphic-artists/" title="Graphic Artists">Graphic Artists</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475 nav-item" id="menu-item-9475" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-publishers/" title="Publishers">Publishers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478 nav-item" id="menu-item-9478" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-for-houses-of-worship/" title="Houses of Worship">Houses of Worship</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children dropdown active menu-item-7694 nav-item" id="menu-item-7694" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7694" title="Documentation">Documentation</a>
+<ul aria-labelledby="menu-item-dropdown-7694" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9281 nav-item" id="menu-item-9281" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../help/" title="Community Help">Community Help</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5929 current_page_item active menu-item-7696 nav-item" id="menu-item-7696" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../" title="Developer Information">Developer Information</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-7893 nav-item" id="menu-item-7893" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-7893" title="☰">☰</a>
+<ul aria-labelledby="menu-item-dropdown-7893" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../../../contribute/" title="Contribute">Contribute</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7889 nav-item" id="menu-item-7889" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="https://ubuntustudio.cn" title="中文">中文</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">wiki</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-12" id="primary">
+<main class="site-main" id="main">
+<article class="post-5929 page type-page status-publish hentry" id="archived-document">
+<header class="entry-header"><h1 class="entry-title" id="ubuntustudioreleaseplanning---ubuntu-wiki">UbuntuStudio/ReleasePlanning - Ubuntu Wiki</h1>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<p>Source: https://wiki.ubuntu.com/UbuntuStudio/ReleasePlanning</p>
+<h2 id="releaseplanning"><a href="./">ReleasePlanning</a></h2>
+<p><strong>Brainstorming page for upcoming Ubuntu Studio releases</strong></p>
+<h1 id="upcoming-releases">Upcoming Releases</h1>
+<p>Contents</p>
+<ol>
+<li>
+<p><a href="./#Upcoming_Releases">Upcoming Releases</a> <a href="./#PRECISE_.2812.04.29">PRECISE (12.04)</a> <a href="./#integrate_with_release_team">integrate with release team</a> <a href="./#lowlatency_kernel">lowlatency kernel</a> <a href="./#update_theme.2FUI">update theme/UI</a> <a href="./#update_website">update website</a> <a href="./#live_dvd">live dvd</a> <a href="./#misc">misc</a> <a href="./#documentation">documentation</a> <a href="./#continuing_projects">continuing projects</a> <a href="./#A-audio_transition_package">-audio transition package</a> <a href="./#PRECISE.2B-1_.2812.10.29">PRECISE+1 (12.10)</a> <a href="./#live_dvd-1">live dvd</a> <a href="./#misc-1">misc</a> <a href="./#documentation-1">documentation</a> <a href="./#dock">dock</a> <a href="./#community">community</a> <a href="./#new_user_support">new user support</a> <a href="./#Proposed_Improvements">Proposed Improvements</a> <a href="./#Ubuntu_Studio_Controls">Ubuntu Studio Controls</a> <a href="./#User_Help">User Help</a> <a href="./#Release_Notes">Release Notes</a> <a href="./#ubuntustudio-menu">ubuntustudio-menu</a> <a href="./#GTK_Theme">GTK Theme</a> <a href="./#music_me_menu">music me menu</a> <a href="./#Backports">Backports</a> <a href="./#Documentation">Documentation</a> <a href="./#Testing_Procedures">Testing Procedures</a></p>
+</li>
+<li>
+<p><a href="./#Completed_Releases">Completed Releases</a> <a href="./#Oneiric_Ocelot_.2811.10.29">Oneiric Ocelot (11.10)</a> <a href="./#Desktop">Desktop</a> <a href="./#Desktop_Environment">Desktop Environment</a> <a href="./#Updated_UI">Updated UI</a> <a href="./#Dock">Dock</a> <a href="./#kernel">kernel</a> <a href="./#A-lowlatency_kernel_in_repos">-lowlatency kernel in repos</a> <a href="./#A-irq_threading">-irq threading</a> <a href="./#Website_Update">Website Update</a> <a href="./#Documentation_Update">Documentation Update</a> <a href="./#Revised_Package_Selection">Revised Package Selection</a> <a href="./#ubuntustudio-controls_update">ubuntustudio-controls update</a> <a href="./#update_seeds">update seeds</a> <a href="./#audio_plugins">audio plugins</a> <a href="./#ladish">ladish</a> <a href="./#A.22unknown_ship_package.22">"unknown ship package"</a> <a href="./#revised_menu_structure">revised menu structure</a> <a href="./#Ubuntu_Studio_11.04_Natty_Narwhal">Ubuntu Studio 11.04 Natty Narwhal</a> <a href="./#Revised_Package_Selection-1">Revised Package Selection</a> <a href="./#Revised_Package_Installation">Revised Package Installation</a> <a href="./#Art">Art</a> <a href="./#Website_Update-1">Website Update</a> <a href="./#Ubuntu_Studio_10.04_Lucid_Lynx">Ubuntu Studio 10.04 Lucid Lynx</a></p>
+</li>
+<li>
+<p><a href="./#PRECISE_.2812.04.29">PRECISE (12.04)</a> <a href="./#integrate_with_release_team">integrate with release team</a> <a href="./#lowlatency_kernel">lowlatency kernel</a> <a href="./#update_theme.2FUI">update theme/UI</a> <a href="./#update_website">update website</a> <a href="./#live_dvd">live dvd</a> <a href="./#misc">misc</a> <a href="./#documentation">documentation</a> <a href="./#continuing_projects">continuing projects</a> <a href="./#A-audio_transition_package">-audio transition package</a></p>
+</li>
+<li>
+<p><a href="./#PRECISE.2B-1_.2812.10.29">PRECISE+1 (12.10)</a> <a href="./#live_dvd-1">live dvd</a> <a href="./#misc-1">misc</a> <a href="./#documentation-1">documentation</a> <a href="./#dock">dock</a> <a href="./#community">community</a> <a href="./#new_user_support">new user support</a></p>
+</li>
+<li>
+<p><a href="./#Proposed_Improvements">Proposed Improvements</a> <a href="./#Ubuntu_Studio_Controls">Ubuntu Studio Controls</a> <a href="./#User_Help">User Help</a> <a href="./#Release_Notes">Release Notes</a> <a href="./#ubuntustudio-menu">ubuntustudio-menu</a> <a href="./#GTK_Theme">GTK Theme</a> <a href="./#music_me_menu">music me menu</a> <a href="./#Backports">Backports</a> <a href="./#Documentation">Documentation</a> <a href="./#Testing_Procedures">Testing Procedures</a></p>
+</li>
+<li>
+<p><a href="./#integrate_with_release_team">integrate with release team</a></p>
+</li>
+<li>
+<p><a href="./#lowlatency_kernel">lowlatency kernel</a></p>
+</li>
+<li>
+<p><a href="./#update_theme.2FUI">update theme/UI</a></p>
+</li>
+<li>
+<p><a href="./#update_website">update website</a></p>
+</li>
+<li>
+<p><a href="./#live_dvd">live dvd</a></p>
+</li>
+<li>
+<p><a href="./#misc">misc</a></p>
+</li>
+<li>
+<p><a href="./#documentation">documentation</a></p>
+</li>
+<li>
+<p><a href="./#continuing_projects">continuing projects</a></p>
+</li>
+<li>
+<p><a href="./#A-audio_transition_package">-audio transition package</a></p>
+</li>
+<li>
+<p><a href="./#live_dvd-1">live dvd</a></p>
+</li>
+<li>
+<p><a href="./#misc-1">misc</a></p>
+</li>
+<li>
+<p><a href="./#documentation-1">documentation</a></p>
+</li>
+<li>
+<p><a href="./#dock">dock</a></p>
+</li>
+<li>
+<p><a href="./#community">community</a></p>
+</li>
+<li>
+<p><a href="./#new_user_support">new user support</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio_Controls">Ubuntu Studio Controls</a></p>
+</li>
+<li>
+<p><a href="./#User_Help">User Help</a></p>
+</li>
+<li>
+<p><a href="./#Release_Notes">Release Notes</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-menu">ubuntustudio-menu</a></p>
+</li>
+<li>
+<p><a href="./#GTK_Theme">GTK Theme</a></p>
+</li>
+<li>
+<p><a href="./#music_me_menu">music me menu</a></p>
+</li>
+<li>
+<p><a href="./#Backports">Backports</a></p>
+</li>
+<li>
+<p><a href="./#Documentation">Documentation</a></p>
+</li>
+<li>
+<p><a href="./#Testing_Procedures">Testing Procedures</a></p>
+</li>
+<li>
+<p><a href="./#Oneiric_Ocelot_.2811.10.29">Oneiric Ocelot (11.10)</a> <a href="./#Desktop">Desktop</a> <a href="./#Desktop_Environment">Desktop Environment</a> <a href="./#Updated_UI">Updated UI</a> <a href="./#Dock">Dock</a> <a href="./#kernel">kernel</a> <a href="./#A-lowlatency_kernel_in_repos">-lowlatency kernel in repos</a> <a href="./#A-irq_threading">-irq threading</a> <a href="./#Website_Update">Website Update</a> <a href="./#Documentation_Update">Documentation Update</a> <a href="./#Revised_Package_Selection">Revised Package Selection</a> <a href="./#ubuntustudio-controls_update">ubuntustudio-controls update</a> <a href="./#update_seeds">update seeds</a> <a href="./#audio_plugins">audio plugins</a> <a href="./#ladish">ladish</a> <a href="./#A.22unknown_ship_package.22">"unknown ship package"</a> <a href="./#revised_menu_structure">revised menu structure</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio_11.04_Natty_Narwhal">Ubuntu Studio 11.04 Natty Narwhal</a> <a href="./#Revised_Package_Selection-1">Revised Package Selection</a> <a href="./#Revised_Package_Installation">Revised Package Installation</a> <a href="./#Art">Art</a> <a href="./#Website_Update-1">Website Update</a></p>
+</li>
+<li>
+<p><a href="./#Ubuntu_Studio_10.04_Lucid_Lynx">Ubuntu Studio 10.04 Lucid Lynx</a></p>
+</li>
+<li>
+<p><a href="./#Desktop">Desktop</a> <a href="./#Desktop_Environment">Desktop Environment</a> <a href="./#Updated_UI">Updated UI</a> <a href="./#Dock">Dock</a></p>
+</li>
+<li>
+<p><a href="./#kernel">kernel</a> <a href="./#A-lowlatency_kernel_in_repos">-lowlatency kernel in repos</a> <a href="./#A-irq_threading">-irq threading</a></p>
+</li>
+<li>
+<p><a href="./#Website_Update">Website Update</a></p>
+</li>
+<li>
+<p><a href="./#Documentation_Update">Documentation Update</a></p>
+</li>
+<li>
+<p><a href="./#Revised_Package_Selection">Revised Package Selection</a></p>
+</li>
+<li>
+<p><a href="./#ubuntustudio-controls_update">ubuntustudio-controls update</a></p>
+</li>
+<li>
+<p><a href="./#update_seeds">update seeds</a> <a href="./#audio_plugins">audio plugins</a> <a href="./#ladish">ladish</a> <a href="./#A.22unknown_ship_package.22">"unknown ship package"</a></p>
+</li>
+<li>
+<p><a href="./#revised_menu_structure">revised menu structure</a></p>
+</li>
+<li>
+<p><a href="./#Desktop_Environment">Desktop Environment</a></p>
+</li>
+<li>
+<p><a href="./#Updated_UI">Updated UI</a></p>
+</li>
+<li>
+<p><a href="./#Dock">Dock</a></p>
+</li>
+<li>
+<p><a href="./#A-lowlatency_kernel_in_repos">-lowlatency kernel in repos</a></p>
+</li>
+<li>
+<p><a href="./#A-irq_threading">-irq threading</a></p>
+</li>
+<li>
+<p><a href="./#audio_plugins">audio plugins</a></p>
+</li>
+<li>
+<p><a href="./#ladish">ladish</a></p>
+</li>
+<li>
+<p><a href="./#A.22unknown_ship_package.22">"unknown ship package"</a></p>
+</li>
+<li>
+<p><a href="./#Revised_Package_Selection-1">Revised Package Selection</a></p>
+</li>
+<li>
+<p><a href="./#Revised_Package_Installation">Revised Package Installation</a></p>
+</li>
+<li>
+<p><a href="./#Art">Art</a></p>
+</li>
+<li>
+<p><a href="./#Website_Update-1">Website Update</a></p>
+</li>
+</ol>
+<h2 id="precise-1204">PRECISE (12.04)</h2>
+<p>Let's make this one to be proud of!</p>
+<h3 id="integrate-with-release-team">integrate with release team</h3>
+<p>The release team has tools that can track progress of a team throughout the cycle. We should better integrate with the release team's processes.</p>
+<p><a href="../IntegrateWithReleaseTeam/">UbuntuStudio/IntegrateWithReleaseTeam</a></p>
+<h3 id="lowlatency-kernel">lowlatency kernel</h3>
+<ul>
+<li><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-lowlatency">blueprint</a></li>
+<li>responsible: [slavender, abogani]</li>
+<li>test performance</li>
+<li>document performance</li>
+<li>in repo</li>
+<li>default kernel on image</li>
+</ul>
+<p><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-lowlatency">blueprint</a></p>
+<h3 id="update-themeui">update theme/UI</h3>
+<ul>
+<li>theme</li>
+<li>panels</li>
+<li>icons</li>
+<li>wallpaper</li>
+<li>lightdm theme</li>
+</ul>
+<h3 id="update-website">update website</h3>
+<ul>
+<li><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-ubuntustudio-update-website">blueprint</a></li>
+<li>responsible: [knome, holstein, slavender, stochastic]</li>
+<li>develop website design and structure</li>
+<li>add content</li>
+<li>review design and content</li>
+</ul>
+<p><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-ubuntustudio-update-website">blueprint</a></p>
+<h3 id="live-dvd">live dvd</h3>
+<ul>
+<li><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-ubuntustudio-livedvd">blueprint</a></li>
+<li>responible: [slavender, shnatsel?]</li>
+<li>add 'live dvd' seed (or whatever is needed)</li>
+<li>include ubiquity patch in seedsn</li>
+<li>rework work flows light-install (non-jack applications) audio-generation [audio-common] audio-recording [audio-common] video graphics photography podcasting (?) filmmaking (?)</li>
+<li>rework seeds based on workflows</li>
+<li>provide cjwatson a block chart of seed changes ASAP</li>
+</ul>
+<p><a href="https://blueprints.launchpad.net/ubuntu/+spec/other-p-ubuntustudio-livedvd">blueprint</a></p>
+<ul>
+<li>light-install (non-jack applications)</li>
+<li>audio-generation [audio-common]</li>
+<li>audio-recording [audio-common]</li>
+<li>video</li>
+<li>graphics</li>
+<li>photography</li>
+<li>podcasting (?)</li>
+<li>filmmaking (?)</li>
+</ul>
+<h3 id="misc">misc</h3>
+<ul>
+<li>sane jack settings as default [hosltein, slavender]</li>
+<li>test multiple monitor setups in XFCE [holstein, slavender, astraljava]</li>
+<li>re-evaluate xfce application transition [every-bloody-one, but definetely slavender]</li>
+</ul>
+<h3 id="documentation">documentation</h3>
+<ul>
+<li>develop QA ISO test/documentation [slavender, ???]</li>
+<li>update "contribute to ubuntu studio" wiki page [slavender, ???] - DONE</li>
+</ul>
+<h3 id="continuing-projects">continuing projects</h3>
+<ul>
+<li>scott work with mica to get upload permissions (ongoing)</li>
+</ul>
+<h3 id="-audio-transition-package">-audio transition package</h3>
+<p>responsible: [slavender] Can drop the ubuntustudio-audio transition package in this LTS release from the ubuntustudio-meta package. This transitional package was added to the ubuntustudio-meta package during Natty because the 'audio' seed/task was removed and supplanted by the 'generation' and 'recording' seeds/tasks (at least, we might actually release more, e.g. 'live' or 'performance' or 'academia' or 'programming'). Dividing the packages into more seeds/tasks allow the user greater control and choice when installing applications, the net yield is that a user does not have to install applications they neither desire nor use.</p>
+<p>The ubuntustudio-audio transition package was created inside the control file of the ubuntustudio-meta package, which will depend on the generation and recording tasks, so that users updating will get the correct file. This is required because the audio task will no longer be extant as of Natty.</p>
+<h2 id="precise1-1210">PRECISE+1 (12.10)</h2>
+<h3 id="live-dvd-1">live dvd</h3>
+<p>consider making a livedvd, if it didn't happen for 12.04 we should probably be able to make it for 12.10</p>
+<h3 id="misc-1">misc</h3>
+<ul>
+<li>maybe use droid or ubuntu</li>
+<li>monospace as new font</li>
+<li>controls for adding/removing workflows</li>
+<li>explore chain loading work flows (i.e. automation, might be script or dock)</li>
+<li>update CoF (i have an idea for this)</li>
+<li>ubuntu store with merchandise (talk to jono about this)</li>
+<li>scott work with mica to get upload permissions (ongoing)</li>
+</ul>
+<h3 id="documentation-1">documentation</h3>
+<ul>
+<li>update "contribute to ubuntu studio" wiki page (ongoing)</li>
+<li>update user documentation on help.u.c</li>
+</ul>
+<h3 id="dock">dock</h3>
+<ul>
+<li>some dock looking thing on bottom of screen</li>
+<li>example - <a href="../Artwork/OfficialOneiric/">UbuntuStudio/Artwork/OfficialOneiric</a></li>
+<li>talk with dock dev about supporting work flows</li>
+</ul>
+<p>example - <a href="../Artwork/OfficialOneiric/">UbuntuStudio/Artwork/OfficialOneiric</a></p>
+<h3 id="community">community</h3>
+<ul>
+<li>develop user community</li>
+<li>develop new user base</li>
+<li>forge contact with DSLR group</li>
+</ul>
+<h3 id="new-user-support">new user support</h3>
+<ul>
+<li>
+<p>introductionary pop up message for new users mention support submenu mention bookmarks in firefox mention xchat support channels mention tutorial videos in youtube mention tutorial videos on computer</p>
+</li>
+<li>
+<p>install xchat and set support channel defaults (#ubuntustudio, #ubuntustudio-devel, #ubuntu-help)</p>
+</li>
+<li>
+<p>add bookmarks to firefox (forums, h.u.c/ubunstudio, youtube studio channel, ubuntustudio.org)</p>
+</li>
+<li>
+<p>add "contribute to studio" link (w.u.c./ubuntustudio/contributetostudio)</p>
+</li>
+<li>
+<p>tutorials on youtube</p>
+</li>
+<li>
+<p>include minimal videos on computer</p>
+</li>
+<li>
+<p>add support/help submenu release notes ubuntu forums (firefox) #ubuntustudio/#ubuntu-help (xchat)</p>
+</li>
+<li>
+<p>mention support submenu</p>
+</li>
+<li>
+<p>mention bookmarks in firefox</p>
+</li>
+<li>
+<p>mention xchat support channels</p>
+</li>
+<li>
+<p>mention tutorial videos in youtube</p>
+</li>
+<li>
+<p>mention tutorial videos on computer</p>
+</li>
+<li>
+<p>release notes</p>
+</li>
+<li>
+<p>ubuntu forums (firefox)</p>
+</li>
+<li>
+<p>#ubuntustudio/#ubuntu-help (xchat)</p>
+</li>
+</ul>
+<h2 id="proposed-improvements">Proposed Improvements</h2>
+<p>List of proposed improvements. They might be incorporated, they may not, but at least they are accreted into a single, useful location for discussion.</p>
+<h3 id="ubuntu-studio-controls">Ubuntu Studio Controls</h3>
+<p>Some uses of the ubuntustudio-controls are no longer needed and others may be added.</p>
+<ul>
+<li>
+<p>memlock located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf probably still should allow users to adjust this value for users with limited memory i think default is set for unlimited for @audio</p>
+</li>
+<li>
+<p>rtprio located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf should be set to 99 for @audio</p>
+</li>
+<li>
+<p>nice if set, it should be located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf it has been argued that nice settings will not effect audio performance: see <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+</li>
+<li>
+<p>raw1394 might not be required anymore due to permissions either in -realtime or because of new audio stack suggest not incorporating this until proved it is necessary</p>
+</li>
+<li>
+<p>user in audio group users who migrate from vanilla ubuntu will need to add their user to the audio group this can be handled elsewhere but this would be a good, centralized place to do it</p>
+</li>
+<li>
+<p>ubuntu studio PPA enable ubuntustudio-dev PPA for -rt kernel (possibly -lowlatency kernel as well if not in repos yet) install -rt kernel (possibly -lowlatency kernel as well if not in repos yet) enable ubuntustudio-dev PPA for backports testing</p>
+</li>
+<li>
+<p>select and install "restricted-extras"/third party applications flash player mp3 codec gstreamer/gstreamer-ugly/gstream-bad libavcodec ?</p>
+</li>
+<li>
+<p>rtirq script use this to avoid irq conflicts</p>
+</li>
+<li>
+<p>anything else a user does routinely to setup their audio box</p>
+</li>
+<li>
+<p>located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf</p>
+</li>
+<li>
+<p>probably still should allow users to adjust this value for users with limited memory</p>
+</li>
+<li>
+<p>i think default is set for unlimited for @audio</p>
+</li>
+<li>
+<p>located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf</p>
+</li>
+<li>
+<p>should be set to 99 for @audio</p>
+</li>
+<li>
+<p>if set, it should be located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf</p>
+</li>
+<li>
+<p>it has been argued that nice settings will not effect audio performance: see <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+</li>
+</ul>
+<p>if set, it should be located in /etc/security/limits.d/audio.conf now instead of /etc/security/limits.conf</p>
+<p>it has been argued that nice settings will not effect audio performance: see <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+<ul>
+<li>
+<p>might not be required anymore due to permissions either in -realtime or because of new audio stack</p>
+</li>
+<li>
+<p>suggest not incorporating this until proved it is necessary</p>
+</li>
+<li>
+<p>users who migrate from vanilla ubuntu will need to add their user to the audio group</p>
+</li>
+<li>
+<p>this can be handled elsewhere but this would be a good, centralized place to do it</p>
+</li>
+<li>
+<p>enable ubuntustudio-dev PPA for -rt kernel (possibly -lowlatency kernel as well if not in repos yet)</p>
+</li>
+<li>
+<p>install -rt kernel (possibly -lowlatency kernel as well if not in repos yet)</p>
+</li>
+<li>
+<p>enable ubuntustudio-dev PPA for backports testing</p>
+</li>
+<li>
+<p>flash player</p>
+</li>
+<li>
+<p>mp3 codec</p>
+</li>
+<li>
+<p>gstreamer/gstreamer-ugly/gstream-bad</p>
+</li>
+<li>
+<p>libavcodec</p>
+</li>
+<li>
+<p>?</p>
+</li>
+<li>
+<p>use this to avoid irq conflicts</p>
+</li>
+</ul>
+<h3 id="user-help">User Help</h3>
+<ul>
+<li>
+<p>xchat make sure xchat is installed make sure #ubuntustudio (and possibly #ubuntustudio-dev) channel(s) are set for ubuntu server</p>
+</li>
+<li>
+<p>add firefox shortcuts/bookmarks to desktop/firefox ubuntu forums help.ubuntu.com wiki.ubuntu.com youtube/vimeo channel for tutorial videos</p>
+</li>
+<li>
+<p>tutorial videos youtube/vimeo channel include basic tutorial videos on ISO and link on desktop</p>
+</li>
+<li>
+<p>make sure xchat is installed</p>
+</li>
+<li>
+<p>make sure #ubuntustudio (and possibly #ubuntustudio-dev) channel(s) are set for ubuntu server</p>
+</li>
+<li>
+<p>ubuntu forums</p>
+</li>
+<li>
+<p>help.ubuntu.com</p>
+</li>
+<li>
+<p>wiki.ubuntu.com</p>
+</li>
+<li>
+<p>youtube/vimeo channel for tutorial videos</p>
+</li>
+<li>
+<p>youtube/vimeo channel</p>
+</li>
+<li>
+<p>include basic tutorial videos on ISO and link on desktop</p>
+</li>
+</ul>
+<h3 id="release-notes">Release Notes</h3>
+<ul>
+<li>add release notes as package and include on iso</li>
+<li>add menu item for release notes</li>
+</ul>
+<h3 id="ubuntustudio-menu">ubuntustudio-menu</h3>
+<p>The goal would be to make the menu better parsed by adding additional submenus so that no particular menu has too many items. Below are suggestions for updates:</p>
+<p><strong>Option #1</strong> This is based on what tango studios (ubuntu studio derivative) has done.</p>
+<ul>
+<li>add submenus under the <em>Audio &amp; Video</em> menu Effects (for calf-plugins, rakarrack, jackrack, lv2rack, etc) MIDI/Synthesizer (for qtractor, seq24, Mixxx, Muse, etc) see image: <a href="http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png">http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png</a></li>
+</ul>
+<p>add submenus under the <em>Audio &amp; Video</em> menu</p>
+<ul>
+<li>Effects (for calf-plugins, rakarrack, jackrack, lv2rack, etc)</li>
+<li>MIDI/Synthesizer (for qtractor, seq24, Mixxx, Muse, etc)</li>
+<li>see image: <a href="http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png">http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png</a></li>
+</ul>
+<p>see image: <a href="http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png">http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png</a></p>
+<p><strong>Option #2</strong> This is based on rosea.grammostola's email <a href="http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html">http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html</a>.</p>
+<ul>
+<li>add <em>Multimedia</em> as a main menu item this is for media players such as vlc, totem, rhythmbox, audacious, et al see image: <a href="http://img11.imageshack.us/i/desk1009.png/">http://img11.imageshack.us/i/desk1009.png/</a></li>
+<li>remove <em>Audio Production</em> submenu</li>
+<li>remove <em>Video Production</em> submenu</li>
+<li>add additional submenus under <em>Sound &amp; Video</em> menu Audio Editing submenu (Editing, Mixing, Mastering: Audacity, jack-rack, lv2rack, guitarix etc) JACK (Jack and Alsa tools like qjackctl, japa, jack_mixer and software mixers for alsa audio cards for example) MIDI (Midi tools like Vkeybd, qsynth) Musician (Musescore notation editor, solfege, Chordata, gtklick etc) Recording (DAW: ardour, qtractor) Synth (phasex, yoshimi, puredata, Qutecsound etc.) Video Editing (blender, openshot, xjadeo, kino etc) see image: <a href="http://img141.imageshack.us/i/desk1008.png/">http://img141.imageshack.us/i/desk1008.png/</a></li>
+</ul>
+<p>add <em>Multimedia</em> as a main menu item</p>
+<ul>
+<li>this is for media players such as vlc, totem, rhythmbox, audacious, et al</li>
+<li>see image: <a href="http://img11.imageshack.us/i/desk1009.png/">http://img11.imageshack.us/i/desk1009.png/</a></li>
+</ul>
+<p>see image: <a href="http://img11.imageshack.us/i/desk1009.png/">http://img11.imageshack.us/i/desk1009.png/</a></p>
+<p>remove <em>Audio Production</em> submenu</p>
+<p>remove <em>Video Production</em> submenu</p>
+<p>add additional submenus under <em>Sound &amp; Video</em> menu</p>
+<ul>
+<li>Audio Editing submenu (Editing, Mixing, Mastering: Audacity, jack-rack, lv2rack, guitarix etc)</li>
+<li>JACK (Jack and Alsa tools like qjackctl, japa, jack_mixer and software mixers for alsa audio cards for example)</li>
+<li>MIDI (Midi tools like Vkeybd, qsynth)</li>
+<li>Musician (Musescore notation editor, solfege, Chordata, gtklick etc)</li>
+<li>Recording (DAW: ardour, qtractor)</li>
+<li>Synth (phasex, yoshimi, puredata, Qutecsound etc.)</li>
+<li>Video Editing (blender, openshot, xjadeo, kino etc)</li>
+<li>see image: <a href="http://img141.imageshack.us/i/desk1008.png/">http://img141.imageshack.us/i/desk1008.png/</a></li>
+</ul>
+<p>see image: <a href="http://img141.imageshack.us/i/desk1008.png/">http://img141.imageshack.us/i/desk1008.png/</a></p>
+<h3 id="gtk-theme">GTK Theme</h3>
+<ul>
+<li>
+<p>fix low contrast buttons some buttons consist of medium/dark grey text on black buttons, which is almost illegible example: <a href="http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2">http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2</a></p>
+</li>
+<li>
+<p>maybe use ambience dark theme from deviantart : <a href="http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875">http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875</a> uses equinox engine</p>
+</li>
+<li>
+<p>maybe use Faenza icons see this for screen shot: <a href="http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html">http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html</a> from deviantart : <a href="http://tiheum.deviantart.com/art/Faenza-Icons-173323228">http://tiheum.deviantart.com/art/Faenza-Icons-173323228</a></p>
+</li>
+<li>
+<p>some buttons consist of medium/dark grey text on black buttons, which is almost illegible</p>
+</li>
+<li>
+<p>example: <a href="http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2">http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2</a></p>
+</li>
+</ul>
+<p>example: <a href="http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2">http://secure.fsckvps.com/cart.php?gid=200015&amp;currency=2</a></p>
+<ul>
+<li>from deviantart : <a href="http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875">http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875</a></li>
+<li>uses equinox engine</li>
+</ul>
+<p>from deviantart : <a href="http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875">http://ubuntu-art.org/content/show.php/Ambiance+dark?content=132875</a></p>
+<ul>
+<li>see this for screen shot: <a href="http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html">http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html</a></li>
+<li>from deviantart : <a href="http://tiheum.deviantart.com/art/Faenza-Icons-173323228">http://tiheum.deviantart.com/art/Faenza-Icons-173323228</a></li>
+</ul>
+<p>see this for screen shot: <a href="http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html">http://www.techdrivein.com/2010/08/equinox-gtk-theme-faenza-icon-theme.html</a></p>
+<p>from deviantart : <a href="http://tiheum.deviantart.com/art/Faenza-Icons-173323228">http://tiheum.deviantart.com/art/Faenza-Icons-173323228</a></p>
+<h3 id="music-me-menu">music me menu</h3>
+<p>Think of this like the current ubuntu "me menu" where it helps you post to various social media, like twitter or facebook. But this menu is focused on publishing music.</p>
+<p>It could help you upload to Bandcamp, Alonetone, or Soundcloud (are maybe all of them at once) and even post an identica dent or twitter post about new music pushed.</p>
+<p>The though behind this would be to try to help users distribute web media.</p>
+<h3 id="backports">Backports</h3>
+<p>Work on developing procedure and getting people involved in backporting key applications for at least the LTS versions.</p>
+<p>Care should be observed when backporting libraries as well as the requirements for LTS+2 and LTS+3 releases.</p>
+<h3 id="documentation-2">Documentation</h3>
+<p>Documentation is a mess. It needs to be better organized, updated, and appended.</p>
+<p>General note: wiki.ubuntu.com should be reserved for development notes while help.ubuntu.com should be reserved for using ubuntu studio.</p>
+<h3 id="testing-procedures">Testing Procedures</h3>
+<p>Need to develop codified testing procedures for varying tiers of checking.</p>
+<p>Below is just a suggestion on framing the testing paradigm.</p>
+<p><strong>Primary Testing</strong> ISO testing (<a href="http://iso.qa.ubuntu.com/">http://iso.qa.ubuntu.com/</a>) should happen within days of notice (sign up for emails at <a href="http://iso.qa.ubuntu.com/qatracker/build/ubuntustudio/all">http://iso.qa.ubuntu.com/qatracker/build/ubuntustudio/all</a>, choose appropriate architecture). The purpose is to validate the ISO images, not the applications, operating system, or settings.</p>
+<p><strong>Secondary Testing</strong> This might be considered as making sure the operating system and/or settings work properly. Making sure that JACK can be started, connections can be made, and will devices (e.g. firewire) work might be considered in this level.</p>
+<p><strong>Tertiary Testing</strong> Lastly, does a particular application or new feature work might be considered tertiary testing.</p>
+<p>The general framework as described would be that each level depends on the level before it working, obviously excepting the first level.</p>
+<p>The first two levels, for the most part&lt; can also be codified fairly easily and with broad sweeps (e.g. does JACK start or does firewire interface work) based on project goals rather than on particular applications.</p>
+<h1 id="completed-releases">Completed Releases</h1>
+<h2 id="oneiric-ocelot-1110">Oneiric Ocelot (11.10)</h2>
+<h3 id="desktop">Desktop</h3>
+<h4 id="desktop-environment">Desktop Environment</h4>
+<p>With Ubuntu moving to Unity and GNOME3 replacing GNOME2 (aka gnome-panels) we should reconsider our desktop environment.</p>
+<ul>
+<li>See if Unity or GNOME3 provide a good environment for studio work flow</li>
+<li>XFCE could be considered as a replacement</li>
+</ul>
+<h4 id="updated-ui">Updated UI</h4>
+<p>Replacing the desktop environment will be a good time to update the UI.</p>
+<p>Cory has suggested a no-panel with dock at bottom approach.</p>
+<p>We are hoping the Libre Graphics people (Ricardo and Ana?) might help with some design concepts for this and the website.</p>
+<h4 id="dock-1">Dock</h4>
+<p>If we do consider using a dock we need to determine which to use. Choices include docky, AWN, wbar.</p>
+<p>Scott would like to consider trying to work with the dock developers to incorporate selectable "context" work flows into the bar.</p>
+<h3 id="kernel">kernel</h3>
+<p>dtchen says "Congrats! I may see you there if I can take off work. As far as getting -lowlatency (back) into Ubuntu, I recommend writing a blueprint for it. You'll definitely want to cover: 1) who or which team will maintain it in git for Ubuntu; 2) who or which team will be syncing with upstream (cross-distro coop really helps here, so try and get that squared away ASAP);"</p>
+<h4 id="-lowlatency-kernel-in-repos">-lowlatency kernel in repos</h4>
+<p>We have the opportunity to develop and place a -lowlatency kernel into the repository if it provides better performance than -generic.</p>
+<p>We need to adequately test and contrast the performance between the -lowlatency and the -generic kernels.</p>
+<p>If we determine that -lowlatency is preferred then the general plan is for Abogani will prepare it in his git repo, ScottL will package and maintain it, and persia will push it into the repository.</p>
+<h4 id="-irq-threading">-irq threading</h4>
+<p>It seems like the 2.6.39 kernel will see the inclusion of -irq threading allowing firewire device users to adjust the priority on their devices to avoid -irq conflicts.</p>
+<h3 id="website-update">Website Update</h3>
+<p>Kokito (Jorge Mare) has offered to help with the website update and has already provided several "work in progress" screenshots.</p>
+<p>He expects to have the basic website ready within a couple of months.</p>
+<p>Cory would like to see it going "live" to coincide with the 11.10 release.</p>
+<p>We are also considering hosting it on our own servers (to be rented) rather than continue to use Canonical's servers due to the difficulty in access and using their servers.</p>
+<p>We are hoping the Libre Graphics people (Ricardo and Ana?) might help with some design concepts for this and the new UI.</p>
+<h3 id="documentation-update">Documentation Update</h3>
+<p>Ailo and Scott want to update the documentation for users.</p>
+<p>Generally, it will feature a new organization and will include supporting documentation for the work flows.</p>
+<h3 id="revised-package-selection">Revised Package Selection</h3>
+<p>Scott hopes to have external help in developing a better package selection for graphical and/or video applications.</p>
+<p>The loose plan is to identify graphical/video tasks users would want, develop work flows for those tasks, and establish tool chains that support those work flows. The package selection would be based on these tasks/work flows/tool chains.</p>
+<p>It is possible that the Libre Graphics people can help in this.</p>
+<h3 id="ubuntustudio-controls-update">ubuntustudio-controls update</h3>
+<p>Ailo and paultag continue to work on ubuntustudio-controls.</p>
+<p>Giving user realtime privilege will be handled by this app, but ailo.at will look into other ways of doing that as well. ubuntustudio-settings could include a new set of default groups for new users. Also, installing ubuntustudio-settings could perhaps add current user to audio group. The best option would be if Vanilla Ubuntu would let all Desktop users to be members of audio group by default.</p>
+<h3 id="update-seeds">update seeds</h3>
+<h4 id="audio-plugins">audio plugins</h4>
+<p>See about adding the following also try to replace ladspa with lv2 versions of the same package.</p>
+<ul>
+<li>mda-lv2</li>
+<li>eq10q</li>
+<li>autotalent</li>
+<li>invada-studio-plugins-lv2 (use this rather than invada-studio-plugins-ladpsa)</li>
+<li>vocproc</li>
+<li>wah-plugins</li>
+<li>foo-yc20</li>
+<li>amb-plugins</li>
+<li>fil-plugins (NO: lv2fil already in seeds)</li>
+<li>dssi-vst</li>
+<li>lv2vocoder</li>
+<li>omins</li>
+<li>abgate</li>
+</ul>
+<h4 id="ladish">ladish</h4>
+<p>ladish is now in Deiban and should be imported during Oneiric Debian import.</p>
+<p>We should need:</p>
+<ul>
+<li>ladish</li>
+<li>gladish</li>
+<li>laditools</li>
+</ul>
+<h4 id="unknown-ship-package">"unknown ship package"</h4>
+<p>clean up the language packs in the seeds that keep showing "unknown ship package"</p>
+<ul>
+<li>
+<p>New Audiences continue research on new audiences discuss new audience needs and how we can fulfill them develop plan addressing a new audience's needs and method for gauging success implement plan measure goal accomplishment or success in fulfilling new audience needs adjust and re-implement plan</p>
+</li>
+<li>
+<p>continue research on new audiences</p>
+</li>
+<li>
+<p>discuss new audience needs and how we can fulfill them</p>
+</li>
+<li>
+<p>develop plan addressing a new audience's needs and method for gauging success</p>
+</li>
+<li>
+<p>implement plan</p>
+</li>
+<li>
+<p>measure goal accomplishment or success in fulfilling new audience needs</p>
+</li>
+<li>
+<p>adjust and re-implement plan</p>
+</li>
+</ul>
+<h3 id="revised-menu-structure">revised menu structure</h3>
+<ul>
+<li>make separate sub-menus for effects, midi, etc</li>
+<li>example screen shot: <a href="http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png">http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png</a></li>
+<li>mail discussion in debian: <a href="http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html">http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html</a></li>
+</ul>
+<p>example screen shot: <a href="http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png">http://tangostudio.tuxfamily.org/images/stories/tangostudio-karmasutra.png</a></p>
+<p>mail discussion in debian: <a href="http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html">http://www.mail-archive.com/pkg-multimedia-maintainers@lists.alioth.debian.org/msg07029.html</a></p>
+<h2 id="ubuntu-studio-1104-natty-narwhal">Ubuntu Studio 11.04 Natty Narwhal</h2>
+<p>Development for Upcoming release.</p>
+<h3 id="revised-package-selection-1">Revised Package Selection</h3>
+<p>Changing the current package selection set, including adding packages, removing packages, and replacing packages.</p>
+<p>The packages shipped in the pre-Natty releases seem to be rather disparate and not focusing on supporting a larger task and have the begginings of an application warehouse or library feel to them. The desire is to make sure that each application is required to support a desirable task.</p>
+<p>To achieve this we are focusing guarenteeing a solid and complete toolchain to help users accomplish desirable tasks.</p>
+<p>By focusing on identifying desirable tasks user want to accomplish, developing a workflows to accomplish those tasks, and then designate preferred applications to support the workflow we can provide a stronger, more effective package selection.</p>
+<p>Applications that do not support a complete and desirable toolchain will be removed from the selection. This may yield a secondary effect of reducing the image size.</p>
+<p>Additionally, some packages will be replaced by others. Reasons may include additional functionality, stagnated development, and new implementation/specifications.</p>
+<p>Additional benefits: the workflows also generate a framework for develop documentation and a path for testing.</p>
+<p>See <a href="../Workflows/">UbuntuStudio/Workflows</a> and <a href="../PackageSelectionDevelopment/">UbuntuStudio/PackageSelectionDevelopment</a> for more information.</p>
+<h3 id="revised-package-installation">Revised Package Installation</h3>
+<p>too many audio applications installed by default</p>
+<p>subdividing the 'audio' tasksel into other choices: generation, recording, and possibly live</p>
+<p>this provides better granularity for control over audio applications control to users to isntall only the applications they desire</p>
+<p>second benefit includes a smaller audio menu</p>
+<h3 id="art">Art</h3>
+<ul>
+<li>Cory has been working on a new plymouth theme, which appears to be complete except for some aesthetic tweaks</li>
+</ul>
+<h3 id="website-update-1">Website Update</h3>
+<p>Website update is still in process. For details see: <a href="../TaskWebRevamp/">UbuntuStudio/TaskWebRevamp</a></p>
+<p>== Ubuntu Studio 10.10 Maverick Meerkat ==</p>
+<ul>
+<li>
+<p>LV2 Packaging: continue LV2 packaging plan - <a href="../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a> might focus on getting these into Debian first via Debian Multimedia Team quadrispro has already commented he wanted to do the vocoder, perhaps he can help with others astraljava might also be able to help</p>
+</li>
+<li>
+<p>JACK2 / Pulse Audio Integration: this is looking good already because JACK2 is in Debian already (per <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> on IRC) <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> is apparently spearheading this crimsun, <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a>, and persia have talked on IRC about how to proceed and might discuss this at UDS with Free</p>
+</li>
+<li>
+<p>Fill Team Positions the team has been eviscerated and therefore nothing is getting done need to redefine the core group at least begin filling team positions</p>
+</li>
+<li>
+<p>Update Website good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a> a good direction appears to be using Word Press detrate is really engaged with this task, we should focus on supporting him you can find the available information at <a href="../TaskWebRevamp/">UbuntuStudio/TaskWebRevamp</a> developing the website appears to be an iterative process, i.e. something is suggested, detrate does something/responds, something else is suggested, etc</p>
+</li>
+<li>
+<p>Reduce Delta Between Ubuntu Studio and Debian information about this can be found at: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a> push patches back to Debian Multimedia where applicable for the local changes this would reduce work for Ubuntu Studio team because hopefully the package will autosync in future releases see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB</a> see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB</a> this will also increase and hopefully improve our relationship with the Debian Multimedia Team (note: quadrispro is a member)</p>
+</li>
+<li>
+<p>Ubuntu Studio's Audience and Scope Ubuntu Studio's audience is not clearly defined and therefore neither is our scope as such, we have taken a shotgun approach which really isn't effecient or effective defining our audience, their needs, and how we will fulfill them allows us to measure our effectiveness or success this also provides a baseline if we wish to possibly engage new audiences also provides a more clearly defined mission statement and goals for Ubuntu Studio good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a> Defining Current Audience a user's survey could be useful to identify our current audience this will help determine user's hardware, work flows, applications used, architecure, etc questions and their purposes has been started here <a href="../UserSurvey/">UbuntuStudio/UserSurvey</a> general concensus was to not target "Pro" audience Ubuntu Studio Scope understanding our audience's needs may prompt reductions to default installation we probably shouldn't include something just because we can if it isn't fulfilling an audience's needs we shouldn't include it this will allow us to focus on other tasks and minimize our responsibilities/work load due to bugs understanding our audience's may prompt additions to default installation</p>
+</li>
+<li>
+<p>Ubuntu Studio Controls Update and Redesign update ubuntustudio-controls for rtpri and memlock settings JACK now handles rtpri and memlock in /etc/security/limits.d/audio.conf see <a href="http://linuxaudio.org/mailarchive/lau/2010/3/5/166428">http://linuxaudio.org/mailarchive/lau/2010/3/5/166428</a> for background Ricardo (rlameiro) is considering a redesign of ubuntustudio-controls see <a href="../ControlsRedesign/">UbuntuStudio/ControlsRedesign</a> rtirq script for avoid irq conflicts (especially for firewire) enable Ubuntu Studio PPA for -rt kernels and "backported" applications (see below) install -rt kernel from PPA install ubuntu-restricted-extras user in audio group (perhaps check box to add and remove) remove nice setting? see: <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+</li>
+<li>
+<p>Ubuntu Studio Applications Backporting discussion between John Dong and myself after Jussi poked me: <a href="https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html">https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html</a> John suggested using "official" Ubuntu Studio backporting PPA because: it's like kubuntu it allows us to maintain control it doesn't overload the already overworked backports team provides proving grounds that backported apps have quality then can be included in official Ubuntu backports repository if we don't want to use Ubuntu Studio backports PPA then we need small group to test and provide vocal feedback in backport bugs</p>
+</li>
+<li>
+<p>Addressing User's Most Common Complaints JACK/Pulse Audio integration - already being addressed by Luke, et al for JACK2 network manager turns out it was a bug in gnome-network-admin that left options not shown or changeable Ricardo (rlameiro) reported it: <a href="https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828">https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828</a> Ubuntu Studio still might consider testing <a href="https://wiki.ubuntu.com/NetworkManager">NetworkManager</a> again Document network manager decision</p>
+</li>
+<li>
+<p>New (Additional) Audiences not to replace our current audience why consider new audiences could provide more users (we want more users, right?) could provide more potential testers could provide more potential bug reporters could provide more potential users transitioning into -dev group see <a href="../NewAudiences/">UbuntuStudio/NewAudiences</a> for a possible list plus descriptions and pros/cons might only decide which new audiences to consider and begin research during Maverick</p>
+</li>
+<li>
+<p>Ubuntu Studio Documentation establish uses for help.ubuntu.com vs. wiki.ubuntu.com suggested direction: help.ubuntu.com is community facing documentation wiki.ubuntu.com is for developers and contributors to organize for release document this decision and email users</p>
+</li>
+<li>
+<p>Ubuntu Studio Decision Documentation this is not documentation for users, rather it documents rationalizations for decisions that have been made examples: network manager (low overhead, doesn't disrupt recording audio) audacious as media player (can open single file)</p>
+</li>
+<li>
+<p>Testing Procedures in order to help (and encourage) our users to test we should develop testing procedures since stochastic is lead of <a href="https://launchpad.net/~ubuntustudio-testers">ubuntustudio-testers group</a> can he help develop procedures ScottL offers to assist develop the procedures and document it on help.ubuntu.com</p>
+</li>
+<li>
+<p>continue LV2 packaging plan - <a href="../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a></p>
+</li>
+<li>
+<p>might focus on getting these into Debian first via Debian Multimedia Team</p>
+</li>
+<li>
+<p>quadrispro has already commented he wanted to do the vocoder, perhaps he can help with others</p>
+</li>
+<li>
+<p>astraljava might also be able to help</p>
+</li>
+</ul>
+<p>continue LV2 packaging plan - <a href="../TaskLV2Inclusion/">UbuntuStudio/TaskLV2Inclusion</a></p>
+<ul>
+<li>this is looking good already because JACK2 is in Debian already (per <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> on IRC)</li>
+<li><a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> is apparently spearheading this</li>
+<li>crimsun, <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a>, and persia have talked on IRC about how to proceed and might discuss this at UDS with Free</li>
+</ul>
+<p>this is looking good already because JACK2 is in Debian already (per <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> on IRC)</p>
+<p><a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a> is apparently spearheading this</p>
+<p>crimsun, <a href="https://wiki.ubuntu.com/TheMuso">TheMuso</a>, and persia have talked on IRC about how to proceed and might discuss this at UDS with Free</p>
+<ul>
+<li>
+<p>the team has been eviscerated and therefore nothing is getting done</p>
+</li>
+<li>
+<p>need to redefine the core group at least</p>
+</li>
+<li>
+<p>begin filling team positions</p>
+</li>
+<li>
+<p>good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a></p>
+</li>
+<li>
+<p>a good direction appears to be using Word Press</p>
+</li>
+<li>
+<p>detrate is really engaged with this task, we should focus on supporting him</p>
+</li>
+<li>
+<p>you can find the available information at <a href="../TaskWebRevamp/">UbuntuStudio/TaskWebRevamp</a></p>
+</li>
+<li>
+<p>developing the website appears to be an iterative process, i.e. something is suggested, detrate does something/responds, something else is suggested, etc</p>
+</li>
+</ul>
+<p>good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a></p>
+<p>you can find the available information at <a href="../TaskWebRevamp/">UbuntuStudio/TaskWebRevamp</a></p>
+<ul>
+<li>information about this can be found at: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a></li>
+<li>push patches back to Debian Multimedia where applicable for the local changes this would reduce work for Ubuntu Studio team because hopefully the package will autosync in future releases see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB</a> see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB</a></li>
+<li>this will also increase and hopefully improve our relationship with the Debian Multimedia Team (note: quadrispro is a member)</li>
+</ul>
+<p>information about this can be found at: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html</a></p>
+<ul>
+<li>this would reduce work for Ubuntu Studio team because hopefully the package will autosync in future releases</li>
+<li>see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB</a></li>
+<li>see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB</a></li>
+</ul>
+<p>see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#sameversionbutlocalinB</a></p>
+<p>see: <a href="http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB">http://qa.ubuntuwire.com/multidistrotools/ubuntustudio.html#outdatedandlocalinB</a></p>
+<ul>
+<li>Ubuntu Studio's audience is not clearly defined and therefore neither is our scope</li>
+<li>as such, we have taken a shotgun approach which really isn't effecient or effective</li>
+<li>defining our audience, their needs, and how we will fulfill them allows us to measure our effectiveness or success</li>
+<li>this also provides a baseline if we wish to possibly engage new audiences</li>
+<li>also provides a more clearly defined mission statement and goals for Ubuntu Studio</li>
+<li>good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a></li>
+<li>Defining Current Audience a user's survey could be useful to identify our current audience this will help determine user's hardware, work flows, applications used, architecure, etc questions and their purposes has been started here <a href="../UserSurvey/">UbuntuStudio/UserSurvey</a> general concensus was to not target "Pro" audience</li>
+<li>Ubuntu Studio Scope understanding our audience's needs may prompt reductions to default installation we probably shouldn't include something just because we can if it isn't fulfilling an audience's needs we shouldn't include it this will allow us to focus on other tasks and minimize our responsibilities/work load due to bugs understanding our audience's may prompt additions to default installation</li>
+</ul>
+<p>good summary of previous discussion at <a href="../Sandbox/#Notes%20from%20IRC%20Logs">UbuntuStudio/Sandbox#Notes%20from%20IRC%20Logs</a></p>
+<ul>
+<li>
+<p>a user's survey could be useful to identify our current audience this will help determine user's hardware, work flows, applications used, architecure, etc questions and their purposes has been started here <a href="../UserSurvey/">UbuntuStudio/UserSurvey</a></p>
+</li>
+<li>
+<p>general concensus was to not target "Pro" audience</p>
+</li>
+<li>
+<p>this will help determine user's hardware, work flows, applications used, architecure, etc</p>
+</li>
+<li>
+<p>questions and their purposes has been started here <a href="../UserSurvey/">UbuntuStudio/UserSurvey</a></p>
+</li>
+</ul>
+<p>questions and their purposes has been started here <a href="../UserSurvey/">UbuntuStudio/UserSurvey</a></p>
+<ul>
+<li>
+<p>understanding our audience's needs may prompt reductions to default installation we probably shouldn't include something just because we can if it isn't fulfilling an audience's needs we shouldn't include it this will allow us to focus on other tasks and minimize our responsibilities/work load due to bugs</p>
+</li>
+<li>
+<p>understanding our audience's may prompt additions to default installation</p>
+</li>
+<li>
+<p>we probably shouldn't include something just because we can</p>
+</li>
+<li>
+<p>if it isn't fulfilling an audience's needs we shouldn't include it</p>
+</li>
+<li>
+<p>this will allow us to focus on other tasks and minimize our responsibilities/work load due to bugs</p>
+</li>
+<li>
+<p>update ubuntustudio-controls for rtpri and memlock settings JACK now handles rtpri and memlock in /etc/security/limits.d/audio.conf see <a href="http://linuxaudio.org/mailarchive/lau/2010/3/5/166428">http://linuxaudio.org/mailarchive/lau/2010/3/5/166428</a> for background</p>
+</li>
+<li>
+<p>Ricardo (rlameiro) is considering a redesign of ubuntustudio-controls see <a href="../ControlsRedesign/">UbuntuStudio/ControlsRedesign</a> rtirq script for avoid irq conflicts (especially for firewire) enable Ubuntu Studio PPA for -rt kernels and "backported" applications (see below) install -rt kernel from PPA install ubuntu-restricted-extras user in audio group (perhaps check box to add and remove) remove nice setting? see: <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+</li>
+<li>
+<p>JACK now handles rtpri and memlock in /etc/security/limits.d/audio.conf</p>
+</li>
+<li>
+<p>see <a href="http://linuxaudio.org/mailarchive/lau/2010/3/5/166428">http://linuxaudio.org/mailarchive/lau/2010/3/5/166428</a> for background</p>
+</li>
+</ul>
+<p>see <a href="http://linuxaudio.org/mailarchive/lau/2010/3/5/166428">http://linuxaudio.org/mailarchive/lau/2010/3/5/166428</a> for background</p>
+<ul>
+<li>see <a href="../ControlsRedesign/">UbuntuStudio/ControlsRedesign</a></li>
+<li>rtirq script for avoid irq conflicts (especially for firewire)</li>
+<li>enable Ubuntu Studio PPA for -rt kernels and "backported" applications (see below)</li>
+<li>install -rt kernel from PPA</li>
+<li>install ubuntu-restricted-extras</li>
+<li>user in audio group (perhaps check box to add and remove)</li>
+<li>remove nice setting? see: <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></li>
+</ul>
+<p>see <a href="../ControlsRedesign/">UbuntuStudio/ControlsRedesign</a></p>
+<p>remove nice setting? see: <a href="http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html">http://www.pubbs.net/201003/linuxaudio/10007-re-lau-changing-for-editing-etcsecuritylimitsconf-in-debiantesting-ubuntu-lucid.html</a></p>
+<ul>
+<li>discussion between John Dong and myself after Jussi poked me: <a href="https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html">https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html</a></li>
+<li>John suggested using "official" Ubuntu Studio backporting PPA because: it's like kubuntu it allows us to maintain control it doesn't overload the already overworked backports team provides proving grounds that backported apps have quality then can be included in official Ubuntu backports repository</li>
+<li>if we don't want to use Ubuntu Studio backports PPA then we need small group to test and provide vocal feedback in backport bugs</li>
+</ul>
+<p>discussion between John Dong and myself after Jussi poked me: <a href="https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html">https://lists.ubuntu.com/archives/ubuntu-studio-devel/2010-May/002364.html</a></p>
+<ul>
+<li>
+<p>it's like kubuntu</p>
+</li>
+<li>
+<p>it allows us to maintain control</p>
+</li>
+<li>
+<p>it doesn't overload the already overworked backports team</p>
+</li>
+<li>
+<p>provides proving grounds that backported apps have quality</p>
+</li>
+<li>
+<p>then can be included in official Ubuntu backports repository</p>
+</li>
+<li>
+<p>JACK/Pulse Audio integration - already being addressed by Luke, et al for JACK2</p>
+</li>
+<li>
+<p>network manager turns out it was a bug in gnome-network-admin that left options not shown or changeable Ricardo (rlameiro) reported it: <a href="https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828">https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828</a></p>
+</li>
+<li>
+<p>Ubuntu Studio still might consider testing <a href="https://wiki.ubuntu.com/NetworkManager">NetworkManager</a> again</p>
+</li>
+<li>
+<p>Document network manager decision</p>
+</li>
+<li>
+<p>turns out it was a bug in gnome-network-admin that left options not shown or changeable</p>
+</li>
+<li>
+<p>Ricardo (rlameiro) reported it: <a href="https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828">https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828</a></p>
+</li>
+</ul>
+<p>Ricardo (rlameiro) reported it: <a href="https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828">https://bugs.launchpad.net/ubuntu/+source/gnome-system-tools/+bug/570828</a></p>
+<p>Ubuntu Studio still might consider testing <a href="https://wiki.ubuntu.com/NetworkManager">NetworkManager</a> again</p>
+<ul>
+<li>
+<p>not to replace our current audience</p>
+</li>
+<li>
+<p>why consider new audiences could provide more users (we want more users, right?) could provide more potential testers could provide more potential bug reporters could provide more potential users transitioning into -dev group</p>
+</li>
+<li>
+<p>see <a href="../NewAudiences/">UbuntuStudio/NewAudiences</a> for a possible list plus descriptions and pros/cons</p>
+</li>
+<li>
+<p>might only decide which new audiences to consider and begin research during Maverick</p>
+</li>
+<li>
+<p>could provide more users (we want more users, right?)</p>
+</li>
+<li>
+<p>could provide more potential testers</p>
+</li>
+<li>
+<p>could provide more potential bug reporters</p>
+</li>
+<li>
+<p>could provide more potential users transitioning into -dev group</p>
+</li>
+</ul>
+<p>see <a href="../NewAudiences/">UbuntuStudio/NewAudiences</a> for a possible list plus descriptions and pros/cons</p>
+<ul>
+<li>
+<p>establish uses for help.ubuntu.com vs. wiki.ubuntu.com</p>
+</li>
+<li>
+<p>suggested direction: help.ubuntu.com is community facing documentation wiki.ubuntu.com is for developers and contributors to organize for release</p>
+</li>
+<li>
+<p>document this decision and email users</p>
+</li>
+<li>
+<p>help.ubuntu.com is community facing documentation</p>
+</li>
+<li>
+<p>wiki.ubuntu.com is for developers and contributors to organize for release</p>
+</li>
+<li>
+<p>this is not documentation for users, rather it documents rationalizations for decisions that have been made</p>
+</li>
+<li>
+<p>examples: network manager (low overhead, doesn't disrupt recording audio) audacious as media player (can open single file)</p>
+</li>
+<li>
+<p>network manager (low overhead, doesn't disrupt recording audio)</p>
+</li>
+<li>
+<p>audacious as media player (can open single file)</p>
+</li>
+<li>
+<p>in order to help (and encourage) our users to test we should develop testing procedures</p>
+</li>
+<li>
+<p>since stochastic is lead of <a href="https://launchpad.net/~ubuntustudio-testers">ubuntustudio-testers group</a> can he help develop procedures</p>
+</li>
+<li>
+<p>ScottL offers to assist develop the procedures and document it on help.ubuntu.com</p>
+</li>
+</ul>
+<p>since stochastic is lead of <a href="https://launchpad.net/~ubuntustudio-testers">ubuntustudio-testers group</a> can he help develop procedures</p>
+<h2 id="ubuntu-studio-1004-lucid-lynx">Ubuntu Studio 10.04 Lucid Lynx</h2>
+<p>So what do we wanna tackle?</p>
+<ul>
+<li>JACK in main.</li>
+<li>New art (James (dashua) and I will tackle this)</li>
+<li>LOTS of bug fixin'. *-controls and *-settings bugs are drivin' me nuts. Looks like *-controls needs love as well.</li>
+<li>Point site to wiki?</li>
+<li>LV2 in Lucid - what needs to be done?</li>
+</ul>
+<p>UbuntuStudio/ReleasePlanning (last edited 2012-01-18 02:49:58 by lfkn-adsl-dhcp-64-92-16-215)</p>
+</div><!-- .entry-content -->
+</article><!-- #post-5929 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../../../assets/archive/download-bg-d34965fb5d.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../../../assets/archive/studiotag-b9265cb261.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget widget_block" id="block-2">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<a href="https://x.com/ubuntustudio">X</a> ·  <a href="https://mastodon.art/ubuntustudio">Mastodon</a>  · <a href="https://bsky.app/profile/ubuntustudio.org">Bluesky</a>
+</div>
+</div>
+</section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" decoding="async" height="29" loading="lazy" src="../../../../../assets/archive/lpdonate-463304e9d4.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" decoding="async" height="172" loading="lazy" sizes="auto, (max-width: 172px) 100vw, 172px" src="../../../../../assets/archive/newspreadshirt-4aaad9561f.png" srcset="../../../../../assets/archive/newspreadshirt-4aaad9561f.png 650w, ../../../../../assets/archive/newspreadshirt-300x300-704b36772f.png 300w, ../../../../../assets/archive/newspreadshirt-150x150-c13fe0ee79.png 150w, ../../../../../assets/archive/newspreadshirt-600x600-201f91f3f0.png 600w, ../../../../../assets/archive/newspreadshirt-400x400-97938164bc.png 400w, ../../../../../assets/archive/newspreadshirt-200x200-f5e2fe30f1.png 200w" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2026 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.com/?ref=footer_custom_powered">Powered by WordPress.com</a>. Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- -->
+
+<meta content="" data-customproperties='{"woo_active":"0","logged_in":"0","wptheme":"ubuntustudio-website/wp_ubuntustudio","wptheme_is_block":"0"}' data-provider="wordpress.com" data-service="atomic" data-site-tz="Etc/GMT-0" id="bilmur" property="bilmur:data"/>
+
+
+
+
+
+
+
+</body>
+</html>
+<!--
+	generated in 0.215 seconds
+	60515 bytes batcached for 300 seconds
+-->

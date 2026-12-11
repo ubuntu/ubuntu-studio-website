@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>Ubuntu Studio 12.04.2 LTS Precise Pangolin — Release Notes – Ubuntu Studio</title>
+<meta content="max-image-preview:large" name="robots"/>
+
+
+
+
+
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link href="../../../assets/archive/openid-ad5c830159.css" id="openid-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="../../../assets/archive/style.min-d7cd68babf.css" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css"/>
+
+<link href="../../../assets/archive/theme-c4937aaa7a.css" id="wp_ubuntustudio-theme-css" media="all" rel="stylesheet" type="text/css"/>
+
+
+
+
+
+
+
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="32x32"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="192x192"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="apple-touch-icon"/>
+
+<link href="../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../assets/mirror.js"></script></head>
+<body class="post-template-default single single-post postid-517 single-format-standard wp-custom-logo">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" height="50" src="../../../assets/archive/Logo2022-73f76a7994.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-573 nav-item" id="menu-item-573" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../about/" title="About">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-63 nav-item" id="menu-item-63" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-63" title="Features">Features</a>
+<ul aria-labelledby="menu-item-dropdown-63" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1770 nav-item" id="menu-item-1770" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/audio/" title="Audio">Audio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1768 nav-item" id="menu-item-1768" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/graphics/" title="Graphics">Graphics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1767 nav-item" id="menu-item-1767" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/photography/" title="Photography">Photography</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769 nav-item" id="menu-item-1769" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/video/" title="Video">Video</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-2799 nav-item" id="menu-item-2799" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-2799" title="Custom Tools">Custom Tools</a>
+<ul aria-labelledby="menu-item-dropdown-2799" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../contribute/" title="Contribute">Contribute</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">News</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-lg-8" id="primary">
+<main class="site-main" id="main">
+<article class="post-517 post type-post status-publish format-standard hentry category-news category-release-notes" id="post-517">
+<header class="entry-header">
+<h2 class="entry-title">Ubuntu Studio 12.04.2 LTS Precise Pangolin — Release Notes</h2> <div class="post-categories"><span class="cat-links">in <a href="../../../category/news/" rel="category tag">News</a>, <a href="../../../category/release-notes/" rel="category tag">Release Notes</a></span></div>
+<div class="post-date">
+<div class="post-month"> Feb </div>
+<div class="post-day"> 14 </div>
+<div class="post-year"> 2013 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<h1 id="Ubuntu_Studio_12.04.2_LTS">Ubuntu Studio 12.04.2 LTS</h1>
+<p>Ubuntu Studio is the Ubuntu flavour designed for content creation.</p>
+<p>It’s produced as a DVD image that can also be converted to an USB stick and includes support for most languages by default.</p>
+<p>Ubuntu Studio 12.04 LTS is a 3 year Long Term Support release and will be supported until April 2015.</p>
+<p>Due to overwhelming improvements during this development cycle, the Ubuntu Studio Team is very proud and excited to have users experience Ubuntu Studio 12.04 LTS and provide feedback. We look forward to hearing from you.</p>
+<p>New features in 12.04 include:</p>
+<ul>
+<li>Live-DVD</li>
+<li>GUI-based installation</li>
+<li>lowlatency kernel installed by default</li>
+<li>lowlatency-pae kernel installed by default in i386</li>
+<li>XFCE is default desktop environment</li>
+<li>Pulse Audio &lt;-&gt; JACK bridging enabled by default</li>
+<li>New theme, icons, and default font</li>
+<li>New LightDM and Desktop background/backdrop images</li>
+<li>Documented work flows/new application choices provide better user support</li>
+<li>Menu restructured for better work flow support</li>
+<li>ARandR included for improved multi-monitor functionality</li>
+<li>mudita24 replaces envycontrol24 for ice1712 chip audio interfaces</li>
+<li>Long Term Support release (3 years)</li>
+</ul>
+<p> </p>
+<h2 id="Ubuntu_Studio_Applications">Ubuntu Studio Applications</h2>
+<p>This cycle we focused on developing <a href="https://wiki.ubuntu.com/UbuntuStudio/Workflows">work flows</a> based on user tasks. This should give a more complete, functional, and robust application tool chain for users to create content. <em>Please note that not all work flows listed in the wiki are directly supported in a default installation.</em></p>
+<p>Notable applications for audio/video/graphic/photography work flows include:</p>
+<ul>
+<li>JACK – lowlatency and flexible routing sound server</li>
+<li>Ardour – multitrack digital audio workstation</li>
+<li>qtractor – multitrack audio recorder and sequencer</li>
+<li>LADSPA/LV2 – audio plugins</li>
+<li><a href="https://wiki.ubuntu.com/OpenShot">OpenShot</a> – easy to use video editor</li>
+<li>Blender – 3D modeler and incredible video editor/compositor</li>
+<li>GIMP – powerful pixel-based image editor</li>
+<li>Inkscape – scalable vector graphics editor/creator</li>
+<li>Darktable – RAW digital photograph editor</li>
+</ul>
+<p>Common desktop applications saw changes as well:</p>
+<ul>
+<li>gedit – text editor</li>
+<li>Ristretto – image viewer</li>
+<li>Firefox – internet browser</li>
+<li>Transmission – bittorrent client</li>
+<li>XChat – IRC client</li>
+<li>Audacious – audio player</li>
+<li>Totem – movie player</li>
+<li>Brasero – disc burner</li>
+</ul>
+<p> </p>
+<h2 id="Common_Infrastructure">Common Infrastructure</h2>
+<ul>
+<li>Up until Ubuntu 11.10, administrator access using the sudo tool was granted via the “admin” Unix group. In Ubuntu 12.04, administrator access will be granted via the “sudo” group. This makes Ubuntu more consistent with the upstream implementation and Debian. For compatibility purposes, the “admin” group will continue to provide sudo/administrator access in 12.04.</li>
+<li>Hibernate (suspend to disk) has been disabled by default, as it was found to be unreliable, very slow and confusing to have two suspend modes. See bug 812394 for details. If you want to re-enable it, please follow this recipe.</li>
+<li>pm-utils now has two new scripts to power down USB and various PCI devices in battery mode. A number of desktop packages were fixed to wake up less often. Both of these reduce power consumption and thus improve battery lifetime.</li>
+<li>resolvconf is now used to manage /etc/resolv.conf on all Ubuntu systems. You can learn more here</li>
+<li>Backports are now more easily accessible — to enable users to more easily receive new versions of software, the Ubuntu Backports repository is now enabled by default. Packages from backports will not be installed by default — they must explicitly be selected in package management software. However, once installed, packages from backports will automatically be upgraded to newer versions.</li>
+<li>DVD Images — the DVD images have been cleaned up significantly reducing their size to around 1.9GB to ease consumption. The remaining software remains available via download.</li>
+</ul>
+<p> </p>
+<h3 id="Ubuntu_Kernel_3.2.0-37.37">Ubuntu Kernel 3.2.0-37.37</h3>
+<p>By default, Ubuntu Studio 12.04.2 LTS will ship with a newer <a href="https://launchpad.net/ubuntu/+source/linux-lowlatency/3.2.0-37.37">3.2.0-37.37</a> kernel. This is based on the <a href="http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.2.37.tar.bz2">3.2.37 Upstream Linux Kernel</a>.</p>
+<p> </p>
+<h3 id="Upstart_1.5">Upstart 1.5</h3>
+<p>Upstart has been updated to version 1.5. More details are available in the Upstart Technical Overview.</p>
+<p> </p>
+<h3 id="GNU_Toolchain">GNU Toolchain</h3>
+<p>Ubuntu 12.04 is distributed with a default toolchain that includes: GCC 4.6.3 (and changes from Linaro GCC 4.6-2012.02), binutils 2.22, eglibc 2.15, and Linaro gdb 7.4-2012.04.</p>
+<p>Compared to the 11.10 release the toolchain did see only incremental changes and bug fixes; comparing to the 10.04 LTS release, GCC updates include</p>
+<ul>
+<li>Updated frontends for better standards support (Ada 2012, Objective-C 2.0, improved experimental support for the upcoming C++0x ISO C++ standard, Fortran 2003 and 2008 improvements, new Go frontend)</li>
+<li>Improved optimizations, including better inter-procedural optimizations, and link time optimization (LTO).</li>
+</ul>
+<p>Further information can be found upstream (GCC-4.6, GCC-4.5, binutils, gas, ld, gdb).</p>
+<p> </p>
+<h3 id="Python_Toolchain">Python Toolchain</h3>
+<p>Ubuntu 12.04 includes Python 2.7.3 and Python 3.2.3 Python 2.6 is no longer available for install.</p>
+<p>There is expanded support for Python 3 in this release, with Python 3 ports of python-dbus, python-feedparser, germinate, lazr.ui, wadllib, python-defer, python-keyring, and python-qt4 now included, among others.</p>
+<p> </p>
+<h3 id="Java_Toolchain">Java Toolchain</h3>
+<p>The default run time for Java is OpenJDK 6b24 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 1.11.1). OpenJDK 7u3 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 2.1) is available in the archive as well.</p>
+<p> </p>
+<h1 id="Installation">Installation</h1>
+<p> </p>
+<h2 id="Overview">Overview</h2>
+<p>Preparing your computer for Ubuntu Studio is now much simpler, with a wider range of disk setup options. Each of these are detailed at length to provide you with a clear understanding of the actions that will take place with your selection.</p>
+<p>You can now reinstall or upgrade an existing copy of Ubuntu Studio with the Ubuntu Studio DVD installer, provided that your computer is connected to the Internet.</p>
+<p> </p>
+<h2 id="Download">Download</h2>
+<p>Ubuntu Studio 12.04.2 images can be downloaded from:</p>
+<ul>
+<li><a href="http://cdimage.ubuntu.com/ubuntustudio/releases/12.04.2/">http://cdimage.ubuntu.com/ubuntustudio/releases/12.04.2/</a></li>
+</ul>
+<p> </p>
+<p> </p>
+<h2 id="System_Requirements">System Requirements</h2>
+<p>The minimum memory requirement for Ubuntu Studio 12.04.2 is 512 MB of memory. It is highly recommended that you have 2GB or more memory though so that the system will perform much better. More information about other recommended hardware on the new Ubuntu Studio website when it is released.</p>
+<p> </p>
+<h1 id="Upgrading">Upgrading</h1>
+<p> </p>
+<h2 id="Upgrading_from_Ubuntu_Studio_11.10">Upgrading from Ubuntu Studio 11.10</h2>
+<p>To upgrade from Ubuntu Studio 11.10, press Alt+F2 and type in “update-manager” (without the quotes) into the command box. Update Manager should open up and display following message: “New distribution release ‘12.04’ is available. Click Upgrade and follow the on-screen instructions”.</p>
+<p> </p>
+<h2 id="Upgrading_from_Ubuntu_Studio_10.04_LTS_to_Ubuntu_Studio_12.04_LTS">Upgrading from Ubuntu Studio 10.04 LTS to Ubuntu Studio 12.04 LTS</h2>
+<p>It is recommended that users perform a complete instal rather than upgrade from Ubuntu Studio 10.04 LTS due to extent of the changes, including desktop environments.</p>
+<p> </p>
+<h2 id="Upgrading_from_Other_Releases">Upgrading from Other Releases</h2>
+<p>Users of other Ubuntu Studio releases need to upgrade first to 11.10, and then to 12.04.</p>
+<p>For further information on upgrading to 11.10, please see the <a href="https://help.ubuntu.com/community/OneiricUpgrades">Ubuntu Oneiric upgrade instructions</a>.</p>
+<p> </p>
+<h1 id="Known_Issues">Known Issues</h1>
+<p> </p>
+<h2 id="Graphics_and_Display">Graphics and Display</h2>
+<p> </p>
+<h2 id="Applications">Applications</h2>
+<div dir="ltr" id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.content" lang="en">
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Boot.2C_Installation_and_Post-Installation">Boot, Installation and Post-Installation</h2>
+<ul>
+<li>Importing of existing Windows user accounts fails in some cases. (<a href="https://bugs.launchpad.net/bugs/987902" title="Bug">987902</a>)</li>
+</ul>
+<p> </p>
+<ul>
+<li>Wubi (the Ubuntu installer for Windows) is not available as an option on the Ubuntu Desktop/DVD any more. Instead, it is now a separate download.</li>
+<li>Some Lenovo systems are unable to boot unsigned kernels in UEFI mode with Secure Boot enabled. (<a href="https://bugs.launchpad.net/bugs/1087501" title="Bug">1087501</a>)</li>
+<li>Sometimes enters failsafe-x mode when booting into Live Session in virtualbox with i386, yet booting from failsafe-x just freezes system. Workaround is to use amd64. (Bug: 1124660)</li>
+</ul>
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Upgrades">Upgrades</h2>
+<ul>
+<li>If you have overridden the value of APT::Cache-Limit in /etc/apt/apt.conf or /etc/apt/apt.conf.d, you should remove these settings before upgrading. The release-upgrader-apt used by update-manager for upgrades from lucid to precise no longer has any hard coded limit on the cache size.</li>
+<li>Aptitude does not work on 64-bit systems without disabling multiarch in /etc/dpkg/dpkg.cfg.d/multiarch . (<a href="https://bugs.launchpad.net/bugs/831768" title="Bug">831768</a>)</li>
+<li>If you are running a KVM host with libvirt and are upgrading from Ubuntu 10.04 LTS to 12.04 LTS you may find that some existing virtual machines are no longer recognized (virsh list –all). A change to each guest’s XML file may be needed, related to how console and serial devices are now configured. (<a href="https://bugs.launchpad.net/bugs/931350" title="Bug">931350</a>)</li>
+</ul>
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Kernel">Kernel</h2>
+<ul>
+<li>On ARM omap images, the networking support for the Beagle XM board is broken (<a href="https://bugs.launchpad.net/bugs/838200" title="Bug">838200</a>)</li>
+<li>On systems with an ATI Radeon 9200 graphics card the system will boot to a black screen. As a work around edit the kernel command line in the boot loader and add “nomodeset”. (<a href="https://bugs.launchpad.net/bugs/725580" title="Bug">725580</a>)</li>
+<li>Fujitsu Siemens Amilo M 7400 and Maxdata 7000DX wireless RF kill handling triggers a kernel panic preventing wireless from operating correctly. This may be worked around by editing your kernel command line and adding “noexec=off”. (<a href="https://bugs.launchpad.net/bugs/979253" title="Bug">979253</a>)</li>
+<li>Beagle XM systems which are capable of running at 1GHZ will be initialised at 800MHZ leading to slower than optimal performance. (<a href="https://bugs.launchpad.net/bugs/771537" title="Bug">771537</a>)</li>
+<li>Some EFI systems fail to boot in EFI mode. BIOS mode is advised in these situations. (<a href="https://bugs.launchpad.net/bugs/721576" title="Bug">721576</a>)</li>
+</ul>
+</div>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<h1 id="Support">Support</h1>
+<ul>
+<li>Ubuntu Studio 12.04 LTS is a Long Term Support release with 3-year support</li>
+<li>Security and bugfix updates for Ubuntu Studio are provided by the Ubuntu Studio Team and Community</li>
+<li>“Point releases” will also be provided at the same time as Ubuntu’s, offering refreshed installation medias</li>
+<li>Support via email can be found at the <a href="https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users">Ubuntu Studio Users Mailing List</a>.</li>
+<li>Support via IRC can be found in the #ubuntustudio channel on the freenode network</li>
+</ul>
+</div><!-- .entry-content -->
+</article><!-- #post-517 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+<aside class="sidebar widget-area col-lg-4" id="secondary" role="complementary">
+<section class="widget widget_search" id="search-2"><h2 class="widget-title">Search</h2><form action="../../../search/" class="search-form" method="get" role="search">
+<label>
+<span class="screen-reader-text">Search for:</span>
+<input class="search-field" name="s" placeholder="Search …" type="search" value=""/>
+</label>
+<input class="search-submit" type="submit" value="Search"/>
+</form></section>
+<section class="widget widget_recent_entries" id="recent-posts-2">
+<h2 class="widget-title">Recent</h2>
+<ul>
+<li>
+<a href="../../../2025/12/coming-to-26-04-lts-three-layouts/">Coming to 26.04 LTS: Three Layouts</a>
+</li>
+<li>
+<a href="../../../2025/10/upgrading-from-25-04-to-25-10/">Upgrading from 25.04 to 25.10</a>
+</li>
+<li>
+<a href="../../../2025/10/ubuntu-studio-25-10-released/">Ubuntu Studio 25.10 Released</a>
+</li>
+<li>
+<a href="../../../2025/09/ubuntu-studio-25-10-beta-released/">Ubuntu Studio 25.10 Beta Released</a>
+</li>
+<li>
+<a href="../../../2025/08/ubuntu-studio-24-04-3-released/">Ubuntu Studio 24.04.3 LTS Released</a>
+</li>
+</ul>
+</section><section class="widget widget_categories" id="categories-2"><h2 class="widget-title">Categories</h2>
+<ul>
+<li class="cat-item cat-item-6"><a href="../../../category/development/">Development</a>
+</li>
+<li class="cat-item cat-item-3"><a href="../../../category/issues/">Known Issues</a>
+</li>
+<li class="cat-item cat-item-1"><a href="../../../category/news/">News</a>
+</li>
+<li class="cat-item cat-item-9"><a href="../../../category/planetubuntu/" title="For Ubuntu Planet Posts">Planet Ubuntu</a>
+</li>
+<li class="cat-item cat-item-4"><a href="../../../category/release-notes/">Release Notes</a>
+</li>
+<li class="cat-item cat-item-10"><a href="../../../category/security/">Security</a>
+</li>
+<li class="cat-item cat-item-7"><a href="../../../category/development/testing/">Testing</a>
+</li>
+</ul>
+</section><section class="widget widget_nav_menu" id="nav_menu-3"><h2 class="widget-title">Places</h2><div class="menu-social-container"><ul class="menu" id="menu-social"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1761" id="menu-item-1761"><a href="https://twitter.com/ubuntustudio">Twitter</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1762" id="menu-item-1762"><a href="https://www.facebook.com/Ubuntustudio">Facebook</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1763" id="menu-item-1763"><a href="https://mastodon.art/@ubuntustudio">Mastodon</a></li>
+</ul></div></section><section class="widget_text widget widget_custom_html" id="custom_html-6"><h2 class="widget-title">Donate</h2><div class="textwidget custom-html-widget"><table align="center" width="100%"><tr><td align="center"><div class="wp-block-image"><figure class="aligncenter is-resized"></figure></div></td></tr><tr><td align="center">
+<br/></td></tr><tr><td align="center">
+<br/><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></td></tr></table></div></section> </aside>
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../assets/archive/download-bg-6bedefc6d3.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../assets/archive/studiotag-a00a2b631e.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget wp_ubuntustudio_social_widget" id="wp_ubuntustudio_social_widget-5"><h2 class="sr-only">Social media links</h2><ul class="social-media"><li>
+<a href="https://twitter.com/ubuntustudio"><span>Twitter  </span></a>
+</li><li>
+<a href="https://www.facebook.com/Ubuntustudio"><span>Facebook  </span></a>
+</li><li>
+<a href="https://mastodon.art/@ubuntustudio"><span>Mastodon  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li></ul></section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" height="29" loading="lazy" src="../../../assets/archive/lpdonate-8f874ed95b.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" height="172" loading="lazy" src="../../../assets/archive/newspreadshirt-0c0e2251f6.png" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2022 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.org/" title="Wordpress">Powered by WordPress.</a> Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+
+
+
+
+
+</body>
+</html>

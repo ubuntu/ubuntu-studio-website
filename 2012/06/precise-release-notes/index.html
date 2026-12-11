@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>Ubuntu Studio 12.04 Precise Pangolin Release Notes – Ubuntu Studio</title>
+<meta content="max-image-preview:large" name="robots"/>
+
+
+
+
+
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link href="../../../assets/archive/openid-ad5c830159.css" id="openid-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="../../../assets/archive/style.min-d7cd68babf.css" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css"/>
+
+<link href="../../../assets/archive/theme-c4937aaa7a.css" id="wp_ubuntustudio-theme-css" media="all" rel="stylesheet" type="text/css"/>
+
+
+
+
+
+
+
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="32x32"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="192x192"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="apple-touch-icon"/>
+
+<link href="../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../assets/mirror.js"></script></head>
+<body class="post-template-default single single-post postid-149 single-format-standard wp-custom-logo">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" height="50" src="../../../assets/archive/Logo2022-73f76a7994.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-573 nav-item" id="menu-item-573" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../about/" title="About">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-63 nav-item" id="menu-item-63" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-63" title="Features">Features</a>
+<ul aria-labelledby="menu-item-dropdown-63" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1770 nav-item" id="menu-item-1770" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/audio/" title="Audio">Audio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1768 nav-item" id="menu-item-1768" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/graphics/" title="Graphics">Graphics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1767 nav-item" id="menu-item-1767" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/photography/" title="Photography">Photography</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769 nav-item" id="menu-item-1769" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/video/" title="Video">Video</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-2799 nav-item" id="menu-item-2799" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-2799" title="Custom Tools">Custom Tools</a>
+<ul aria-labelledby="menu-item-dropdown-2799" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../contribute/" title="Contribute">Contribute</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">News</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-lg-8" id="primary">
+<main class="site-main" id="main">
+<article class="post-149 post type-post status-publish format-standard hentry category-release-notes" id="post-149">
+<header class="entry-header">
+<h2 class="entry-title">Ubuntu Studio 12.04 Precise Pangolin Release Notes</h2> <div class="post-categories"><span class="cat-links">in <a href="../../../category/release-notes/" rel="category tag">Release Notes</a></span></div>
+<div class="post-date">
+<div class="post-month"> Jun </div>
+<div class="post-day"> 01 </div>
+<div class="post-year"> 2012 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<h1 id="New_Features_in_Ubuntu_Studio_12.04_LTS">New Features in Ubuntu Studio 12.04 LTS</h1>
+<p>Ubuntu Studio is the Ubuntu flavour designed for content creation.</p>
+<p>It’s produced as a DVD image that can also be converted to an USB stick and includes support for most languages by default.</p>
+<p>Ubuntu Studio 12.04 LTS is a 3 year Long Term Support release and will be supported until April 2015.</p>
+<p>Due to overwhelming improvements during this development cycle, the The Ubuntu Studio Team is very proud and excited to have users experience Ubuntu Studio 12.04 LTS and provide feedback. We look forward to hearing from you.</p>
+<p>New features include:</p>
+<ul>
+<li>Live-DVD</li>
+<li>GUI-based installation</li>
+<li>lowlatency kernel installed by default</li>
+<li>i386 images use the lowlatency-pae kernel</li>
+<li>XFCE is default desktop environment</li>
+<li>Pulse Audio &lt;-&gt; JACK bridging enabled by default</li>
+<li>New theme, icons, and default font</li>
+<li>New LightDM and Desktop background/backdrop images</li>
+<li>Documented work flows/new application choices provide better user support</li>
+<li>Menu restructured for better work flow support</li>
+<li>ARandR included for improved multi-monitor functionality</li>
+<li>mudita24 replaces envycontrol24 for ice1712 chip audio interfaces</li>
+<li>Long Term Support release (3 years)</li>
+</ul>
+<p>Lastly, the Ubuntu Studio website is currently under complete development and is expected to be release within weeks. Please bear with our current website until then.</p>
+<p> </p>
+<h2 id="Ubuntu_Studio_Applications">Ubuntu Studio Applications</h2>
+<p>This cycle we focused on developing <a href="https://wiki.ubuntu.com/UbuntuStudio/Workflows">work flows</a> based on user tasks. This should give a more complete, functional, and robust application tool chain for users to create content. <em>Please note that not all work flows listed in the wiki are directly supported in a default installation.</em></p>
+<p>Notable applications for audio/video/graphic/photography work flows include:</p>
+<ul>
+<li>JACK – lowlatency and flexible routing sound server</li>
+<li>Ardour – multitrack digital audio workstation</li>
+<li>qtractor – multitrack audio recorder and sequencer</li>
+<li>LADSPA/LV2 – audio plugins</li>
+<li>OpenShot</li>
+<li>Blender – 3D modeler and incredible video editor/compositor</li>
+<li>GIMP – powerful pixel-based image editor</li>
+<li>Inkscape – scalable vector graphics editor/creator</li>
+<li>Darktable – RAW digital photograph editor</li>
+</ul>
+<p>Common desktop applications saw changes as well:</p>
+<ul>
+<li>gedit – text editor</li>
+<li>Ristretto – image viewer</li>
+<li>Firefox – internet browser</li>
+<li>Transmission – bittorrent client</li>
+<li>XChat – IRC client</li>
+<li>Audacious – audio player</li>
+<li>Totem – movie player</li>
+<li>Brasero – disc burner</li>
+</ul>
+<div dir="ltr" id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.content" lang="en">
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Common_Infrastructure">Common Infrastructure</h2>
+<ul>
+<li>Up until Ubuntu 11.10, administrator access using the sudo tool was granted via the “admin” Unix group. In Ubuntu 12.04, administrator access will be granted via the “sudo” group. This makes Ubuntu more consistent with the upstream implementation and Debian. For compatibility purposes, the “admin” group will continue to provide sudo/administrator access in 12.04.</li>
+<li>Hibernate (suspend to disk) has been disabled by default, as it was found to be unreliable, very slow and confusing to have two suspend modes. See bug <a href="https://bugs.launchpad.net/bugs/812394" title="Bug">812394</a> for details. If you want to re-enable it, please <a href="https://help.ubuntu.com/12.04/ubuntu-help/power-hibernate.html">follow this recipe</a>.</li>
+<li>pm-utils now has two new scripts to power down USB and various PCI devices in battery mode. A number of desktop packages were fixed to wake up less often. Both of these reduce power consumption and thus improve battery lifetime.</li>
+<li>resolvconf is now used to manage /etc/resolv.conf on all Ubuntu systems. You can learn more <a href="http://www.stgraber.org/2012/02/24/dns-in-ubuntu-12-04/">here</a></li>
+<li>Backports are now more easily accessible — to enable users to more easily receive new versions of software, the Ubuntu Backports repository is now enabled by default. Packages from backports will not be installed by default — they must explicitly be selected in package management software. However, once installed, packages from backports will automatically be upgraded to newer versions.</li>
+<li>DVD Images — the DVD images have been cleaned up significantly reducing their size to around 1.5GB to ease consumption. The remaining software remains available via download.</li>
+</ul>
+<p> </p>
+<h3 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Linux_v3.2.14_Kernel">Linux v3.2.14 Kernel</h3>
+<p>Ubuntu 12.04 LTS ships with an updated kernel moving from the mainline v3.0 series to the mainline v3.2 series. At release we are shipping with the Ubuntu 3.2.0-23.36 kernel which is based on the <a href="http://git.kernel.org/?p=linux/kernel/git/stable/linux-stable.git;a=commit;h=23d8c3f8f494c8516c9b4c05529e118e6a485956">v3.2.14 upstream stable Linux kernel</a>. The mainline v3.0 to v3.2 stable series update brings a number of new features. Some highlights include:</p>
+<ul>
+<li>ext4 gains support for larger base block sizes</li>
+<li>btrfs has more work addressing data integrity issues</li>
+<li>device mapper gains thin provisioning and recursive snapshots</li>
+<li>more work to improve performance under high writeback load</li>
+<li>networking improvements for congested networks</li>
+<li>ext3 moves to using filesystem barriers</li>
+<li>memory allocator improvements</li>
+<li>VFS scalability improvements</li>
+<li>a new iSCSI implementation</li>
+<li>software wait gains bad block management</li>
+</ul>
+<p>Key changes in the Ubuntu kernel since the 3.0.0-12.20 Ubuntu kernel as shipped in the 11.10 Ubuntu release include:</p>
+<ul>
+<li>Rebase to <a href="http://git.kernel.org/?p=linux/kernel/git/stable/linux-stable.git;a=commit;h=23d8c3f8f494c8516c9b4c05529e118e6a485956">upstream stable Linux kernel v3.2.14</a>.</li>
+<li>The <a href="https://lists.ubuntu.com/archives/kernel-team/2011-October/017471.html">amd64 -generic and -server kernel flavors have been merged</a> into a single -generic kernel flavor for Ubuntu 12.04. Given the few differences that existed between the two flavors, it only made sense to merge the two and reduce the overall maintenance burden over the life of this LTS release.</li>
+<li>Support for a new armhf kernel flavor has been introduced.</li>
+<li>The <a href="https://lists.ubuntu.com/archives/ubuntu-devel/2012-March/034969.html">non-smp PowerPC kernel flavor has been removed</a>. All hardware currently supported by the non-smp PowerPC kernel flavor should also be supported by the smp PowerPC kernel flavor.</li>
+<li><a href="https://wiki.ubuntu.com/Kernel/PowerManagementRC6">RC6 is enabled by default for Sandy Bridge systems</a>. RC6 is a technology which allows the GPU to go into a very low power consumption state when the GPU is idle (down to 0W). It results in considerable power savings when this stage is activated. When comparing under idle loads with machine state where RC6 is disabled, improved power usage of around 40-60% has been witnessed.</li>
+<li>An improved set of <a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018514.html">jack detection patches</a> has been backported from the upstream v3.3 Linux kernel.</li>
+<li>An updated <a href="https://wiki.ubuntu.com/AppArmor">AppArmor</a> patch set has been included to better align with what is landing upstream.</li>
+<li>Applied and enabled the <a href="http://www.outflux.net/blog/archives/2012/03/22/seccomp-filter-now-in-ubuntu/">seccomp filters feature</a> which uses the packet filtering machinery (BPF) to restrict access to system calls.</li>
+<li>A set of <a href="https://lists.ubuntu.com/archives/kernel-team/2012-January/018520.html">kexec fixes for arm from v3.3-rc1</a> has also been backported.</li>
+<li>We’ve also conducted an <a href="https://wiki.ubuntu.com/KernelTeam/Specs/PreciseKernelConfigReviewPreciseRally">extensive review of Ubuntu kernel configs</a> and made numerous config changes as a result.</li>
+</ul>
+<p> </p>
+<h3 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Upstart_1.5">Upstart 1.5</h3>
+<p>Upstart has been updated to version 1.5. More details are available in the <a href="https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes/TechnicalOverviewUpstart">Upstart Technical Overview</a>.</p>
+<p> </p>
+<h3 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.GNU_Toolchain">GNU Toolchain</h3>
+<p>Ubuntu 12.04 is distributed with a default toolchain that includes: <a href="http://www.gnu.org/software/gcc/">GCC</a> 4.6.3 (and changes from Linaro GCC 4.6-2012.02), binutils 2.22, eglibc 2.15, and <a href="https://launchpad.net/gdb-linaro">Linaro gdb</a> 7.4-2012.04.</p>
+<p>Compared to the 11.10 release the toolchain did see only incremental changes and bug fixes; comparing to the 10.04 LTS release, GCC updates include</p>
+<ul>
+<li>Updated frontends for better standards support (Ada 2012, Objective-C 2.0, improved experimental support for the upcoming C++0x ISO C++ standard, Fortran 2003 and 2008 improvements, new Go frontend)</li>
+<li>Improved optimizations, including better inter-procedural optimizations, and link time optimization (LTO).</li>
+</ul>
+<p>Further information can be found upstream (<a href="http://gcc.gnu.org/gcc-4.6/changes.html">GCC-4.6</a>, <a href="http://gcc.gnu.org/gcc-4.6/changes.html">GCC-4.5</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/%7Echeckout%7E/src/binutils/NEWS?rev=1.104&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">binutils</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/%7Echeckout%7E/src/gas/NEWS?rev=1.119&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">gas</a>, <a href="http://sourceware.org/cgi-bin/cvsweb.cgi/%7Echeckout%7E/src/ld/NEWS?rev=1.121&amp;content-type=text/plain&amp;cvsroot=src&amp;only_with_tag=binutils-binutils-2_22">ld</a>, <a href="http://sourceware.org/gdb/download/ANNOUNCEMENT">gdb</a>).</p>
+<p> </p>
+<h3 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Python_Toolchain">Python Toolchain</h3>
+<ul>
+<li>Ubuntu 12.04 includes <a href="http://python.org">Python</a> 2.7.3 and <a href="http://python.org">Python</a> 3.2.3 Python 2.6 is no longer available for install.</li>
+<li>There is expanded support for Python 3 in this release, with Python 3 ports of python-dbus, python-feedparser, germinate, lazr.ui, wadllib, python-defer, python-keyring, and python-qt4 now included, among others.</li>
+</ul>
+<p> </p>
+<h3 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Java_Toolchain">Java Toolchain</h3>
+<p>The default run time for Java is <a href="https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes/CommonInfrastructure">OpenJDK</a> 6b24 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 1.11.1). OpenJDK 7u3 (<a href="https://wiki.ubuntu.com/IcedTea">IcedTea</a> 2.1) is available in the archive as well.</p>
+</div>
+<p> </p>
+<h1 id="Installation">Installation</h1>
+<p> </p>
+<h2 id="Overview">Overview</h2>
+<p>Preparing your computer for Ubuntu Studio is now much simpler, with a wider range of disk setup options. Each of these are detailed at length to provide you with a clear understanding of the actions that will take place with your selection.</p>
+<p>You can now reinstall or upgrade an existing copy of Ubuntu Studio with the Ubuntu Studio DVD installer, provided that your computer is connected to the Internet.</p>
+<p> </p>
+<h2 id="Download">Download</h2>
+<p>Ubuntu Studio 12.04 images can be downloaded from:</p>
+<ul>
+<li><a href="http://cdimage.ubuntu.com/ubuntustudio/releases/precise/">http://cdimage.ubuntu.com/ubuntustudio/releases/precise/</a> (<a href="https://wiki.ubuntu.com/UbuntuStudio">UbuntuStudio</a>)</li>
+</ul>
+<p> </p>
+<h2 id="System_Requirements">System Requirements</h2>
+<p>The minimum memory requirement for Ubuntu Studio 12.04 is 512 MB of memory. It is highly recommended that you have 2GB or more memory though so that the system will perform much better. More information about other recommended hardware on the new Ubuntu Studio website when it is released.</p>
+<p> </p>
+<h1 id="Upgrading">Upgrading</h1>
+<p> </p>
+<h2 id="Upgrading_from_Ubuntu_Studio_11.10">Upgrading from Ubuntu Studio 11.10</h2>
+<p>To upgrade from Ubuntu Studio 11.10, press Alt+F2 and type in “update-manager” (without the quotes) into the command box. Update Manager should open up and display following message: “New distribution release ‘12.04’ is available. Click Upgrade and follow the on-screen instructions”.</p>
+<p> </p>
+<h2 id="Upgrading_from_Ubuntu_Studio_10.04_LTS_to_Ubuntu_Studio_12.04_LTS">Upgrading from Ubuntu Studio 10.04 LTS to Ubuntu Studio 12.04 LTS</h2>
+<p>It is recommended that users perform a complete instal rather than upgrade from Ubuntu Studio 10.04 LTS due to extent of the changes, including desktop environments.</p>
+<p> </p>
+<h2 id="Upgrading_from_Other_Releases">Upgrading from Other Releases</h2>
+<p>Users of other Ubuntu Studio releases need to upgrade first to 11.10, and then to 12.04.</p>
+<p>For further information on upgrading to 11.10, please see the <a href="https://help.ubuntu.com/community/OneiricUpgrades">Ubuntu Oneiric upgrade instructions</a>.</p>
+<p> </p>
+<h1 id="Known_Issues">Known Issues</h1>
+<p> </p>
+<h2 id="Graphics_and_Display">Graphics and Display</h2>
+<p> </p>
+<h2 id="Applications">Applications</h2>
+<div dir="ltr" id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.content" lang="en">
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Boot.2C_Installation_and_Post-Installation">Boot, Installation and Post-Installation</h2>
+<ul>
+<li>[Dell Studio XPS 1340,Alienware m17x] Kernel panic and hang on boot due to the ite-cir driver. A patch has been sent upstream and a test kernel is referenced in the bug report. The fix will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/984387" title="Bug">984387</a>)</li>
+<li>When closing the lid on a Unibody Macbook, the screen interacts with the touchpad. This can cause spurious gestures and clicks, and potentially lead to corrupted input driver state if the laptop suspends. To work around the issue, remove and reload the kernel module after resume by running:
+<pre>$ sudo rmmod bcm5974
+$ sudo modprobe bcm5974</pre>
+<p>Note that this may disable some touchpad options, for example horizontal scrolling. These options can be re-enabled by visiting the Mouse and Touchpad settings. This is planned to be fixed in a post-release update (<a href="https://bugs.launchpad.net/bugs/968845" title="Bug">968845</a>).</p></li>
+<li>Importing of existing Windows user accounts fails in some cases. (<a href="https://bugs.launchpad.net/bugs/987902" title="Bug">987902</a>)</li>
+</ul>
+<p> </p>
+<ul>
+<li>Wubi (the Ubuntu installer for Windows) is not available as an option on the Ubuntu Desktop/DVD any more. Instead, it is now a separate download.</li>
+</ul>
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Upgrades">Upgrades</h2>
+<ul>
+<li>Aptitude does not work on 64-bit systems without disabling multiarch in /etc/dpkg/dpkg.cfg.d/multiarch . (<a href="https://bugs.launchpad.net/bugs/831768" title="Bug">831768</a>)</li>
+<li>If you have i386 packages installed on an amd64 system in Ubuntu 11.10, it is strongly recommended that you install the versions of apt and dpkg from oneiric-updates before upgrading. A number of multiarch-affecting upgrade issues have been fixed in those versions. (<a href="https://bugs.launchpad.net/bugs/850264" title="Bug">850264</a>, <a href="https://bugs.launchpad.net/bugs/902603" title="Bug">902603</a>)</li>
+<li>In some cases update-manager might appear to hang indefinitely. In that case, open the expander at the bottom and check if there is a debconf question which needs to be answered. (<a href="https://bugs.launchpad.net/bugs/979661" title="Bug">979661</a>)</li>
+<li>Upgrades from Ubuntu 10.04 LTS to 12.04 LTS do not work using the alternate CD or the server CD as a package repository. It is recommended that users running Ubuntu 10.04 LTS wait for the 12.04.1 LTS point release, scheduled for July, before upgrading. (<a href="https://bugs.launchpad.net/bugs/988941" title="Bug">988941</a>)</li>
+</ul>
+<p> </p>
+<h2 id="PrecisePangolin.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Kernel">Kernel</h2>
+<ul>
+<li>On ARM omap images, the networking support for the Beagle XM board is broken (<a href="https://bugs.launchpad.net/bugs/838200" title="Bug">838200</a>)</li>
+<li>[Dell Studio XPS 1340,Alienware m17x] Kernel panic and hang on boot due to the ite-cir driver. A patch has been sent upstream and a test kernel is referenced in the bug report. The fix will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/984387" title="Bug">984387</a>)</li>
+<li>Missing support for Sentelic touchpad in Asus K53U notebook. Patches have been backported and will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/969334" title="Bug">969334</a>)</li>
+<li>Missing support for BCM20702A0 Broadcom bluetooth device [0489:e042]. A patch has been sent upstream. The fix will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/980965" title="Bug">980965</a>)</li>
+<li>Buffer overflows in comedi driver. Patches have been backported from upstream and a test kernel is referenced in the bug report. The fix will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/981234" title="Bug">981234</a>)</li>
+<li>Intel gma 4500mhd external monitor suffers from a scrambled picture. A patches has been backported from upstream. The fix will be immediately available as a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/796030" title="Bug">796030</a>)</li>
+<li>Kernel Oops – BUG: unable to handle kernel paging request; RIP: nfs_have_delegation+0x9/0x40 [nfs]. Some users attempting to run NFS clients on 12.04 appear to be affected. A test kernel is referenced from the bug report. Patches have been backported from upstream and will be immediately available in a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/974664" title="Bug">974664</a>)</li>
+<li>Patches from upstream stable v3.2.15 and v3.2.16 will undergo a baking period in the precise-proposed pocket during the first kernel SRU cycle. They will then be released as a kernel update from the precise-updates pocket approximately 3 weeks after 12.04 releases. (<a href="https://bugs.launchpad.net/bugs/981162" title="Bug">981162</a>, <a href="https://bugs.launchpad.net/bugs/987337" title="Bug">987337</a>)</li>
+<li>hid-logitech-dj driver missing from the installer. It has been added to the d-i input-modules udeb and will be included in the 12.04.1 point release. (<a href="https://bugs.launchpad.net/bugs/975198" title="Bug">975198</a>)</li>
+<li>rtl8187 driver missing from the installer. It has been added to the d-i nic-usb-modules udeb and will be included in the 12.04.1 point release. (<a href="https://bugs.launchpad.net/bugs/971719" title="Bug">971719</a>)</li>
+<li>eGalaxis Touchscreen Driver does not work. Patches have been backported from upstream and will be immediately available in a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/913164" title="Bug">913164</a>)</li>
+<li>ATI/radeon framebuffers on PowerPC only enabled as modules and not built in. This results in issues such as booting to a command prompt, loss of tty consoles, and loss of suspend. A patch to build these in have been applied and will be immediately available in a kernel update from the precise-updates pocket following 12.04’s release. (<a href="https://bugs.launchpad.net/bugs/949288" title="Bug">949288</a>)</li>
+<li>On systems with an ATI Radeon 9200 graphics card the system will boot to a black screen. As a work around edit the kernel command line in the boot loader and add “nomodeset”. (<a href="https://bugs.launchpad.net/bugs/725580" title="Bug">725580</a>)</li>
+<li>Fujitsu Siemens Amilo M 7400 and Maxdata 7000DX wireless RF kill handling triggers a kernel panic preventing wireless from operating correctly. This may be worked around by editing your kernel command line and adding “noexec=off”. (<a href="https://bugs.launchpad.net/bugs/979253" title="Bug">979253</a>)</li>
+<li>Beagle XM systems which are capable of running at 1GHZ will be initialised at 800MHZ leading to slower than optimal performance. (<a href="https://bugs.launchpad.net/bugs/771537" title="Bug">771537</a>)</li>
+<li>Some EFI systems fail to boot in EFI mode, BIOS mode is advised in these situations. (<a href="https://bugs.launchpad.net/bugs/721576" title="Bug">721576</a>)</li>
+</ul>
+</div>
+<h1 id="Support">Support</h1>
+<ul>
+<li>Ubuntu Studio 12.04 LTS is a Long Term Support release with 3 year support</li>
+<li>Security and bugfix updates for Ubuntu Studio are provided by the Ubuntu Studio Team and Community</li>
+<li>“Point releases” will also be provided at the same time as Ubuntu’s, offering refreshed installation medias</li>
+<li>Support via email can be found at the <a href="https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users">Ubuntu Studio Users Mailing List</a>.</li>
+<li>Support via IRC can be found in the #ubuntustudio channel on the freenode network</li>
+</ul>
+</div><!-- .entry-content -->
+</article><!-- #post-149 -->
+</main><!-- #main -->
+</div><!-- #primary -->
+<aside class="sidebar widget-area col-lg-4" id="secondary" role="complementary">
+<section class="widget widget_search" id="search-2"><h2 class="widget-title">Search</h2><form action="../../../search/" class="search-form" method="get" role="search">
+<label>
+<span class="screen-reader-text">Search for:</span>
+<input class="search-field" name="s" placeholder="Search …" type="search" value=""/>
+</label>
+<input class="search-submit" type="submit" value="Search"/>
+</form></section>
+<section class="widget widget_recent_entries" id="recent-posts-2">
+<h2 class="widget-title">Recent</h2>
+<ul>
+<li>
+<a href="../../../2025/12/coming-to-26-04-lts-three-layouts/">Coming to 26.04 LTS: Three Layouts</a>
+</li>
+<li>
+<a href="../../../2025/10/upgrading-from-25-04-to-25-10/">Upgrading from 25.04 to 25.10</a>
+</li>
+<li>
+<a href="../../../2025/10/ubuntu-studio-25-10-released/">Ubuntu Studio 25.10 Released</a>
+</li>
+<li>
+<a href="../../../2025/09/ubuntu-studio-25-10-beta-released/">Ubuntu Studio 25.10 Beta Released</a>
+</li>
+<li>
+<a href="../../../2025/08/ubuntu-studio-24-04-3-released/">Ubuntu Studio 24.04.3 LTS Released</a>
+</li>
+</ul>
+</section><section class="widget widget_categories" id="categories-2"><h2 class="widget-title">Categories</h2>
+<ul>
+<li class="cat-item cat-item-6"><a href="../../../category/development/">Development</a>
+</li>
+<li class="cat-item cat-item-3"><a href="../../../category/issues/">Known Issues</a>
+</li>
+<li class="cat-item cat-item-1"><a href="../../../category/news/">News</a>
+</li>
+<li class="cat-item cat-item-9"><a href="../../../category/planetubuntu/" title="For Ubuntu Planet Posts">Planet Ubuntu</a>
+</li>
+<li class="cat-item cat-item-4"><a href="../../../category/release-notes/">Release Notes</a>
+</li>
+<li class="cat-item cat-item-10"><a href="../../../category/security/">Security</a>
+</li>
+<li class="cat-item cat-item-7"><a href="../../../category/development/testing/">Testing</a>
+</li>
+</ul>
+</section><section class="widget widget_nav_menu" id="nav_menu-3"><h2 class="widget-title">Places</h2><div class="menu-social-container"><ul class="menu" id="menu-social"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1761" id="menu-item-1761"><a href="https://twitter.com/ubuntustudio">Twitter</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1762" id="menu-item-1762"><a href="https://www.facebook.com/Ubuntustudio">Facebook</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1763" id="menu-item-1763"><a href="https://mastodon.art/@ubuntustudio">Mastodon</a></li>
+</ul></div></section><section class="widget_text widget widget_custom_html" id="custom_html-6"><h2 class="widget-title">Donate</h2><div class="textwidget custom-html-widget"><table align="center" width="100%"><tr><td align="center"><div class="wp-block-image"><figure class="aligncenter is-resized"></figure></div></td></tr><tr><td align="center">
+<br/></td></tr><tr><td align="center">
+<br/><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></td></tr></table></div></section> </aside>
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../assets/archive/download-bg-6bedefc6d3.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../assets/archive/studiotag-a00a2b631e.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget wp_ubuntustudio_social_widget" id="wp_ubuntustudio_social_widget-5"><h2 class="sr-only">Social media links</h2><ul class="social-media"><li>
+<a href="https://twitter.com/ubuntustudio"><span>Twitter  </span></a>
+</li><li>
+<a href="https://www.facebook.com/Ubuntustudio"><span>Facebook  </span></a>
+</li><li>
+<a href="https://mastodon.art/@ubuntustudio"><span>Mastodon  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li></ul></section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" height="29" loading="lazy" src="../../../assets/archive/lpdonate-8f874ed95b.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" height="172" loading="lazy" src="../../../assets/archive/newspreadshirt-0c0e2251f6.png" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2022 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.org/" title="Wordpress">Powered by WordPress.</a> Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+
+
+
+
+
+</body>
+</html>

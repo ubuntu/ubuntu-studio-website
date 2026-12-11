@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>Ubuntu Studio 12.10 Quantal Quentzal – Release Notes – Ubuntu Studio</title>
+<meta content="max-image-preview:large" name="robots"/>
+
+
+
+
+
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link href="../../../assets/archive/openid-ad5c830159.css" id="openid-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="../../../assets/archive/style.min-d7cd68babf.css" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css"/>
+
+<link href="../../../assets/archive/theme-c4937aaa7a.css" id="wp_ubuntustudio-theme-css" media="all" rel="stylesheet" type="text/css"/>
+
+
+
+
+
+
+
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="32x32"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="icon" sizes="192x192"/>
+<link href="../../../assets/archive/cropped-favicon-1aa8a6649e.png" rel="apple-touch-icon"/>
+
+<link href="../../../assets/mirror.css" rel="stylesheet"/><script defer="" src="../../../assets/mirror.js"></script></head>
+<body class="post-template-default single single-post postid-474 single-format-standard wp-custom-logo">
+<div class="hfeed site outer-wrapper" id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<header class="site-header" id="masthead">
+<nav class="navbar navbar-dark navbar-expand-lg fixed-top primary-navbar" role="navigation">
+<div class="container">
+<h1 class="navbar-brand site-title">
+<a class="custom-logo-link" href="../../../" rel="home"><img alt="Ubuntu Studio" class="custom-logo" height="50" src="../../../assets/archive/Logo2022-73f76a7994.png" width="281"/></a> </h1>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbar-collapse-1" data-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1"><ul class="navbar-nav ml-auto" id="primary-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1798 nav-item" id="menu-item-1798" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../" title="Home">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-573 nav-item" id="menu-item-573" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../about/" title="About">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-1797 nav-item" id="menu-item-1797" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../news/" title="News">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-63 nav-item" id="menu-item-63" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-63" title="Features">Features</a>
+<ul aria-labelledby="menu-item-dropdown-63" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1770 nav-item" id="menu-item-1770" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/audio/" title="Audio">Audio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1768 nav-item" id="menu-item-1768" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/graphics/" title="Graphics">Graphics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1767 nav-item" id="menu-item-1767" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/photography/" title="Photography">Photography</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769 nav-item" id="menu-item-1769" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../tour/video/" title="Video">Video</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116 nav-item" id="menu-item-116" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../download/" title="Download">Download</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-2799 nav-item" id="menu-item-2799" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle nav-link" data-toggle="dropdown" href="#" id="menu-item-dropdown-2799" title="Custom Tools">Custom Tools</a>
+<ul aria-labelledby="menu-item-dropdown-2799" class="dropdown-menu" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2801 nav-item" id="menu-item-2801" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../ubuntu-studio-installer/" title="Ubuntu Studio Installer">Ubuntu Studio Installer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2800 nav-item" id="menu-item-2800" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-item" href="../../../audio-configuration/" title="Ubuntu Studio Audio Configuration">Ubuntu Studio Audio Configuration</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67 nav-item" id="menu-item-67" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../support/" title="Support">Support</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-607 nav-item" id="menu-item-607" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../contribute/" title="Contribute">Contribute</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 nav-item" id="menu-item-905" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="nav-link" href="../../../merchandise/" title="Merchandise">Merchandise</a></li>
+<li class="nav-item archive-search-nav"><a class="nav-link" href="../../../search/">Search</a></li></ul></div> </div>
+</nav>
+</header><!-- #masthead -->
+<div class="site-content main-wrapper" id="content">
+<div class="site-content-header">
+<div class="container">
+<h2 class="page-title">News</h2>
+</div>
+</div>
+<div class="container site-content-body with-sidebar sidebar-right">
+<div class="row no-gutters">
+<div class="content-area col-lg-8" id="primary">
+<main class="site-main" id="main">
+<article class="post-474 post type-post status-publish format-standard hentry category-release-notes" id="post-474">
+<header class="entry-header">
+<h2 class="entry-title">Ubuntu Studio 12.10 Quantal Quentzal – Release Notes</h2> <div class="post-categories"><span class="cat-links">in <a href="../../../category/release-notes/" rel="category tag">Release Notes</a></span></div>
+<div class="post-date">
+<div class="post-month"> Oct </div>
+<div class="post-day"> 18 </div>
+<div class="post-year"> 2012 </div>
+</div>
+</header><!-- .entry-header -->
+<div class="entry-content">
+<h1 id="New_Features_in_Ubuntu_Studio_12.10">New Features in Ubuntu Studio 12.10</h1>
+<p>Ubuntu Studio is the Ubuntu flavour designed for content creation.</p>
+<p>It’s produced as a DVD image that can also be converted to an USB stick and includes support for most languages by default.</p>
+<p>Improved Interface:</p>
+<ul>
+<li>A new web page is out. The help button on the main menu points there.</li>
+<li>Task Manager has been switched to System Monitor for better memory use display.</li>
+<li>A main menu tool has been added to setting to allow the user to change their menu.</li>
+<li>Add/fix text plymouth theme for those video cards that won’t see graphics so it says Ubuntu studio.</li>
+<li>Set up Software Center menu items for our workflows.</li>
+<li>Fixed submenu icons for accessories, education and network.</li>
+</ul>
+<p>New software include:</p>
+<ul>
+<li>Xfce updated to version 4.10 (based off of Xubuntu)</li>
+<li>Kernel (lowlatency) is now of version 3.5</li>
+</ul>
+<p> </p>
+<h2 id="Ubuntu_Studio_Applications">Ubuntu Studio Applications</h2>
+<ul>
+<li>The menu has been fixed moving audio production tools out of Media Playback.</li>
+<li>A MIDI router and MIDI tools menu have been added.</li>
+<li>Add qmidiroute to audio workflow to cover missing functionality</li>
+<li>Added open-clip-art package to graphics seed</li>
+<li>Move mixer applications from media playback menu to audio menu.</li>
+<li>Nautilus is default file manager for everything now</li>
+</ul>
+<div dir="ltr" id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.content" lang="en">
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Common_Infrastructure">Common Infrastructure</h2>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Secure_Boot">Secure Boot</h3>
+<p>Ubuntu 12.10 is the first Ubuntu release to support <a href="https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface#Secure_boot">UEFI Secure Boot</a>, a standard for controlling what software can be run on a computer in an effort to curtail malware that takes over the system at boot time. Supporting Secure Boot, a part of the Windows 8 certification requirements for client systems, ensures that Ubuntu will continue to provide an “it just works” experience on new hardware.</p>
+<p>Due to time pressures, only some flavors released with 12.10 will install and boot on Secure Boot hardware:</p>
+<ul>
+<li>Ubuntu desktop</li>
+<li>Ubuntu server</li>
+<li>Edubuntu</li>
+</ul>
+<p>We expect to enable all other flavors in 13.04.</p>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Migration-support_deprecated">Migration-support deprecated</h3>
+<p>The tool responsible for migrating user accounts from other operating systems to Ubuntu (migration-assistant) has been <a href="https://lists.ubuntu.com/archives/ubuntu-devel/2012-May/035263.html">removed</a> from the installer.</p>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Linux_kernel_3.5.5">Linux kernel 3.5.5</h3>
+<p>The Ubuntu 12.10 Quantal Quetzal release includes the <a href="https://launchpad.net/ubuntu/+source/linux/3.5.0-17.28">3.5.0-17.28 Ubuntu Linux kernel</a> which was based on the <a href="http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.5.5.tar.bz2">v3.5.5 upstream Linux kernel</a>. This is an update from the <a href="https://launchpad.net/ubuntu/+source/linux/3.2.0-23.36">3.2.0-23.36 Ubuntu Linux kernel</a> which shipped in Ubuntu 12.04 LTS Precise Pangolin and was based on the <a href="http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.2.tar.bz2">v3.2 upstream Linux kernel</a>. Other notable changes with the Ubuntu 12.10 Quantal Quetzal kernel include:</p>
+<ul>
+<li>Transitioning of the i386 generic-pae flavor to become the generic flavor offering</li>
+<li>Collapsing of the virtual flavor back into the generic flavor</li>
+<li>Homogenizing the entire linux-meta package</li>
+<li>Arrival of a new highbank arm server kernel flavor</li>
+<li>Changing of the default scheduler from cfq to deadline</li>
+<li>Packaging updates for signed kernels</li>
+</ul>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Python_3.2">Python 3.2</h3>
+<p>The Ubuntu desktop has begun migrating from Python 2 to <a href="http://docs.python.org/py3k/whatsnew/3.0.html">Python 3</a>. Most Python applications included in the desktop and their dependent libraries have been ported to Python 3. In most cases, Python 3 versions of libraries are available alongside their Python 2 counterparts. Ported applications will only run with Python 3. Work will continue in Ubuntu 13.04.</p>
+<p>If you have your own programs based on Python 2, fear not! Python 2 will continue to be available (as the <tt>python</tt> package) for the foreseeable future. However, to best support future versions of Ubuntu you should consider porting your code to Python 3. <a href="https://wiki.ubuntu.com/Python/3">Python/3</a> has some advice and resources on this.</p>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.GNU_Toolchain">GNU Toolchain</h3>
+<p>Ubuntu 12.10 is distributed with an updated default toolchain that includes: <a href="http://www.gnu.org/software/gcc/">GCC</a> 4.7.2 (was GCC 4.6 in 12.04 LTS), a binutils snapshot from the 2.23 branch (was 2.22 in 12.04 LTS), eglibc 2.15, and gdb 7.5.</p>
+<p>Further information can be found upstream (<a href="http://gcc.gnu.org/gcc-4.7/changes.html">GCC-4.7</a>, <a href="http://sourceware.org/gdb/download/ANNOUNCEMENT">gdb</a>).</p>
+<p> </p>
+<h3 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure.Java_Toolchain">Java Toolchain</h3>
+<p>Ubuntu 12.10 ships <a href="http://openjdk.java.net/">OpenJDK7</a> as the default Java implementation. This brings improved performance, new features and better compatibility with other Java 7 implementations.</p>
+<p>Use of the OpenJDK6 is now deprecated and the <tt>openjdk-6-*</tt> packages in universe for Ubuntu 12.10 will not be provided in future releases of Ubuntu.</p>
+</div>
+<p> </p>
+<h1 id="Installation">Installation</h1>
+<p> </p>
+<h2 id="Overview">Overview</h2>
+<p>Preparing your computer for Ubuntu Studio is now simpler, with a wider range of disk setup options. Each of these are detailed at length to provide you with a clear understanding of the actions that will take place with your selection.</p>
+<p>You can now reinstall or upgrade an existing copy of Ubuntu Studio with the Ubuntu Studio DVD installer, provided that your computer is connected to the Internet.</p>
+<p> </p>
+<h2 id="Download">Download</h2>
+<p>Ubuntu Studio 12.10 images can be downloaded from:</p>
+<ul>
+<li><a href="http://cdimage.ubuntu.com/ubuntustudio/releases/12.10/">http://cdimage.ubuntu.com/ubuntustudio/releases/12.10/</a> (<a href="https://wiki.ubuntu.com/UbuntuStudio">UbuntuStudio</a>)</li>
+</ul>
+<p> </p>
+<h2 id="System_Requirements">System Requirements</h2>
+<p>The minimum memory requirement for Ubuntu Studio 12.10 is 768 MB of memory. It is highly recommended that you have 2GB or more memory though so that the system will perform much better. More information about other recommended hardware on the new Ubuntu Studio website when it is released.</p>
+<p> </p>
+<h1 id="Upgrading">Upgrading</h1>
+<p> </p>
+<h2 id="Upgrading_from_Ubuntu_Studio_12.04">Upgrading from Ubuntu Studio 12.04</h2>
+<p>To upgrade from Ubuntu Studio 12.04, press Alt+F2 and type in “update-manager” (without the quotes) into the command box. Update Manager should open up and display following message: “New distribution release ‘12.10’ is available. Click Upgrade and follow the on-screen instructions”.</p>
+<p>Since the upgrade does not include the new “photography” and “publishing” metas, so if you want the photography and publishing packages in your upgrade, please install them manually after upgrade by typing “sudo apt-get install ubuntustudio-photography ubuntustudio-publishing” in your terminal.</p>
+<p> </p>
+<h2 id="Upgrading_from_Other_Releases">Upgrading from Other Releases</h2>
+<p>Users of other Ubuntu Studio releases need to upgrade first to 12.04, and then to 12.10.</p>
+<p>For further information on upgrading to 11.10, please see the <a href="https://help.ubuntu.com/community/PreciseUpgrades">Ubuntu Precise upgrade instructions</a>.</p>
+<p> </p>
+<h1 id="Known_Issues">Known Issues</h1>
+<p> </p>
+<h2 id="Graphics_and_Display">Graphics and Display</h2>
+<ul>
+<li>Proprietary drivers are now installed using software-properties-gtk (Software Sources), under the tab “Additional Drivers”.</li>
+</ul>
+<p> </p>
+<h2 id="Applications">Applications</h2>
+<div dir="ltr" id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.content" lang="en">
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Installation">Installation</h2>
+<ul>
+<li>We have received reports that booting the Ubuntu installer in UEFI mode from a USB disk on certain Samsung laptops (530U3C, NP700Z5C) may trigger a firmware bug that renders the machine unbootable. While this bug has not been confirmed to affect Ubuntu 12.10, users are advised to use caution when installing on Samsung laptops and ensure that they are configured for legacy BIOS mode, not UEFI mode. (<a href="https://bugs.launchpad.net/bugs/1040557" title="Bug">1040557</a>)</li>
+<li>The consolidation of desktop installation media into a single image means that some installation options that were previously available on the alternate CD have no direct replacement on the desktop image.
+<ul>
+<li>Users who were installing using the alternate CD to install with LVM or full-disk encryption can now use the desktop image for this.</li>
+<li>To install LTSP, please install using the Ubuntu Server 12.10 image, then add ltsp after installation. You can also continue to install with Ubuntu 12.04 LTS media and upgrade to 12.10 from there.</li>
+<li>There are several options for installing using software RAID. You can:
+<ul>
+<li><a href="https://help.ubuntu.com/community/Installation/MinimalCD">install using the mini.iso</a>, distributed from the ‘debian-installer’ directory on the mirrors;</li>
+<li>install using the desktop CD and migrate the disks to RAID post-install;</li>
+<li>install with the <a href="http://releases.ubuntu.com/12.04/">Ubuntu 12.04 LTS alternate CD</a> and upgrade.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>The desktop image installer cannot unlock existing encrypted (LUKS) volumes. If you need to make use of existing encrypted volumes during partitioning, then use the “Try Ubuntu without installing” boot option to start a live session, open the encrypted volumes (for example, by clicking on their icons in the Unity launcher), enter your password when prompted to unlock them, close them again, and run <tt>ubiquity</tt> to start the installer. (<a href="https://bugs.launchpad.net/bugs/1066480" title="Bug">1066480</a>)</li>
+<li>ARM OMAP4 machines will sometimes boot to a black screen during installation. It’s likely that the system has booted fine, but you will need to switch to another tty then back to tty7 (Ctrl+Alt+F1 and then Alt+F7) to get graphics. (<a href="https://bugs.launchpad.net/bugs/1065902" title="Bug">1065902</a>)</li>
+<li>On ARM Panda boards with no external storage attached, the installer interface will be confusing and installation is likely to fail. We strongly recommend attaching an external hard disk when installing on Panda boards. (<a href="https://bugs.launchpad.net/bugs/1053030" title="Bug">1053030</a>)</li>
+<li>On a mac with an external display can not run in framebuffer mode error occurs on the 2nd reboot onwards. (<a href="https://bugs.launchpad.net/bugs/1066883" title="Bug">1066883</a>)</li>
+</ul>
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Kernel">Kernel</h2>
+<ul>
+<li>Haswell processor graphics is not fully supported. (<a href="https://bugs.launchpad.net/bugs/1066975" title="Bug">1066975</a>)</li>
+<li>On some systems, when opening lid, there is a kerneloops with a suspend/resume failure message seen. (<a href="https://bugs.launchpad.net/bugs/1054732" title="Bug">1054732</a>)</li>
+<li>On certain ASUS machines with AMD graphic chips, a WMI event and ACPI interrupt are sent at the same time when hitting the hotkey to change display mode, resulting in the display mode being changed twice in succession. Users can work around this using the <tt>Displays</tt> panel in <tt>System Settings</tt> for changing display modes. (<a href="https://bugs.launchpad.net/bugs/1052278" title="Bug">1052278</a>)</li>
+<li>On ASUS N53SN laptops, the kernel does not boot without noefi on commandline. (<a href="https://bugs.launchpad.net/bugs/1053897" title="Bug">1053897</a>)</li>
+</ul>
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Networking">Networking</h2>
+<ul>
+<li>In order to improve compatibility with other local nameserver packages, NetworkManager now assigns IP address 127.0.1.1 to the local nameserver process that it controls instead of 127.0.0.1. If the system’s <tt>/etc/resolv.conf</tt> is absent or is a static file instead of the symbolic link to <tt>../run/resolvconf/resolv.conf</tt> installed by default then this static file will have to be updated by the administrator in order to continue using the NetworkManager-controlled nameserver.</li>
+</ul>
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Libvirt">Libvirt</h2>
+<ul>
+<li>Windows vms which previously worked with ‘vga’ video now need ‘cirrus’ video.</li>
+</ul>
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Toolchain">Toolchain</h2>
+<ul>
+<li>Python 2.7.3 includes a fix for a security vulnerability affecting Python’s <tt>dict</tt> and <tt>set</tt> implementations. Carefully crafted, untrusted input could lead to extremely long computation times and denials of service. Although disabled by default, vulnerable applications such as CGI scripts can explicitly enable “hash randomization” to prevent this exploit. Due to implementation details of this fix, virtualenvs created with older 2.7.x releases may not work with 2.7.3. Specifically, the <tt>os</tt> module may not appear to have a <tt>urandom</tt> function. This problem can be solved by recreating the broken virtualenvs with the newer Python 2.7.3 version. See <a href="http://bugs.python.org/issue13703">http://bugs.python.org/issue13703</a> for full details. (<a href="https://bugs.launchpad.net/bugs/954595" title="Bug">954595</a>)</li>
+</ul>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.VMware_Player">VMware Player</h2>
+<ul>
+<li>Installing either version 4 or 5 of VMware Player on Ubuntu 12.10 will trigger a crash report regarding <tt>lsb_release</tt>, because the <tt>lsb_release</tt> command uses Python 3 but the VMware installation environment overrides the Python settings to point to a bundled version of Python 2. (<a href="https://bugs.launchpad.net/bugs/938869" title="Bug">938869</a>) It is unknown what impact this has on VMware Player at runtime.</li>
+</ul>
+<p> </p>
+<h2 id="QuantalQuetzal.2BAC8-ReleaseNotes.2BAC8-CommonInfrastructure-1.Video_Drivers">Video Drivers</h2>
+<ul>
+<li>Several video drivers are not functioning with some legacy chip-sets.
+<ul>
+<li>xserver-xorg-video-trident with some Trident Cyberblade chip-sets. Black screen and lock-up. <a href="https://bugs.launchpad.net/bugs/+bugs?field.searchtext=trident&amp;search=Search+Bug+Reports&amp;field.scope=all&amp;field.scope.target=t/">Bugs</a></li>
+<li>xserver-xorg-video-intel with i810 chip-sets. Segfault. <a href="https://bugs.launchpad.net/ubuntu/+source/xserver-xorg-video-intel/+bug/1060492/">1060492</a></li>
+<li>xserver-xorg-video-sis with 315 series (SiS 315/E/PRO, 550, [M]650, 651, 740, [M]661[FMG]X,[M]741[GX]) chip-sets. Black screen or loops around login screen. <a href="https://bugs.launchpad.net/ubuntu/+source/xserver-xorg-video-sis/+bug/1034812/">1034812</a></li>
+</ul>
+</li>
+<li>Workarounds
+<ul>
+<li>Test with a <a href="https://wiki.ubuntu.com/%20">Live CD</a> to see if your hardware is effected.</li>
+<li>Trident Cyberblade – As the vesa driver doesn’t work with this chip-set the only solution is to remain with 12.04.</li>
+<li>Intel i810 – A new install can only be accomplished from the <a href="https://wiki.ubuntu.com/%20">Alternate ISO.</a> On reboot go to Recovery Mode and delete/blacklist video driver. On reboot create suitable <a href="https://wiki.ubuntu.com/X/Config/Resolution">xorg.conf</a> or use <a href="https://wiki.ubuntu.com/X/Config/Resolution">RandR</a> to get <a href="https://wiki.ubuntu.com/X/Config/Resolution">correct resolution</a> if necessary.</li>
+<li>SiS 315 Series – As Intel i810</li>
+</ul>
+</li>
+</ul>
+</div>
+<p> </p>
+<h1 id="Support">Support</h1>
+<ul>
+<li>Ubuntu Studio 12.10 is supported for 18 months.</li>
+<li>Security and bugfix updates for Ubuntu Studio are provided by the Ubuntu Studio Team and Community</li>
+<li>Support via email can be found at the <a href="https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users">Ubuntu Studio Users Mailing List</a>.</li>
+<li>Support via IRC can be found in the #ubuntustudio channel on the freenode network</li>
+</ul>
+<p> </p>
+</div><!-- .entry-content -->
+</article><!-- #post-474 -->
+<!-- You can start editing here. -->
+<h3 id="comments">2 Responses to “Ubuntu Studio 12.10 Quantal Quentzal – Release Notes”</h3>
+<ol class="commentlist">
+<li class="alt" id="comment-31">
+ <cite>Andy Cole</cite> Says:
+						<br/>
+<small class="commentmetadata"><a href="#comment-31" title="">November 4th, 2012 at 12:34 pm</a> </small>
+<p>Hi. I followed the steps for upgrading as outlined above, however could not find the photography or publishing packages as described, but the packages do seem to exist without ‘meta’ in the name i.e. ubuntustudio-publishing ubuntustudio-photography.</p>
+<p>It looks like the above commands need to be updated to reflect this? </p>
+<p>Cheers<br/>
+Andy</p>
+</li>
+<li id="comment-38">
+ <cite><a class="openid_link url" href="https://login.ubuntu.com/+id/BXyxws7" rel="external nofollow ugc">Kaj Ailomaa</a></cite> Says:
+						<br/>
+<small class="commentmetadata"><a href="#comment-38" title="">November 22nd, 2012 at 4:05 pm</a> </small>
+<p>Thanks for spotting that. I’ve updated the release notes.</p>
+</li>
+</ol>
+</main><!-- #main -->
+</div><!-- #primary -->
+<aside class="sidebar widget-area col-lg-4" id="secondary" role="complementary">
+<section class="widget widget_search" id="search-2"><h2 class="widget-title">Search</h2><form action="../../../search/" class="search-form" method="get" role="search">
+<label>
+<span class="screen-reader-text">Search for:</span>
+<input class="search-field" name="s" placeholder="Search …" type="search" value=""/>
+</label>
+<input class="search-submit" type="submit" value="Search"/>
+</form></section>
+<section class="widget widget_recent_entries" id="recent-posts-2">
+<h2 class="widget-title">Recent</h2>
+<ul>
+<li>
+<a href="../../../2025/10/upgrading-from-25-04-to-25-10/">Upgrading from 25.04 to 25.10</a>
+</li>
+<li>
+<a href="../../../2025/10/ubuntu-studio-25-10-released/">Ubuntu Studio 25.10 Released</a>
+</li>
+<li>
+<a href="../../../2025/09/ubuntu-studio-25-10-beta-released/">Ubuntu Studio 25.10 Beta Released</a>
+</li>
+<li>
+<a href="../../../2025/08/ubuntu-studio-24-04-3-released/">Ubuntu Studio 24.04.3 LTS Released</a>
+</li>
+<li>
+<a href="../../../2025/07/ubuntu-studio-24-10-has-reached-end-of-life-eol/">Ubuntu Studio 24.10 Has Reached End-Of-Life (EOL)</a>
+</li>
+</ul>
+</section><section class="widget widget_categories" id="categories-2"><h2 class="widget-title">Categories</h2>
+<ul>
+<li class="cat-item cat-item-6"><a href="../../../category/development/">Development</a>
+</li>
+<li class="cat-item cat-item-3"><a href="../../../category/issues/">Known Issues</a>
+</li>
+<li class="cat-item cat-item-1"><a href="../../../category/news/">News</a>
+</li>
+<li class="cat-item cat-item-9"><a href="../../../category/planetubuntu/" title="For Ubuntu Planet Posts">Planet Ubuntu</a>
+</li>
+<li class="cat-item cat-item-4"><a href="../../../category/release-notes/">Release Notes</a>
+</li>
+<li class="cat-item cat-item-10"><a href="../../../category/security/">Security</a>
+</li>
+<li class="cat-item cat-item-7"><a href="../../../category/development/testing/">Testing</a>
+</li>
+</ul>
+</section><section class="widget widget_nav_menu" id="nav_menu-3"><h2 class="widget-title">Places</h2><div class="menu-social-container"><ul class="menu" id="menu-social"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1761" id="menu-item-1761"><a href="https://twitter.com/ubuntustudio">Twitter</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1762" id="menu-item-1762"><a href="https://www.facebook.com/Ubuntustudio">Facebook</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1763" id="menu-item-1763"><a href="https://mastodon.art/@ubuntustudio">Mastodon</a></li>
+</ul></div></section><section class="widget_text widget widget_custom_html" id="custom_html-6"><h2 class="widget-title">Donate</h2><div class="textwidget custom-html-widget"><table align="center" width="100%"><tr><td align="center"><div class="wp-block-image"><figure class="aligncenter is-resized"></figure></div></td></tr><tr><td align="center">
+<br/></td></tr><tr><td align="center">
+<br/><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></td></tr></table></div></section> </aside>
+</div>
+</div>
+<div class="site-content-download">
+<img alt="Background Image" class="download-bg" src="../../../assets/archive/download-bg-6bedefc6d3.jpg"/>
+<div class="container">
+<div class="row download-wrapper align-items-center">
+<div class="col-sm-4 download-image">
+<p>
+<img alt="Download Image" class="mx-auto d-block" src="../../../assets/archive/studiotag-a00a2b631e.png"/>
+</p>
+</div>
+<div class="col-sm-8 col-xl-6 download-content">
+<h3>Download Ubuntu Studio made for creative people</h3>
+<p>
+<a class="btn btn-outline-light" href="../../../download/">Go To Download Page</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- .site-content -->
+<footer class="site-footer" id="colophon">
+<div class="site-footer-widgets">
+<div class="container">
+<div class="row">
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-9"> <div class="textwidget"><p class="lead">Ubuntu Studio is a community effort, created by volunteers, targeted towards all skill levels, from beginner to pro, and aims to be easy to install and easy to use, as well as provide all the tools necessary for any type of media content creation.</p>
+</div>
+</section><section class="widget widget_text" id="text-10"><h2 class="widget-title">Documentation and Support</h2> <div class="textwidget"><p>Get community assistance and find dedicated documentation on Ubuntu Studio at the community wiki.</p>
+<p><a class="btn-learn-more" href="#">Learn More</a></p>
+</div>
+</section> </div>
+<div class="col-md-6 col-xl-4">
+<section class="widget widget_text" id="text-18"><h2 class="widget-title">CONTRIBUTE</h2> <div class="textwidget"><p>Help us make Ubuntu Studio better. Go right ahead! Ubuntu Studio is created by volunteers just like you.<br/>
+<a href="../../../contribute/">Start Contributing</a></p>
+</div>
+</section><section class="widget wp_ubuntustudio_social_widget" id="wp_ubuntustudio_social_widget-5"><h2 class="sr-only">Social media links</h2><ul class="social-media"><li>
+<a href="https://twitter.com/ubuntustudio"><span>Twitter  </span></a>
+</li><li>
+<a href="https://www.facebook.com/Ubuntustudio"><span>Facebook  </span></a>
+</li><li>
+<a href="https://mastodon.art/@ubuntustudio"><span>Mastodon  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li><li>
+<a href=""><span>  </span></a>
+</li></ul></section> </div>
+<div class="col-lg-12 col-xl-4 widget-with-img">
+<section class="widget widget_text" id="text-19"> <div class="textwidget"><p><a href="https://www.patreon.com/bePatron?u=43532738">Become a Patron!</a></p>
+</div>
+</section><section class="widget widget_text" id="text-17"><h2 class="widget-title">Donate Using PayPal</h2> <div class="textwidget"><p><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=4KAYVBRFDQPJW&amp;item_name=Ubuntu+Studio+Donation&amp;currency_code=USD"></a></p>
+</div>
+</section><section class="widget widget_text" id="text-16"><h2 class="widget-title">Donate Using Liberapay</h2> <div class="textwidget"><p><a href="https://liberapay.com/ubuntustudio/donate"><img alt="" class="aligncenter size-full wp-image-2036" height="29" loading="lazy" src="../../../assets/archive/lpdonate-8f874ed95b.png" width="82"/></a></p>
+</div>
+</section><section class="widget widget_text" id="text-13"><h2 class="widget-title">Merchandise</h2> <div class="textwidget"><p><img alt="" class="wp-image-2072 alignnone" height="172" loading="lazy" src="../../../assets/archive/newspreadshirt-0c0e2251f6.png" width="172"/></p>
+<p>You can buy Ubuntu Studio merchandise from two different stores!<br/>
+<a href="../../../merchandise/">More Info</a></p>
+</div>
+</section> </div>
+</div>
+</div>
+</div>
+<div class="site-footer-info">
+<div class="container">
+<div class="footer-copyright">
+					Ubuntu Studio © 2022 Canonical Ltd.				</div>
+<div class="footer-trademark">
+<span>
+					Ubuntu is a trademark of Canonical Ltd and is used with the permission of Canonical Limited. Ubuntu Studio is not affiliated with Canonical Ltd. <a href="https://wordpress.org/" title="Wordpress">Powered by WordPress.</a> Web design by <a href="https://www.playmain.com/">Playmain</a>.					</span>
+</div>
+</div><!-- .site-info -->
+</div><!-- #container -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+
+
+
+
+
+</body>
+</html>

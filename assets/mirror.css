@@ -1,0 +1,24 @@
+/* Local behavior for the archived WordPress theme. */
+html { scroll-padding-top: 85px; }
+[hidden] { display: none !important; }
+.wp-embedded-content { display: block; }
+.archive-search-results { padding-left: 1.4rem; }
+.archive-search-results li { margin-bottom: 1.5rem; }
+.archive-search-results p { margin: .25rem 0 0; overflow-wrap: anywhere; }
+.archive-media-link { margin: 1rem 0; }
+.archive-unavailable { font-size: .9em; }
+#masthead [data-static-translate] { display: none; }
+@media (max-width: 991.98px) {
+    #masthead .offcanvas-collapse.show {
+        position: fixed;
+        inset: var(--archive-menu-top, 67px) 0 0 auto;
+        width: min(320px, 100vw);
+        display: block;
+        overflow-y: auto;
+        transform: none;
+        transition: none;
+        visibility: visible;
+        background-color: #293d51;
+    }
+}
+.archive-search-nav .nav-link { white-space: nowrap; }
