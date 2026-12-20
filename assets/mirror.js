@@ -1,4 +1,12 @@
 (() => {
+    const navbar = document.querySelector('#masthead .primary-navbar');
+    function updateNavbarScroll() {
+        if (!navbar) return;
+        navbar.classList.toggle('is-scrolled', window.scrollY > 24);
+    }
+    updateNavbarScroll();
+    window.addEventListener('scroll', updateNavbarScroll, { passive: true });
+
     const menuButton = document.querySelector('#masthead .navbar-toggler');
     const menu = document.getElementById('navbar-collapse-1');
 
