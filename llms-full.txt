@@ -1,0 +1,2187 @@
+# Ubuntu Studio - Full Reference
+
+> A free and open operating system for creative people. Official community-maintained Ubuntu flavor preconfigured for audio, video, graphics, photography, and publishing with KDE Plasma and PipeWire.
+
+Index file: https://www.ubuntustudio.org/llms.txt
+Website: https://www.ubuntustudio.org/
+
+## Key Facts
+
+- Official Ubuntu flavor, maintained by community volunteers (not affiliated with Canonical Ltd.)
+- Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
+- Audio stack: PipeWire low-latency audio configured with Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
+- Windows audio plugins (VST/CLAP): not pre-installed; run via vstbridge or yabridge (details in FAQ below)
+- Project co-leads: Eylul Dogruel and Viktor Pashaiev
+- Support forum: https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187
+- Matrix chat: #ubuntustudio:matrix.org (users), #ubuntustudio-devel:ubuntu.com (development)
+- Mailing list: https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users
+- GitHub: https://github.com/UbuntuStudio-Official
+- Launchpad: https://launchpad.net/ubuntustudio
+- RSS feed: https://www.ubuntustudio.org/feed/
+- Archived documentation note: The 2018 Audio Handbook (https://www.ubuntustudio.org/help/audio-handbook/) is archived and excluded from this full reference because parts of it describe legacy audio setups.
+
+---
+
+## Current Releases & Downloads
+
+### Ubuntu Studio 26.04.1 LTS (Resolute Raccoon)
+- Type: Long-Term Support (LTS)
+- Supported until: April 2029 (3 years)
+- Architecture: 64-bit PC (amd64)
+- Direct ISO: https://cdimage.ubuntu.com/ubuntustudio/releases/resolute/release/ubuntustudio-26.04.1-desktop-amd64.iso
+- Torrent: https://cdimage.ubuntu.com/ubuntustudio/releases/resolute/release/ubuntustudio-26.04.1-desktop-amd64.iso.torrent
+- Checksums & Mirrors: https://cdimage.ubuntu.com/ubuntustudio/releases/resolute/release/
+- Release Notes: https://www.ubuntustudio.org/ubuntu-studio-26-04-lts-release-notes/
+
+### Ubuntu Studio 26.10 (Stonking Stingray)
+- Type: Interim
+- Supported until: July 2027 (9 months)
+- Architecture: 64-bit PC (amd64)
+- Direct ISO: https://cdimage.ubuntu.com/ubuntustudio/releases/stonking/release/ubuntustudio-26.10-desktop-amd64.iso
+- Torrent: https://cdimage.ubuntu.com/ubuntustudio/releases/stonking/release/ubuntustudio-26.10-desktop-amd64.iso.torrent
+- Checksums & Mirrors: https://cdimage.ubuntu.com/ubuntustudio/releases/stonking/release/
+- Release Notes: https://www.ubuntustudio.org/ubuntu-studio-26-10-release-notes/
+
+### Ubuntu Studio 24.04 LTS (Noble Numbat)
+- Type: Long-Term Support (LTS)
+- Supported until: April 2027 (3 years)
+- Architecture: 64-bit PC (amd64)
+- Direct ISO: https://cdimage.ubuntu.com/ubuntustudio/releases/noble/release/ubuntustudio-24.04-desktop-amd64.iso
+- Torrent: https://cdimage.ubuntu.com/ubuntustudio/releases/noble/release/ubuntustudio-24.04-desktop-amd64.iso.torrent
+- Checksums & Mirrors: https://cdimage.ubuntu.com/ubuntustudio/releases/noble/release/
+- Release Notes: https://www.ubuntustudio.org/ubuntu-studio-24-04-lts-release-notes/
+
+### In Development
+- Ubuntu Studio 27.04: https://www.ubuntustudio.org/get-involved/development/next-release/
+
+### End of Life
+- Ubuntu Studio 25.10 and earlier interim releases no longer receive updates.
+
+---
+
+## Included Creative Software
+
+### Audio
+- **Ardour** (https://ardour.org/): Ardour is a multi-channel digital audio workstation, allowing you to record, edit, mix and master audio and MIDI projects. The one for recording a whole band. Every instrument gets its own track, so you can fix the bass and leave the drums alone.
+- **Carla** (https://kx.studio/Applications:Carla): Carla is a fully-featured audio plugin host, with support for many audio drivers and plugin formats. Got a pile of synth and effect plugins? Open them here and wire them together.
+- **Audacity** (https://www.audacityteam.org/): Audacity is the world’s most popular audio editing and recording app. The quick one. Record your voice, cut out the coughs, save the file.
+- **LMMS** (https://lmms.io/): LMMS is a free, open source music production application for creating melodies and beats, synthesizing and mixing sounds, and arranging samples. Make beats even if you own no instruments. The synths are already inside.
+
+Also included in Audio:
+- **Mixxx**: live DJ mixing and MIDI controller suite
+- **MuseScore**: sheet music notation and composition
+- **Guitarix & Rakarrack**: virtual guitar amplifiers and pedalboard effects
+- **Qtractor**: lightweight MIDI and audio DAW
+- **Hydrogen**: pattern-based drum machine with acoustic & electronic kits
+- **BespokeSynth & Yoshimi**: modular and polyphonic synthesizers
+- **Patchance, Helvum & RaySession**: PipeWire/JACK patchbays and session manager
+- **Sonic Pi, SuperCollider, Pure Data, Csound**: live coding & audio synthesis
+- **Kid3 & KMetronome**: bulk audio tag editor and MIDI metronome
+- **QjackCtl, JACK Mixer, Meterbridge**: JACK controls, mixer, and level meters
+- **JackTrip & IDJC**: low-latency network jamming and internet radio console
+- **SooperLooper & Freewheeling**: live looping instruments
+- **DrumGizmo, Polyphone, QSynth, VMPK**: drum sampler, SoundFont editor, virtual MIDI keyboard
+- **SynthV1, SamplV1, DrumkV1, PadthV1, WhySynth, DIN**: studio synthesizers & samplers
+- **FMIT, GxTuner, JNoise, GMIDIMonitor**: instrument tuners, test noise & MIDI monitor
+- **200+ audio plugins**: LSP, Calf, Zam, Dragonfly Reverb via `ubuntustudio-audio-plugins`
+
+### Graphics
+- **Krita** (https://krita.org): Krita is a professional free and open source painting program made by artists for concept art, illustrations, comics, and 2D animation. Made for drawing with a tablet. Lots of brushes, and you can animate in it too.
+- **Blender** (https://www.blender.org/): Blender is the free and open source 3D creation suite, supporting modeling, rigging, animation, simulation, rendering, compositing, and motion tracking. 3D models, animation, even whole films. It takes time to learn, but there are plenty of tutorials.
+- **Inkscape** (https://inkscape.org/): A free and open source vector graphics editor for illustrators, designers, and anyone creating scalable SVG artwork. For logos and icons. Print your drawing as big as you like, it will not get blurry.
+- **GIMP** (https://www.gimp.org/): High-end image creation and manipulation for photo retouching, image composition, and image authoring. If you are looking for something like Photoshop, start here. Fix a photo, cut out the background, add some text.
+
+Also included in Graphics:
+- **MyPaint**: distraction-free canvas for freehand digital painting
+- **Pencil2D**: lightweight hand-drawn 2D animation
+- **Synfig Studio**: vector-based 2D animation and tweening
+- **PikoPixel**: dedicated pixel-art editor with layers and grid tools
+- **Skanpage**: multi-page document and artwork scanner
+- **KColorChooser**: screen color picker and palette utility
+
+### Video
+- **Kdenlive** (https://kdenlive.org): Kdenlive is a free and open source video editing application with multi-track editing and support for almost any audio and video format. Cut your video, add titles, put some music under it. Good for a YouTube clip, and for longer films too.
+- **OBS Studio** (https://obsproject.com): Free and open source software for video capturing, recording, and live streaming. Many streamers use it. It is also handy if you just want to record your screen.
+
+Also included in Video:
+- **Blender**: 3D animation, motion graphics, and VFX compositing
+- **QPrompt**: teleprompter for YouTube, talks, and studio shoots
+- **QLC+**: DMX stage and studio lighting controller
+- **OpenLP**: live presentation and lyrics projection for stages & churches
+- **Subtitle Editor**: create and sync video subtitles
+- **FFmpeg**: command-line transcoding, muxing, and streaming toolkit
+- **K3b & DeVeDe**: CD, DVD, and Blu-ray authoring and disc creation
+- **Synfig Studio**: 2D vector animation for video overlays
+- **xjadeo**: JACK-synced video monitor for film scoring
+
+### Photography
+- **Darktable** (https://www.darktable.org/): darktable manages your camera raw files and images in a database, lets you view them through lighttable mode and develop and enhance them in darkroom mode. For photos shot in RAW. Play with light and color as much as you want, the original file does not change.
+- **digiKam** (https://digikam.org): digiKam is an advanced open source digital photo management application for importing, organizing, editing, and sharing photos. For when you have years of photos in random folders and need to find that one picture.
+
+Also included in Photography:
+- **GIMP**: pixel-level photo retouching and compositing
+- **Hugin**: panorama photo stitcher and HDR alignment
+- **Rapid Photo Downloader**: fast batch import from cameras and memory cards
+- **Entangle**: tethered shooting and live camera control over USB
+- **DisplayCAL & ArgyllCMS**: display color profiling and monitor calibration
+- **PhotoCollage**: quick print-ready photo collages
+- **PicPlanner**: sun, moon, and Milky Way photography planner
+
+### Publishing
+- **LibreOffice Writer** (https://www.libreoffice.org/): LibreOffice is a powerful office suite with Writer for documents and manuscripts, clean PDF export, and MS Office compatibility. A normal word processor. It opens Word files and saves to PDF.
+- **Scribus** (https://www.scribus.net/canvas/Scribus): Scribus is an open source page layout program which produces commercial-grade output in PDF and PostScript. For magazines, books and flyers, when a text editor is not enough. You get a PDF you can send to a print shop.
+
+Also included in Publishing:
+- **Calibre**: e-book manager, editor, and converter for EPUB, Kindle, and tablets
+- **FontForge**: open-source font editor and typeface designer
+- **Font Manager**: organize, preview, and compare installed font families
+- **PDF Arranger**: merge, split, crop, and reorder PDF document pages
+- **gImageReader & Tesseract OCR**: extract editable text from scanned pages
+- **Plume Creator**: structured writing workspace for novels and long manuscripts
+- **MuseScore**: sheet music typesetting and PDF export
+- **Skanpage & GIMP**: document scanning and image prep for print
+
+---
+
+## Coming from Windows or macOS
+
+| Windows / macOS | Ubuntu Studio | What it covers |
+| --- | --- | --- |
+| Adobe Photoshop / Affinity Photo | GIMP & Krita | Photo retouching, digital painting, layers, and graphics tablets |
+| Premiere Pro / Final Cut | Kdenlive | Multi-track video editing, effects, and hardware-accelerated export |
+| Pro Tools / Logic Pro / Cubase | Ardour & Carla | Multi-track recording, mixing, mastering, MIDI, and LV2/VST plugins |
+| Adobe Audition | Audacity | Waveform editing, podcast production, noise reduction, and batch export |
+| Maya / 3ds Max / Cinema 4D | Blender | 3D modeling, sculpting, animation, VFX, and GPU rendering |
+| Adobe Lightroom / Capture One | Darktable & digiKam | Non-destructive RAW photo development and photo library management |
+| Illustrator / Affinity Designer | Inkscape | Vector graphics, logos, SVG design, and print layouts |
+| Adobe InDesign / Affinity Publisher | Scribus & LibreOffice | Desktop publishing, print-ready PDFs, books, and e-book production |
+| Reaper, Bitwig, OBS, Blender | Same apps, native on Linux | Run natively on Ubuntu Studio with preconfigured PipeWire audio |
+
+---
+
+## Help & Documentation
+
+### Frequently Asked Questions
+Source: https://www.ubuntustudio.org/help/faq/
+
+## General
+
+### What is Ubuntu Studio?
+
+Ubuntu Studio is an official Ubuntu flavor for people who make music, video, graphics, photos, and books. It uses the KDE Plasma desktop, and audio is set up for recording from the start.
+
+### How is it different from Ubuntu?
+
+Under the hood it is the same Ubuntu, with the same packages and updates. The difference is what you get after installing: another desktop, creative apps already in the menu, and audio settings for low latency.
+
+### Is it free?
+
+Yes, also for paid work. You can use it on as many computers as you like.
+
+### LTS or the newest version?
+
+Take **** if you want to install once and work. It gets updates until . Take **** if you need newer apps or have very new hardware. It gets updates until , then you need to upgrade.
+
+### When is the next version coming out?
+
+New versions come out in April and October, together with Ubuntu. Every two years the April one is an LTS. The [News](/news/) page has the announcements.
+
+## Installing
+
+### How do I install it?
+
+Follow the [Getting Started](/help/getting-started/) guide. You can try everything from a USB stick first, without changing your computer.
+
+### I already have Ubuntu. Do I need to reinstall?
+
+No. [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) adds our apps and audio settings to Ubuntu or any official flavor. Your desktop stays as it is.
+
+### Can I run it in a virtual machine?
+
+Not for real work. Audio in a virtual machine crackles or drops out, and video rendering is much slower.
+
+### Why does it ask me to reboot after the first login?
+
+This is normal. The reboot turns on the audio settings for your user. Every new user on the computer sees this once.
+
+## Audio
+
+### Do I still need to set up JACK?
+
+No. Ubuntu Studio uses PipeWire. It handles normal desktop sound and JACK apps at the same time.
+
+### I hear clicks or crackling. What can I do?
+
+Increase the buffer size. [Ubuntu Studio Audio Configuration](/help/audio-configuration/) shows how, and what else to try.
+
+## Hardware
+
+### Will my audio interface work?
+
+If it is USB class-compliant, it works without drivers. Most modern USB interfaces are. The [audio guide](/help/audio-configuration/) has examples. For other devices, boot from the USB stick and try before you install.
+
+### Can I install TLP to save battery?
+
+Please do not. TLP conflicts with a package that the desktop needs, and installing it can remove the whole desktop. Use the power profiles in the system tray.
+
+## Apps
+
+### Which apps are included?
+
+See [Features](/features/). During installation you can choose only the suites you need.
+
+### Can I run Windows audio plugins (VST/CLAP)?
+
+Many of them, yes, with Wine and a plugin bridge such as [vstbridge](https://github.com/rations/vstbridge) (for the latest Wine Staging) or [yabridge](https://github.com/robbert-vdh/yabridge) (for Wine 9.21 or older). Neither bridge is pre-installed because they are not in the Ubuntu archive, and official Ubuntu flavors can only ship packages from the archive. Commercial installers like Native Access can require extra Wine tweaks - see the [community discussion on Ubuntu Discourse](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543) for real-world notes and workarounds.
+
+## Did not find your answer?
+
+Ask on [Ubuntu Discourse](https://discourse.ubuntu.com/t/welcome-to-support-and-help/49951) or in the [Matrix chat](https://matrix.to/#/#ubuntustudio:ubuntu.com).
+
+### Getting Started
+Source: https://www.ubuntustudio.org/help/getting-started/
+
+New to Ubuntu Studio? Follow these 5 steps to go from download to your first creative project.
+
+For most people, download **Ubuntu Studio ** (supported for ). If you already use Ubuntu or another official flavor, you can keep your desktop and add Ubuntu Studio packages with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+
+You need an 8 GB or larger USB flash drive (the ISO is about 7 GB). Our guide shows [how to make it](/help/bootable-usb/) on Windows, macOS, or Ubuntu.
+
+Restart your computer and boot from the USB stick. Ubuntu Studio runs as a live desktop so you can test your hardware, audio interface, and apps before installing anything to your hard drive.
+
+When you are ready, follow our [installation guide](/help/install/).
+
+Desktop sound and most USB audio interfaces work out of the box with PipeWire. If you record music or hear clicks/crackling, open **Ubuntu Studio Audio Configuration** from the application menu to adjust latency.
+
+[Read the Audio Setup & Troubleshooting Guide →](/help/audio-configuration/)
+
+All included tools are grouped by category in the application menu: **Ardour** and **Audacity** for audio, **Kdenlive** and **OBS Studio** for video, **Krita**, **GIMP**, **Inkscape**, and **Blender** for graphics, and **Darktable** for RAW photography.
+
+[Browse all included apps in the Tour →](/features/) · [Need help? Visit Support →](/help/)
+
+### Ubuntu Studio Audio Configuration
+Source: https://www.ubuntustudio.org/help/audio-configuration/
+
+Ubuntu Studio uses **PipeWire** to handle both everyday desktop sound and low-latency studio recording automatically. Most audio hardware works right away without extra setup.
+
+If you record live instruments, want lower latency, or hear clicks and crackling, open **Ubuntu Studio Audio Configuration** from the application menu (or use the **`pw`** widget in the system tray on Ubuntu Studio 26.10 and newer).
+
+## Which audio interfaces work?
+
+Any **USB Class-Compliant** audio interface works plug-and-play in Ubuntu Studio with no extra drivers needed (for example: Focusrite Scarlett, Behringer UMC, PreSonus AudioBox, Audient, Steinberg UR, and most modern USB microphones). Interfaces that require proprietary Windows/macOS mixer apps for basic routing may have limited controls on Linux.
+
+## Hearing clicks, pops, or crackling?
+
+- Increase **Quantum** (buffer size, e.g. from `128` to `256` or `512`) when mixing or playing back heavy projects - on Ubuntu Studio 26.10+ click the **`pw`** widget in the system tray, or use **Ubuntu Studio Audio Configuration** on 26.04 LTS and desktops without the widget.
+- Plug your audio interface directly into a motherboard USB port instead of an unpowered hub.
+- Switch your power profile to **Performance** while recording.
+- Avoid running low-latency audio inside a virtual machine.
+
+## Using Ubuntu Studio Audio Configuration
+
+Open **Ubuntu Studio Audio Configuration** from the application menu. User-level audio settings (Quantum, Sample Rate, JACK options, Dummy Device) apply to your session without a password; system-wide changes (Kernel Boot Parameters, installing `ffado-tools`) ask for your administrator password.
+
+### Ubuntu Studio 26.10 and newer (tabbed interface)
+
+The window is organized into tabs:
+
+**Audio:**
+- **PipeWire-JACK enabled**: Checked by default so JACK apps work directly through PipeWire. Only disable this if you specifically want legacy JACKd2 with QJackCtl.
+- **Quantum** and **Sample Rate (Hz)**: On desktops without the system tray widget, pick values directly from the dropdowns (lower Quantum = less delay for live recording; higher Quantum = fewer clicks during mixing). Not all audio interfaces support every sample rate.
+- **JACK Options** and **Self-Connect Mode**: Fine-tune how JACK clients connect and behave under PipeWire.
+
+**System tray `pw` widget:**
+On Ubuntu Studio (KDE Plasma) and GNOME with the PipeWire Settings extension, **Quantum** and **Sample Rate** are managed directly from the **`pw`** widget in the system tray, so those dropdowns appear greyed out in the main app to avoid conflicts.
+
+**Kernel:**
+- Enable or disable low-latency kernel boot parameters (default is the first three: `preempt=full`, `threadirqs`, and `rcu_nocbs=all`; optional fourth: `nohz_full=all`).
+- Requires your administrator password and a **reboot** to take effect.
+
+**Dummy Device:**
+- **Dummy device active**: Start or stop a virtual audio device for routing when no physical interface is connected.
+- **Start dummy device at login**: Keep the dummy device running automatically on every login.
+
+- **FireWire** *(shown only when a FireWire controller is detected)*: Configure or remove FireWire (FFADO) integration with PipeWire (installs `ffado-tools` if needed).
+
+### Ubuntu Studio 26.04 LTS (menu interface)
+
+On Ubuntu Studio 26.04 LTS, the same features are shown as a menu list instead of tabs:
+
+- **Configure Current Audio Configuration**: Pick buffer size and sample rate from dropdowns.
+- **Change Kernel Boot Parameters**: Turn low-latency kernel options on or off (requires password and reboot).
+- **START / STOP Dummy Audio Device**: Start or stop the virtual routing device and configure autostart at login.
+- **DISABLE / ENABLE PipeWire-JACK**: Only needed if you want to switch to legacy native JACK via QJackCtl.
+- **Configure FireWire (FFADO) Audio Device**: Shown when FireWire hardware is present.
+
+## Notes on Kernel Boot Parameters and Legacy Releases
+
+- **Ubuntu Studio 24.10 and newer (including 26.04 LTS, 26.10, and 27.04)**: Ubuntu Studio uses the standard Ubuntu Generic kernel with low-latency boot parameters enabled by default (`preempt=full`, `threadirqs`, `rcu_nocbs=all`), replacing the older separate low-latency kernel.
+- **Legacy 24.04 LTS note**: Switching back to PulseAudio/JACK via Studio Controls is deprecated and unsupported on 24.04 LTS, and removed in 24.10 and newer releases.
+
+### Make a Bootable USB Stick
+Source: https://www.ubuntustudio.org/help/bootable-usb/
+
+You need:
+
+- a USB stick, 8 GB or larger
+- the Ubuntu Studio file (ISO) from the [Download](/download/) page
+
+**This erases everything on the USB stick.** Copy your files somewhere else first.
+
+## On Windows or macOS
+
+We use balenaEtcher here because it is free and works the same way on both systems.
+
+1. Download [balenaEtcher](https://etcher.balena.io/) and open it.
+2. Plug in the USB stick.
+3. Click **Flash from file** and choose the Ubuntu Studio ISO.
+4. Click **Select target** and choose your USB stick. Check the name and size, so you do not pick another drive.
+5. Click **Flash!** and wait until it is finished.
+
+If Windows asks you to format the stick after that, click **Cancel**. If macOS says it cannot read the disk, click **Eject**. The stick is fine, these systems just cannot read it.
+
+On Windows you can also use [Rufus](https://rufus.ie/). When it asks how to write the image, keep **Write in ISO Image mode**.
+
+## On Ubuntu
+
+1. Plug in the USB stick and open the **Disks** app. If you do not have it, install it with `sudo apt install gnome-disk-utility`.
+2. Choose your USB stick on the left. Check the name and size, so you do not pick your system drive.
+3. Open the menu with three dots and click **Restore Disk Image**.
+4. Choose the Ubuntu Studio ISO, click **Start Restoring**, and confirm.
+5. When it is finished, eject the stick.
+
+## Start from the USB stick
+
+1. Leave the stick in the computer and restart it.
+2. Open the boot menu while the computer starts. The key is often **F12**, on some computers **Esc**, **F2**, or **F10**.
+3. Choose the USB stick.
+4. In the next menu, keep **Try or Install Ubuntu Studio** and press **Enter**.
+
+The installer opens by itself. Choose **Try Ubuntu Studio** to look around without changing your computer. To install it, follow our [installation guide](/help/install/).
+
+The stick works on PCs with an Intel or AMD processor and on Intel Macs. It does not work on Macs with Apple Silicon (M1 and newer).
+
+## If it does not start
+
+- Try another USB port, and plug the stick straight into the computer, not into a hub.
+- If the screen stays black, start again and choose **Ubuntu Studio (safe graphics)**.
+- Write the stick again, or try another one.
+- Check that your download is complete, as shown below.
+
+## Check your download (optional)
+
+A long number called a checksum tells you if the file was downloaded without errors. Open a terminal in the folder with the ISO and run one command.
+
+Windows (PowerShell):
+
+```powershell
+Get-FileHash ubuntustudio--desktop-amd64.iso
+```
+
+macOS:
+
+```bash
+shasum -a 256 ubuntustudio--desktop-amd64.iso
+```
+
+Ubuntu:
+
+```bash
+sha256sum ubuntustudio--desktop-amd64.iso
+```
+
+If you downloaded another version, change the file name. Then click **Checksums** under your version on the [Download](/download/) page and open the `SHA256SUMS` file. The number next to your ISO must be the same. Capital letters do not matter. If it is different, download the ISO again.
+
+### Install Ubuntu Studio
+Source: https://www.ubuntustudio.org/help/install/
+
+You need a [bootable USB stick](/help/bootable-usb/) and a computer that meets the [system requirements](/download/#requirements). The pictures show Ubuntu Studio 26.04 LTS. Other versions can look a little different.
+
+**Back up your files first.** Copy everything you want to keep to another drive or to the cloud. One wrong choice on the disk screen can erase your whole computer.
+
+## Start the installer
+
+1. [Start your computer from the USB stick](/help/bootable-usb/#start-from-the-usb-stick).
+2. In the first menu, keep **Try or Install Ubuntu Studio** and press **Enter**.
+3. The installer opens by itself. Choose your language and keyboard layout.
+4. Connect to the internet if you can. If the installer offers an update for itself, click **Update now**.
+5. Choose **Install Ubuntu Studio** and click **Next**.
+
+Want to look around first? Choose **Try Ubuntu Studio**. Nothing on your computer will change. To install it later, start from the stick again.
+
+## Choose what to install
+
+1. On **Type of installation**, keep **Interactive installation**.
+2. On **Applications**, choose how much you want:
+   - **Ubuntu Studio Desktop** installs all our creative apps. This is the best choice for most people.
+   - **Ubuntu Studio Desktop (minimized)** installs only the basics. You can add the apps you need later with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+
+3. The next screen offers extra software that is not open source. Both boxes are empty at first:
+   - Tick the first one if you have an NVIDIA graphics card, or if your Wi-Fi does not work.
+   - Tick the second one for more media formats, such as MP3 and MP4.
+
+## Choose the disk
+
+Take your time here, this is the most important step. If you have Windows and want to keep it, read [Keep Windows](#keep-windows) first.
+
+- **Erase disk and install Ubuntu Studio** deletes everything on the disk, Windows and your files included. Choose it only if you do not need anything on that disk. If you have more than one disk, check that you picked the right one.
+- **Manual installation** is for people who know how to set up partitions.
+
+After that you can encrypt the disk. **No encryption** is the simple choice. **Encrypt with a passphrase** protects your files if someone steals your computer, but you type the passphrase every time you turn it on. If you forget it, you lose your files.
+
+### Keep Windows
+
+If the installer finds Windows, it can also offer to install Ubuntu Studio next to it.
+
+- In Windows, check if **BitLocker** or **Device encryption** is on. If it is, save your recovery key somewhere outside this computer. The installer may ask you to turn encryption off in Windows first.
+- If you do not see an option to install next to Windows, stop and close the installer. **Do not choose Erase disk**, it deletes Windows. [Ask us for help](/help/) instead.
+
+## Finish the installation
+
+1. Create your account and choose your time zone.
+2. On **Ready to install**, read the list once more, above all the disk. Until you click **Install**, you can still go back.
+
+3. Click **Install** and wait.
+4. When you see **Installation complete**, click **Restart now**.
+5. When the screen says **Please remove the installation medium**, take out the USB stick and press **Enter**.
+
+## The first start
+
+Log in with your new account. Ubuntu Studio asks you to restart once more to finish the audio setup. This is normal.
+
+Then go on with [Getting Started](/help/getting-started/) to check your sound and open your first project.
+
+### Ubuntu Studio Installer
+Source: https://www.ubuntustudio.org/help/ubuntu-studio-installer/
+
+**Ubuntu Studio Installer** can add Ubuntu Studio’s benefits to any installation of [**Ubuntu or its official flavors**](https://ubuntu.com/download/flavours)\* so that you can use whatever desktop environment you prefer and gives you a curated selection of packages to fit your workflow, whether you’re a graphic artist, audio engineer, musician, publisher, photographer, or video producer.
+
+Note that this does not *convert* your installation into Ubuntu Studio, but simply adds its benefits onto your existing installation. For regular support you should still seek help from the help channels of the flavor you installed.
+
+## Installing
+
+First, make sure you are running [Ubuntu or an official Ubuntu flavor](https://ubuntu.com/download/flavours). You can install **Ubuntu Studio Installer** from your graphical app store (**Discover** or **App Center**), or from a terminal:
+
+```
+sudo apt install ubuntustudio-installer
+```
+
+---
+
+## Using Ubuntu Studio Installer
+
+To use, simply click on the icon for Ubuntu Studio Installer, or find it in your launcher/dash.
+
+Once it is open, you will see a window like this:
+
+Check or uncheck the package groups you want to add or remove, then click “Modify Installed Package Selection” (or “Install”).
+
+If prompted to log out and log back in after installation finishes, do so. This applies real-time audio permissions to your user account. If you do not need real-time audio permissions, it will not affect your workflow.
+
+---
+
+*That’s it! You are ready to create. We’ve done all the heavy lifting, so you don’t have to.*
+
+\*Note: unofficial Ubuntu derivatives (those NOT listed as official flavors) are not supported, nor is Ubuntu Server.
+
+---
+
+## Development (Synced from Ubuntu Wiki)
+
+### Development
+Source: https://www.ubuntustudio.org/get-involved/development/
+
+Home page for Ubuntu Studio development, release tracking, testing, and team resources.
+
+## Release Planning & Notes
+
+- [27.04 (Tenacious T-Rex) Roadmap](/get-involved/development/roadmap/) - release milestones, freeze dates, and task checklist.
+- [27.04 Highlights](/get-involved/development/highlights/) - running list of notable changes for the 27.04 Release Notes.
+- [Ubuntu Studio 27.04](/get-involved/development/next-release/) - public 27.04 release page.
+
+## Testing
+
+- [ISO Testing Guide](/get-involved/development/testing/) - how to download, test, and log Ubuntu Studio ISOs on Test Observer.
+
+## Access & Resources
+
+- [Access & Resources](/get-involved/development/access/) - Launchpad teams, Git repositories, PPAs, ISO builders, Test Observer, and communication channels.
+
+### Ubuntu Studio 27.04
+Source: https://www.ubuntustudio.org/get-involved/development/next-release/
+
+**Ubuntu Studio 27.04** (code-named **Tenacious T-Rex**) is currently **in development**.
+
+- **Target release date:** 22 April 2027 (regular release, 9 months of support)
+- **Release schedule:** [Ubuntu 27.04 Release Schedule](https://documentation.ubuntu.com/release-notes/27.04/schedule/)
+
+## Development Images (Testing Only)
+
+Development images are not intended for production use.
+
+- Daily builds: [cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live/current/](https://cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live/current/)
+- Monthly snapshots: [cdimage.ubuntu.com/ubuntustudio/releases/27.04/release/](https://cdimage.ubuntu.com/ubuntustudio/releases/27.04/release/)
+
+## Development & Release Tracking
+
+- [27.04 Roadmap](/get-involved/development/roadmap/) - milestones, freeze dates, and task checklist.
+- [27.04 Highlights](/get-involved/development/highlights/) - running list of notable changes and draft release notes.
+- [ISO Testing Guide](/get-involved/development/testing/) - how to test images and log results on Test Observer.
+
+### Roadmap
+Source: https://www.ubuntustudio.org/get-involved/development/roadmap/
+
+## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
+
+Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused on stability, seed/package maintenance, and team transition (larger application changes are planned for 27.10).
+
+## Distribution (Ubuntu Studio 27.04)
+
+### 2026-12-17 - Snapshot 2
+
+- [x] **Tech:** Fix failing tenacious daily ISO (`core26` / `gnome-core26` / `mesa-2604`, [MP #517904](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/517904) - restored green daily builds)
+- [x] **Tech:** Verify 20261215 ISO install and log Pass on [Test Observer](https://tests.ubuntu.com/#/images/42771)
+
+### 2026-12-17 to 2026-12-31 - Post-Snapshot 2 Cleanup
+
+- [x] **Tech:** Clean up tenacious seeds ([MP #518617](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518617) merged - removed typos, dead and transitional packages)
+- [x] **Tech:** Rebuild `ubuntustudio-meta` (27.04.3) against updated tenacious seeds ([LP #2193391](https://bugs.launchpad.net/bugs/2193391) - keeps metapackages in sync with cleaned seeds)
+- [x] **Tech:** Verify 20261219 tenacious ISO clean install and creative apps on [Test Observer](https://tests.ubuntu.com)
+- [x] **Tech:** Fix `cpupower-gui` Balanced CPU frequency lock in 27.04 ([LP #2178313](https://bugs.launchpad.net/bugs/2178313) - stops CPU from getting stuck at low frequency; `1.0.0-6ubuntu5` landed in `tenacious`)
+- [ ] **Tech:** Land `cpupower-gui` SRUs for 26.10 and 26.04 LTS ([LP #2178313](https://bugs.launchpad.net/bugs/2178313) - `1.0.0-6ubuntu4.1` and `1.0.0-6ubuntu0.26.04.4` uploaded to Unapproved queue, awaiting SRU review)
+- [x] **Tech:** Sync `cpupower-gui` 1.0.2 from Debian ([Debian #1158327](https://bugs.debian.org/1158327), [LP #2194084](https://bugs.launchpad.net/bugs/2194084) - `1.0.2-2` synced to `tenacious`, drops Ubuntu delta)
+- [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3) - green Salsa CI, [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
+- [x] **Tech:** Fix `ubuntustudio-panel-refresh` snap icon typo in `ubuntustudio-default-settings` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454) - `27.04.1` uploaded to `tenacious`)
+- [x] **Tech:** Fix remaining `ubuntustudio-default-settings` live/performance issues ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458) - `27.04.2` uploaded to `tenacious`)
+- [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174), [Salsa MR !33](https://salsa.debian.org/multimedia-team/blender/-/merge_requests/33) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
+- [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) forwarded to Debian in [Debian #1159006](https://bugs.debian.org/1159006) and [Salsa MR !2](https://salsa.debian.org/multimedia-team/shotcut/-/merge_requests/2) to drop the Ubuntu delta)
+- [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
+- [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
+- [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
+- [ ] **Tech:** Update `obs-pipewire-audio-capture` to 1.2.2 in Debian for 27.04 auto-sync ([Salsa MR !1](https://salsa.debian.org/debian/obs-pipewire-audio-capture/-/merge_requests/1); zero Ubuntu delta)
+- [ ] **Tech:** Update `fmit` to 1.4.7 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/fmit/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `pdfarranger` to 1.14.0 in Debian for 27.04 auto-sync ([Salsa MR !3](https://salsa.debian.org/python-team/packages/pdfarranger/-/merge_requests/3); zero Ubuntu delta)
+- [ ] **Tech:** Update `picplanner` to 0.5.4 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/picplanner/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `photocollage` to 1.5.0 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/photocollage/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `idjc` to 0.9.12 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/multimedia-team/idjc/-/merge_requests/2); zero Ubuntu delta)
+
+### 2027-01-01 to 2027-02-25 - Feature Freeze / Debian Import Freeze
+
+- [ ] **Creative:** Flag abandoned or broken apps in the current seed
+- [ ] **Creative:** Decide on remaining third-party snap in the seed (`gtk-theme-orchis`; `freeshow` dropped in [MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650) because it broke `core26` ISO builds)
+- [ ] **Tech:** Add [`rtcqs`](https://codeberg.org/rtcqs/rtcqs) audio diagnostics tool to `ubuntustudio-audio-core` ([Debian #1158383](https://bugs.debian.org/1158383) - lets users check real-time audio readiness in one command)
+- [ ] **Tech:** Evaluate loading the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` + `uaccess` udev check - speeds up multi-threaded Wine audio plugins; spotted during 27.04 `vstenv` testing from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543))
+- [ ] **Tech:** Drop leftover `core24` snaps from tenacious seed once `firefox` settles on `core26` (reduces ISO size and removes duplicate runtime)
+- [ ] **Tech:** Test `ubuntustudio-installer` and `ubuntustudio-audio-config` on tenacious (verify out-of-the-box setup tools)
+- [ ] **Tech:** Monitor `update_excuses` for FTBFS / autopkgtest blockers (keep packages migrating cleanly into 27.04)
+- [ ] **Tech:** Test Snapshot 3 (2027-01-28) on [Test Observer](https://tests.ubuntu.com)
+
+### 2027-02-25 to 2027-03-18 - UI Freeze
+
+- [ ] **Creative:** Update current wallpaper with the 27.04 mascot
+- [ ] **Creative:** Review installer slides
+- [ ] **Tech:** Package updated artwork into `ubuntustudio-look`
+- [ ] **Tech:** Refresh `ubuntustudio-meta` after Debian Import Freeze
+
+### 2027-03-29 to 2027-04-01 - Beta Freeze / Beta Release
+
+- [ ] **Creative:** Onboard testers with access to team channels
+- [ ] **Joint:** Test Beta ISO (UEFI install, 26.10 -\> 27.04 upgrade, creative workflows) on [Test Observer](https://tests.ubuntu.com)
+- [ ] **Joint:** Review bugs together and fix release blockers
+
+### 2027-04-08 (Kernel Freeze) -\> 2027-04-15 (RC) -\> 2027-04-22 (Release)
+
+- [ ] **Tech:** Critical bug fixes only
+- [ ] **Tech:** Pull final package versions from ISO manifest
+- [ ] **Tech:** Test RC ISO on [Test Observer](https://tests.ubuntu.com)
+- [ ] **Creative:** Draft 27.04 Release Notes as we go
+- [ ] **Creative:** Sign off on RC in `#flavors:ubuntu.com`
+
+## Website & Documentation (ubuntustudio.org)
+
+- [x] **Joint:** Launch redesigned official website at [ubuntustudio.org](https://www.ubuntustudio.org/) (Hugo static site, updated Help/FAQ and Development pages)
+- [x] **Tech:** Audit and update [`/help/audio-configuration/`](https://www.ubuntustudio.org/help/audio-configuration/) and [`/help/ubuntu-studio-installer/`](https://www.ubuntustudio.org/help/ubuntu-studio-installer/) against 26.04 LTS and 27.04 packages with fresh Qt 6 screenshots
+- [ ] **Creative:** Review website content (workflows section / blog series)
+- [ ] **Tech:** Write Windows audio plugins guide (`vstenv` / `vstbridge` / `yabridge` + troubleshooting from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543)) for `ubuntustudio.org/help/`
+- [ ] **Joint:** Add release version tags/badges to `ubuntustudio.org/help/` pages (extending the wiki release-tagging idea so users and maintainers can see which Ubuntu Studio release each guide covers)
+- [ ] **Tech:** Set up staging/preview workflow for `ubuntustudio.org` website edits
+
+### Ongoing
+
+- Website, documentation, and social media maintenance
+- Onboarding new contributors and testers
+
+### References
+
+- [Official Ubuntu 27.04 (Tenacious T-Rex) Release Schedule](https://documentation.ubuntu.com/release-notes/27.04/schedule/)
+- [Ubuntu Discourse: Ubuntu Studio 27.04 (tenacious) roadmap discussion](https://discourse.ubuntu.com/t/ubuntu-studio-27-04-tenacious-roadmap-discussion/93266)
+- [Ubuntu Studio Access & Resources](/get-involved/development/access/)
+- [Ubuntu Studio 27.04 Highlights](/get-involved/development/highlights/)
+- [Ubuntu Studio ISO Testing Guide](/get-involved/development/testing/)
+- [Ubuntu Test Observer (ISO verification)](https://tests.ubuntu.com)
+
+### 27.04 Highlights
+Source: https://www.ubuntustudio.org/get-involved/development/highlights/
+
+Working scratchpad for collecting notable changes during the Ubuntu Studio 27.04 (Tenacious T-Rex) cycle. Items gathered here will be used to draft the final [Ubuntu Studio 27.04 Release Notes](/get-involved/development/next-release/) before Release Candidate.
+
+Both technical and creative contributors can add notable updates as they land. Versions below reflect the `tenacious` archive as of **2026-12-25** and will be refreshed from the final ISO manifest before RC.
+
+## Key Component & Application Versions
+
+| Area | Component / Package | Version (2026-12-25) | Notes |
+|---|---|---|---|
+| Core | Linux kernel | 7.3 | Current in `tenacious` |
+| Desktop | KDE Plasma | 6.7.5 | Wayland default |
+| Desktop | KDE Frameworks | 6.30.0 | |
+| Desktop | Qt | 6.11.2 | |
+| Desktop | Snap bases | `core26` / `gnome-core26` / `mesa-2604` | Landed for Snapshot 2 ([MP #517904](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/517904)) |
+| Audio | PipeWire | 1.6.11 | |
+| Audio | WirePlumber | 0.5.19 | |
+| Audio | Ardour | 9.11.0 | |
+| Audio | Audacity | 4.0.2 | Major upgrade from 3.7.x in 26.04/26.10 |
+| Audio | Carla | 2.5.10 | |
+| Audio | qpwgraph | 1.1.0 | |
+| Audio | Hydrogen | 1.2.7 | |
+| Audio | LMMS | 1.2.2 | |
+| Audio | LSP Plugins | 1.2.37 | `1.2.38-1` in `tenacious-proposed` |
+| Audio | Calf Studio Gear (`calf-plugins`) | 0.90.9 | GTK 2 dependency dropped |
+| Audio | `ubuntustudio-installer` | 2.2.6 | |
+| Video | OBS Studio | 33.0.3 | |
+| Video | Kdenlive | 26.08.3 | |
+| Video | Shotcut | 26.11.15 | Merged from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087)) |
+| Video / 3D | Blender | 5.2.3 | `5.3.1+dfsg-1` in `tenacious-proposed` |
+| Graphics | GIMP | 3.2.8 | |
+| Graphics | Krita | 6.0.5 | |
+| Graphics | Inkscape | 1.4.3 | |
+| Graphics | MyPaint | 2.0.1 | |
+| Photography | darktable | 5.4.1 | |
+| Photography | digiKam | 9.1.0 | `9.2.0` in `tenacious-proposed` |
+| Publishing | Scribus | 1.6.6 | |
+| Publishing | MuseScore 3 | 3.2.3 | |
+
+## Artwork & Creative
+
+- 27.04 mascot wallpaper & installer slides: *(planned for UI Freeze)*
+
+## Packaging & Seeds
+
+- Seed cleanup for `tenacious` ([MP #518617](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518617), merged): removed unavailable entries, updated transitional packages to their real targets, and restored `fcitx5-frontend-gtk4`, `fonts-gemunu-libre`, `libqca-qt6-plugins`, and `broadcom-sta-dkms`.
+- Dropped `snap:freeshow` from seeded snaps ([MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650); users who need it can still install it directly via snap/deb/AppImage).
+- Rebuilt `ubuntustudio-meta` 27.04.3 against cleaned `tenacious` seeds ([LP #2193391](https://bugs.launchpad.net/bugs/2193391)).
+- Fixed `cpupower-gui` Balanced profile CPU frequency lock ([LP #2178313](https://bugs.launchpad.net/bugs/2178313)) and synced `cpupower-gui` `1.0.2-2` from Debian ([LP #2194084](https://bugs.launchpad.net/bugs/2194084)), dropping the Ubuntu delta.
+- Merged `shotcut` `26.11.15+ds-1ubuntu1` from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087)).
+- Uploaded `ubuntustudio-default-settings` `27.04.1` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454)) and `27.04.2` ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458)): fixed snap icons in `ubuntustudio-panel-refresh`, replaced the broken live Discover notifier unit with an XDG autostart override, demoted unused `sysfsutils` to `Suggests`, and fixed a bashism in `prerm`.
+
+## Known Issues
+
+- **`cpupower-gui` on 26.04 LTS / 26.10** ([LP #2178313](https://bugs.launchpad.net/bugs/2178313)): Fixed in 27.04 (`1.0.2-2`); SRUs `1.0.0-6ubuntu4.1` and `1.0.0-6ubuntu0.26.04.4` are uploaded to the Unapproved queue awaiting SRU review. Workaround on 26.04/26.10: switch to the Performance profile in `cpupower-gui`.
+
+### ISO Testing Guide
+Source: https://www.ubuntustudio.org/get-involved/development/testing/
+
+Guide for testing Ubuntu Studio development ISOs (daily builds, monthly snapshots, Beta, and Release Candidate).
+
+## Before You Start
+
+1.  Create an [Launchpad](https://launchpad.net/) / Ubuntu One account if you do not have one yet.
+2.  Join the [~ubuntu-testing](https://launchpad.net/~ubuntu-testing) team on Launchpad (required to log test results).
+3.  Download the latest ISO:
+    - Daily builds: [cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live/current/](https://cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live/current/)
+    - Monthly snapshots / Beta / RC: [cdimage.ubuntu.com/ubuntustudio/releases/27.04/release/](https://cdimage.ubuntu.com/ubuntustudio/releases/27.04/release/)
+
+## What to Test
+
+You can test on real hardware or in a VM (QEMU/KVM with UEFI or VirtualBox, minimum 4 GB RAM - 6 GB recommended - and 30 GB disk).
+
+- **Live session:** Boot the ISO (UEFI preferred), verify the desktop loads cleanly, network works, and basic apps open.
+- **Installation:** Run the installer (clean install; for Beta/RC also test upgrade from 26.10 if possible) and reboot into the installed system.
+- **Desktop & snaps:** Check that KDE Plasma loads cleanly, open a terminal and run `snap list` (all pre-installed snaps should show up without errors) and `systemctl --failed` (it should report 0 failed units).
+- **Ubuntu Studio tools:** Open `ubuntustudio-installer` (verify workflow metapackages list cleanly) and `ubuntustudio-audio-config` (check changing buffer/sample rate and PipeWire/JACK status).
+- **CPU & audio performance (real hardware):** Open `cpupower-gui` and try switching between Balanced and Performance. Watch the current CPU frequency in `cpupower-gui` (or KDE System Monitor) while opening an app - it should rise under load instead of staying stuck at the minimum speed. Also check that audio keeps working cleanly after putting the PC to sleep and waking it up.
+- **Creative workflows:** Test sound playback/recording through PipeWire (including JACK routing in `qpwgraph`, Ardour, or Carla) and launch core apps from your workflow (Audacity, GIMP, Krita, Blender, Kdenlive, Scribus).
+- **Creative hardware (bare metal):** If testing on real hardware, check USB/FireWire audio interfaces, MIDI controllers, and drawing tablets (pressure sensitivity in Krita/GIMP).
+
+## Logging Results
+
+1.  Open [Ubuntu Test Observer](https://tests.ubuntu.com/) and find the matching Ubuntu Studio image.
+2.  Log **Pass** or **Fail** for the test case you ran.
+3.  Add 2-3 lines in the comment so the release team knows what was actually verified:
+    - Hardware or VM setup (for example: QEMU/KVM UEFI, VirtualBox, laptop model / audio interface).
+    - Install type (clean install or upgrade).
+    - Which creative apps or audio checks you ran.
+
+## Reporting Bugs
+
+- If something crashes or fails to install, file a bug with `ubuntu-bug <package-name>` or on [Launchpad](https://bugs.launchpad.net/ubuntu/) and link the bug number in your Test Observer report.
+- If you are not sure which package owns the bug, ask in [\#ubuntustudio:ubuntu.com](https://matrix.to/#/#ubuntustudio:ubuntu.com) on Matrix or on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188).
+- Note: First-time testers are welcome to drop a quick summary of their run in `#ubuntustudio:ubuntu.com` or on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188).
+
+### Access & Resources
+Source: https://www.ubuntustudio.org/get-involved/development/access/
+
+Ubuntu Studio teams, repositories, PPAs, and communication channels.
+
+## Launchpad Teams
+
+- [~ubuntustudio-core](https://launchpad.net/~ubuntustudio-core) (owner: `~communitycouncil`) - Core team; owner/admin of all working Ubuntu Studio teams below.
+- [~ubuntustudio-dev](https://launchpad.net/~ubuntustudio-dev) (owner: `~ubuntustudio-core`) - Seeds, Launchpad Git repositories (55 repos), and staging PPAs.
+- [~ubuntustudio-release](https://launchpad.net/~ubuntustudio-release) (owner: `~ubuntustudio-core`) - Release sign-off on Test Observer (`tests.ubuntu.com`).
+- [~ubuntustudio-bugs](https://launchpad.net/~ubuntustudio-bugs) (owner: `~ubuntustudio-core`) - Bug supervisor and bug notifications.
+- [~ubuntustudio-ppa](https://launchpad.net/~ubuntustudio-ppa) (owner: `~ubuntustudio-core`) - Owns the `backports-staging` PPA (includes `~ubuntustudio-dev`).
+- [~ubuntustudio-art](https://launchpad.net/~ubuntustudio-art) (owner: `~ubuntustudio-core`) - Artwork repository access.
+- [~ubuntu-studio-uploaders](https://launchpad.net/~ubuntu-studio-uploaders) (owner: `~developer-membership-board`) - Direct Ubuntu archive upload rights for the `ubuntustudio` packageset.
+
+## Repositories
+
+### Packaging & Seeds (Launchpad)
+
+- Seeds: [~ubuntustudio-dev/ubuntu-seeds/+git/ubuntustudio](https://code.launchpad.net/~ubuntustudio-dev/ubuntu-seeds/+git/ubuntustudio)
+- Metapackage: [~ubuntustudio-dev/ubuntustudio-meta/+git/ubuntustudio-meta](https://code.launchpad.net/~ubuntustudio-dev/ubuntustudio-meta/+git/ubuntustudio-meta)
+- Installer & Audio Config: [git.launchpad.net/ubuntustudio-installer](https://git.launchpad.net/ubuntustudio-installer)
+- Default Settings: [~ubuntustudio-dev/ubuntustudio-default-settings/+git/ubuntustudio-default-settings](https://code.launchpad.net/~ubuntustudio-dev/ubuntustudio-default-settings/+git/ubuntustudio-default-settings)
+- Look & Themes: [~ubuntustudio-dev/ubuntustudio-look/+git/ubuntustudio-look](https://code.launchpad.net/~ubuntustudio-dev/ubuntustudio-look/+git/ubuntustudio-look)
+- Art Assets: [~ubuntustudio-art/ubuntustudio-artwork/+git/current-standard](https://code.launchpad.net/~ubuntustudio-art/ubuntustudio-artwork/+git/current-standard)
+
+### Website & Documentation (GitHub)
+
+- Organization (docs & website assets): [github.com/UbuntuStudio-Official](https://github.com/UbuntuStudio-Official)
+- Website (Hugo): [UbuntuStudio-Official/ubuntustudio-website](https://github.com/UbuntuStudio-Official/ubuntustudio-website)
+- Dev Documentation: [ubuntustudio-doc](https://ubuntustudio-official.github.io/ubuntustudio-doc/development/index.html)
+
+## PPAs
+
+- [~ubuntustudio-ppa/backports-staging](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging)
+- [~ubuntustudio-dev/autobuild](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/autobuild)
+- [~ubuntustudio-dev/ubuntustudio-installer](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer)
+- [~ubuntustudio-dev/studio-controls-staging](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/studio-controls-staging)
+
+## ISO Builds & QA
+
+- LiveFS builders: [tenacious](https://launchpad.net/~ubuntu-cdimage/+livefs/ubuntu/tenacious/ubuntustudio), [resolute](https://launchpad.net/~ubuntu-cdimage/+livefs/ubuntu/resolute/ubuntustudio), [noble](https://launchpad.net/~ubuntu-cdimage/+livefs/ubuntu/noble/ubuntustudio)
+- Daily ISO downloads: [cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live](https://cdimage.ubuntu.com/ubuntustudio/tenacious/daily-live/)
+- ISO verification: [Ubuntu Test Observer](https://tests.ubuntu.com/#/images)
+
+## Communication & Social
+
+- Main Matrix room: [\#ubuntustudio:ubuntu.com](https://matrix.to/#/#ubuntustudio:ubuntu.com)
+- Development Matrix Room: [\#ubuntustudio-devel:ubuntu.com](https://matrix.to/#/#ubuntustudio-devel:ubuntu.com)
+- Ubuntu Flavors / Release Team Matrix room: [\#flavors:ubuntu.com](https://matrix.to/#/#flavors:ubuntu.com)
+- Ubuntu Discourse: [Flavors & Remixes - Ubuntu Studio](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188)
+- Website: [ubuntustudio.org](https://www.ubuntustudio.org) (GitHub Pages via `UbuntuStudio-Official/ubuntustudio-website`, DNS/MX managed by Canonical)
+- Mailing lists: [ubuntu-studio-users](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users), [ubuntu-studio-devel](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel)
+- Mastodon: [@ubuntustudio@mastodon.art](https://mastodon.art/@ubuntustudio)
+
+---
+
+## Contributors & Project History
+Source: https://www.ubuntustudio.org/get-involved/contributors/
+
+Ubuntu Studio has been made by volunteers since 2007. This page is our thank you to them. The names and roles come from our release announcements, the old team pages and the mailing lists.
+
+## Co-leads
+
+- **Eylul Dogruel** - audio and visual workflows, design, social media
+- **Viktor Pashaiev** - technical decisions, packaging, code
+
+## Past project leads
+
+- **Erich Eickmeyer** - 2018 to 2026
+- **Set Hallström** - 2016 to 2018
+- **Kaj Ailomaa** - 2013 to 2016
+- **Scott Lavender** - 2010 to 2013
+- **Luis de Bethencourt** - from 2008
+- **Cory Kontros** - 2007 to 2008, the first four releases
+
+## Contributors since 2018
+
+- **Aaron Rainbolt** - testing, chat support, help with Plasma
+- **Brian Hechinger** - Ubuntu Studio Controls, testing
+- **brucekomike** - documentation
+- **Chris Erswell** - testing
+- **Cristian Delgado** - translations of the Ubuntu Studio menu
+- **Krytarik Raido** - looking after the IRC channels and mailing lists
+- **Len Ovens** - Studio Controls, Ubuntu Studio Installer, testing
+- **Mauro Gaspari** - tutorials, promotion, documentation, testing
+- **Peter Reppert** - author of the [Audio Handbook](/help/audio-handbook/)
+- **Playmain** - former website and hero illustration
+- **Robert Van Den Berg** - testing, chat support
+- **Ross Gammon** - packaging in Debian, testing, email support
+- **Simon Quigley** - packaging
+- **Steven Jay Cohen** - Reddit
+- **Thomas Pfundt** - documentation
+- **Thomas Ward** - packaging
+
+## Earlier contributors
+
+- **Antoine Thomas** (ttoine) - public relations
+- **cfhowlett** - public relations and support
+- **Dick Macinnis** - artwork
+- **Eric Hedekar** - website
+- **geirdal** - artwork
+- **Howard Chan** - testing, documentation
+- **Janne Jokitalo** - packaging, testing
+- **Jimmy Sjölund** - website, IRC
+- **Luke Kuhn** - contributor team
+- **Luke Yelavich** - technical lead until 2010
+- **Maik Adamietz** (DarkEra) - contributor team
+- **Micah Gersten** - development
+- **Mike Holstein** - support
+- **Mish** - menu icons
+- **Pasi Lallinaho** - website
+- **Zak Frappan** (madeinkobaia) - artwork lead
+
+## Friends in Debian, Kubuntu and Ubuntu
+
+Ubuntu Studio stands on the work of many other projects. These people helped us directly:
+
+- **Debian:** Dennis Braun, Sebastien Ramacher
+- **Plasma and Kubuntu:** Michael Mikowski, Rik Mills, Scarlett Moore
+- **Ubuntu Release Team:** Florent "Skia" Jacquet, Michael Hudson-Doyle, Utkarsh Gupta
+- **Installer:** Dan Bungert, Dennis Loose, Lukas Klingsbo, Zixing Liu
+- **PipeWire:** Wim Taymans
+- **Help with the 20.04 release:** Adam Conrad, Chris Halse-Rogers, Colin Watson, David Runge, Filipe Coelho, Ian Lane, Łukasz Zemczak, Mathieu Trudel-Lapierre, Olivier Humbert, Robin Gareus, Sean Davis, Unit193, Valorie Zimmerman, William Grant
+
+## In memory of Steve Langasek
+
+Steve helped Ubuntu Studio for years with advice and with the installer. He passed away in January 2025, and we [dedicated our 25.04 release to him](/2025/04/ubuntu-studio-25-04-released/).
+
+## Someone missing?
+
+In almost 20 years we have surely missed somebody. If you or someone you know should be here, or if you want your entry changed or removed, tell us on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188) or [Matrix](https://matrix.to/#/#ubuntustudio:ubuntu.com).
+
+---
+
+## Workflow Guides
+
+### Ubuntu Studio for Audio Engineers
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-audio-engineers/
+
+Audio engineering is about precision: clean signal paths, accurate monitoring, reliable timing, and the freedom to build a workflow that fits the job. Ubuntu Studio is configured for exactly that, with a low-latency PipeWire audio system that is JACK-compatible, a real-time-ready kernel setup, and a deep toolbox of recording, mixing, mastering, and measurement software.
+
+## Record, edit, and mix
+
+- **Ardour** – a professional DAW with unlimited tracks and buses, flexible routing, automation, plugin delay compensation, and surround-capable mixing.
+- **Qtractor** – an audio and MIDI multitrack sequencer with a streamlined interface.
+- **Audacity** – fast destructive editing, noise reduction, restoration, and batch work.
+- **JACK Mixer and Meterbridge** – JACK-based mixing and metering utilities for monitoring and testing.
+- **Kid3** – edit tags and metadata for finished masters and releases.
+
+## Process and master with plugins
+
+The audio plugin workflow installs one of the largest collections of open-source effects and tools available, in LV2, LADSPA, and DSSI formats:
+
+- **Dynamics:** compressors, limiters, gates, and expanders from the Linux Studio Plugins (LSP), x42, ZAM, ABGate, and Steve Harris (SWH) collections.
+- **Equalization:** EQ10Q, the FIL plugins, and x42 and LSP parametric equalizers.
+- **Reverb and space:** Dragonfly Reverb, Zita-Rev1, Rev plugins, and JConvolver for convolution reverb with your own impulse responses.
+- **Pitch and time:** Rubber Band, Autotalent, and Zita-AT1 for pitch correction and time-stretch.
+- **Spatial:** AMB plugins for Ambisonics, and Zita-LRX crossover filters for multi-band work.
+- **Analysis and metering:** the x42 meters and analyzers, including EBU R128 loudness, phase and correlation, and spectrum tools.
+- **Channel strip and utility tools:** Zita-Mu1 for stereo monitoring control, plus the CAPS, TAP, MDA, and CMT collections.
+- **Plugin hosting:** **Carla** hosts LV2, LADSPA, DSSI, VST, and other plugin formats in a rack or patchbay and can run them as standalone JACK applications.
+
+## Routing and signal flow
+
+- **PipeWire and JACK** – a unified audio engine that supports both desktop audio and professional low-latency routing at the same time.
+- **Patchance, Helvum, and QjackCtl** – see and re-route every audio and MIDI connection graphically.
+- **Ray Session** – save and recall whole sessions made up of multiple applications and their connections.
+- **A2jmidid, Zita-ajbridge, and QMidiNet** – bridge ALSA MIDI to JACK, use additional sound cards as extra channels, and send MIDI over the network.
+- **JackTrip** – high-quality, low-latency audio between remote locations for network performance and remote sessions.
+
+## Hardware support
+
+- **Ubuntu Studio Audio Configuration** – choose your interface, sample rate, and buffer size from simple menus, with built-in support for FireWire devices through **FFADO**.
+- **ALSA tools and mixers** – QasMixer, QasHctl, and QasConfig expose every control of your interface.
+- **Scarlett GUI** – full control of Focusrite Scarlett and Clarett interfaces.
+- **rtirq** – gives the interrupts for your audio hardware real-time priority for the lowest dependable latency.
+- **MCPdisp** – a Mackie Control Protocol display for control surfaces.
+
+## Synchronize with picture and other systems
+
+- **xjadeo** – a video player that syncs to JACK transport, to score or sound-design against picture.
+- **Ableton Link utilities** – keep tempo in sync between networked applications and devices.
+
+## Why engineers choose Ubuntu Studio
+
+- **Stability.** LTS releases are supported for three years, so a studio system can stay put while the work gets done.
+- **Control.** Every connection, buffer, and plugin is visible, scriptable, and under your control.
+- **No licensing overhead.** Install the whole workflow on every machine in the facility without a license server or a subscription.
+- **Open formats.** Your sessions and files are in open, documented formats you can keep for decades.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/) or add the audio workflow to an existing Ubuntu install with the **Ubuntu Studio Installer**.
+2.  Open **Ubuntu Studio Audio Configuration** and set up your interface.
+3.  Launch Ardour and open your first session.
+
+*See also: [Recording Studios](/ubuntu-studio-for-recording-studios/) · [Musicians](/ubuntu-studio-for-musicians/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
+
+### Ubuntu Studio for Graphic Artists
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-graphic-artists/
+
+Illustrators, concept artists, designers, animators, comic creators, and 3D artists all have a home in Ubuntu Studio. The graphics workflow brings together professional-grade painting, photo editing, vector illustration, animation, and 3D tools, all of them free and open source, with a desktop that supports graphics tablets and pen displays and manages color properly.
+
+## Paint and draw
+
+- **Krita** – a professional digital painting program with a huge brush engine, layers, animation, and a comic-friendly workflow.
+- **MyPaint** – a fast and distraction-free painting app with natural brushes, ideal for sketching.
+- **GIMP** – the long-standing image editor for retouching, compositing, and photo manipulation, with the extra brushes, patterns, and gradients from **GIMP Data Extras**.
+- **PikoPixel** – a pixel-art editor for sprites, icons, and retro-style graphics.
+
+## Vector and layout art
+
+- **Inkscape** – a powerful vector graphics editor for logos, icons, illustrations, diagrams, and print-ready artwork using the open SVG format.
+- **Open Clip Art** library – thousands of ready-to-use public-domain vector images, installed locally.
+- **Create resources** – shared palettes, patterns, and brushes for creative applications.
+- **KColorChooser** – pick any color on screen, and build palettes to use across your projects.
+
+## Animate
+
+- **Synfig Studio** – 2D vector animation with a timeline, tweening, and bones, for cartoons and motion graphics.
+- **Pencil2D** – simple, fast hand-drawn 2D animation, great for frame-by-frame work.
+- **Krita** – also supports frame-by-frame animation inside your painting workflow.
+- **Kdenlive** – assemble your animation, music, and sound into a finished video.
+
+## Model, render, and create in 3D
+
+- **Blender** – a complete 3D creation suite, covering modeling, sculpting, rigging, animation, simulation, rendering, compositing, and video editing, all in one application.
+
+## Scan, capture, and finish
+
+- **Skanpage** – scan sketches, line art, and reference material straight into your work.
+- **Graphics tablet support** – pens and tablets from Wacom and other makers work through the Linux input stack, including pressure sensitivity and tilt.
+- **Color management** – Plasma’s color tools (including colord) support calibrated displays and ICC profiles, so your work looks the same everywhere.
+- **Fonts** – Ubuntu Studio’s fonts collection is available for type work; see [Publishers](/ubuntu-studio-for-publishers/) for more.
+- **Print-ready export** – Inkscape, GIMP, and Krita export to the PDF, SVG, PNG, TIFF, and other formats printers and clients need. Add **Scribus** from the publishing workflow when you need full page layout.
+
+## Why artists choose Ubuntu Studio
+
+- **No subscriptions.** Own your tools, share them, teach with them, and use them commercially, at no cost.
+- **Pick a desktop that fits you.** Ubuntu Studio includes three desktop layouts, so you can start from a layout that feels like home.
+- **Open formats.** Your artwork is stored in formats you can open in other tools, now and in the future.
+- **Community.** Krita, Blender, Inkscape, and GIMP each have large, friendly communities and a wealth of free tutorials.
+
+## Get started
+
+1.  1\. [Download Ubuntu Studio](/download/), or add the graphics workflow to an existing Ubuntu system using the **Ubuntu Studio Installer**.
+2.  2\. Plug in your tablet and open Krita, then create a new canvas.
+3.  3\. Explore Inkscape, Blender, and Synfig Studio when you’re ready to branch out.
+
+*See also: [Photographers](/ubuntu-studio-for-photographers/) · [Publishers](/ubuntu-studio-for-publishers/) · [Video Production](/ubuntu-studio-for-video-production/)*
+
+### Ubuntu Studio for Houses of Worship
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-houses-of-worship/
+
+Churches, synagogues, mosques, temples, and every other community of faith depend on a handful of volunteers to run music, projection, sound, lighting, livestreaming, and printed materials, often on a very small budget. Ubuntu Studio brings all of those tools together in one free, dependable system, so your team can spend its time and energy on the people it serves instead of on license fees.
+
+## Lyrics, scripture, and presentations
+
+- **FreeShow** – a free, open-source presentation program designed for showing text on a big screen, from small congregations to large venues. It supports song lyrics, scripture, media, timers, a separate stage display for the platform, and remote control. It is installed by default on Ubuntu Studio.
+- **OpenLP** – a church lyrics projection application with a song database, Bible texts, service planning, and presentations.
+- **LibreOffice Impress** – a conventional slide presentation tool for announcements and sermons.
+- **Inkscape, GIMP, and Krita** – create motion backgrounds, slides, banners, and graphics.
+
+## Livestream and record your services
+
+- **OBS Studio** – stream your service live to the web and record it. It supports multiple cameras, scenes, overlays such as lyrics and lower thirds, and PipeWire audio capture with the **OBS PipeWire Audio Capture** plugin.
+- **Kdenlive** – a full-featured video editor for trimming recordings, adding titles, and producing highlights and announcements.
+- **VLC and FFmpeg** – play and convert almost any audio or video format, for any projector, display, or website.
+- **Subtitle Editor** – add captions and subtitles to recorded services, for accessibility or for translation.
+- **Qprompt** – teleprompter software for speakers who record or broadcast.
+- **K3b and DeVeDe** – burn audio CDs and create video DVDs for members who can’t attend.
+
+## Music, worship teams, and choirs
+
+- **MuseScore** – write and print hymns, lead sheets, choral parts, and arrangements for every instrument in the band.
+- **Aeolus and setBfree** – a pipe organ and a tonewheel organ, so a keyboard can carry the sound of a full organ.
+- **Hydrogen, DrumGizmo, and many synthesizers and samplers** – virtual drums and instruments for small teams, plus **Yoshimi**, **ZynAddSubFX**, **FluidSynth**, and a general MIDI soundfont for piano, strings, and other sounds.
+- **Guitarix and Rakarrack** – guitar and bass amplifier and effects simulators that work in rehearsal or on the platform.
+- **Mixxx** – seamless pre-service and event music playback, with crossfades between tracks.
+- **JackTrip** – rehearse or perform with musicians in different places over the Internet.
+- **GxTuner, FMIT, and KMetronome** – tuners and a metronome for the team.
+
+## Sound and recording
+
+- **Ardour and Qtractor** – record rehearsals, services, concerts, and choirs, and mix them into polished recordings.
+- **Audacity** – clean up a sermon recording for a podcast or archive.
+- **Linux Studio Plugins, x42, ZAM, and other plugin suites** – equalizers, compressors, reverbs, and more for a clear, intelligible mix. Plugin hosting is handled by **Carla**.
+- **Ubuntu Studio Audio Configuration and PipeWire** – support USB and many other audio interfaces, from small mixers to multichannel stage boxes, with low latency.
+- **Ray Session and Patchance** – save a whole sound setup, with every application and connection, and recall it for the next service.
+
+## Lighting
+
+- **QLC+** – control DMX and analog lighting from the computer, with scenes, chasers, and cue lists for services, concerts, and special events.
+
+## Publish bulletins, newsletters, and more
+
+- **Scribus** – design bulletins, newsletters, posters, and booklets with professional layout and press-ready PDF output.
+- **LibreOffice Writer** and **Calc** – letters, order of service, schedules, rosters, and budgets.
+- **Calibre** – prepare and convert e-book editions of devotionals and study guides.
+- **Thunderbird** – email for the office and for communicating with your congregation.
+- Scribus, Calibre, and a large font collection are part of the Publishing workflow. See [Publishers](/ubuntu-studio-for-publishers/).
+
+## Why houses of worship choose Ubuntu Studio
+
+- **No license fees.** Install the full software set on every computer in the building without a per-seat or per-year cost, and share it freely with other congregations and members.
+- **Dependable for volunteers.** Long-Term Support releases are supported for three years, so a setup that works on Sunday is still going to work next Sunday. Three desktop layouts let new volunteers start with an environment they already know.
+- **One system for everything.** Presentation, audio, video, lighting, and print are all on the same machine, from the same source.
+- **Works with the hardware you have.** Ubuntu Studio runs on modest hardware, and supports USB and PCIe audio interfaces, capture devices, cameras, and DMX controllers.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/), or add the Ubuntu Studio workflows to an existing Ubuntu system with the **Ubuntu Studio Installer**.
+2.  Open FreeShow or OpenLP and build your first service.
+3.  Set up OBS Studio for streaming, and Ubuntu Studio Audio Configuration for your sound interface.
+
+*See also: [Musicians](/ubuntu-studio-for-musicians/) · [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Video Production](/ubuntu-studio-for-video-production/) · [Publishers](/ubuntu-studio-for-publishers/)*
+
+### Ubuntu Studio for Musicians
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-musicians/
+
+Whether you play guitar in the garage, compose for a string quartet, produce electronic music in your bedroom, or spin records for a crowd, Ubuntu Studio gives you a complete, free music workshop from the first boot. Everything below is installed with the Ubuntu Studio audio workflow, so you can plug in an instrument and start making music without hunting for software.
+
+## Write and record your music
+
+- **Ardour** – a full-featured digital audio workstation (DAW) for recording, editing, and mixing multitrack audio and MIDI.
+- **Qtractor** – a lighter audio and MIDI multitrack sequencer, great for MIDI-heavy projects.
+- **LMMS** – a pattern-based music production studio, popular for electronic music and beat making.
+- **Audacity** – quick, simple audio recording and editing for demos, podcasts, and cleanup.
+- **Hydrogen** – an advanced drum machine and pattern sequencer, with extra drum kits and effects included.
+- **Sonic Pi, SuperCollider, Csound, Pure Data, and BespokeSynth** – live-coding and modular environments for experimental and generative music.
+
+## Notation and learning
+
+- **MuseScore** – score writing and notation. Print sheet music or play it back to hear your arrangement.
+- **VMPK and vkeybd** – virtual MIDI keyboards, so you can play and test instruments with the computer keyboard or mouse.
+- **GxTuner and FMIT** – instrument tuners that work with any JACK/PipeWire input.
+- **KMetronome** – a MIDI metronome for keeping time.
+
+## Instruments, synthesizers, and samplers
+
+A large collection of software instruments is ready to play, using the LV2 plugin format and available in Ardour, Qtractor, Carla, and other hosts:
+
+- **Synthesizers:** Yoshimi, ZynAddSubFX, Synthv1, Padthv1, WhySynth, Hexter (a Yamaha DX7 emulation), DIN, and Geonkick (a kick drum synthesizer).
+- **Samplers and drums:** Samplv1, Drumkv1, DrumGizmo (with the DGEdit kit editor), AVL Drums, and the new **Loopino** sampler.
+- **Organs:** Aeolus, a pipe organ, and setBfree, a tonewheel organ in the style of the Hammond B3.
+- **Soundfonts:** FluidSynth and QSynth with the Fluid General MIDI soundfont, plus Polyphone for creating and editing your own soundfonts.
+- **Step sequencers and arpeggiators:** B.Sequencer, QMidiArp, and QMidiRoute.
+
+## Guitarists and bassists
+
+- **Guitarix** and **Rakarrack** – complete virtual amplifiers and effects racks, so you can record with a tone you like straight into the computer.
+- **Plugin suites** such as the Linux Studio Plugins (LSP), x42 plugins, ZAM, and Dragonfly Reverb give you compressors, equalizers, reverbs, and more.
+- **Plugins for creative sound design** such as B.Choppr, B.Slizr, and the Autotalent and Rubber Band pitch tools.
+
+## Play live and perform
+
+- **SooperLooper and Freewheeling** – live looping instruments for building up a performance layer by layer.
+- **Mixxx** – DJ software for mixing, beatmatching, and playing live sets.
+- **IDJC** – a streaming DJ console for broadcasting to Icecast or SHOUTcast servers, and **DiscoDOS** for tracking and analyzing your sets.
+- **JackTrip** – play together with other musicians over the Internet with very low latency.
+- **Ableton Link utilities** – keep tempo in sync between multiple applications and devices.
+- **Carla** – host all your plugins and instruments in one rack, and save it as a stage setup.
+
+## Connect your gear
+
+Ubuntu Studio is built so that audio and MIDI devices simply work together:
+
+- **Ubuntu Studio Audio Configuration** and **PipeWire** with JACK support handle low-latency audio, including USB interfaces, Focusrite Scarlett and Clarett devices (through Scarlett GUI), and FireWire interfaces (through FFADO).
+- **Patchance**, **Helvum**, and **QjackCtl** let you patch any audio or MIDI source to any destination, like a virtual patch bay.
+- **Ray Session** saves your entire setup, including all the applications and their connections, so you can come back to a project exactly where you left it.
+- **QMidiNet** sends MIDI between computers over the network, and **A2jmidid** bridges ALSA and JACK MIDI devices.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/) and install it or add the Ubuntu Studio audio workflow to an existing Ubuntu system using the **Ubuntu Studio Installer**.
+2.  Open **Ubuntu Studio Audio Configuration** and pick your audio interface.
+3.  Launch Ardour or Qtractor, create a new session, and start playing.
+
+Ubuntu Studio is free software, built by volunteers, and always free of charge.
+
+*See also: [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Recording Studios](/ubuntu-studio-for-recording-studios/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
+
+### Ubuntu Studio for Photographers
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-photographers/
+
+From the moment the shutter closes to the final print, Ubuntu Studio includes the tools for a complete photographic workflow: transferring images, organizing a growing library, developing RAW files, retouching, stitching panoramas, and calibrating your monitor so that what you see is what you print.
+
+## Capture and import
+
+- **Entangle** – tethered shooting: control a supported camera from the computer and see each shot full-size as soon as it’s taken. It’s ideal for studio, product, and portrait work.
+- **Rapid Photo Downloader** – import photos and videos from cameras, memory cards, and phones, with fast copying, automatic renaming, backups to a second drive, and organization by date or job.
+- **PicPlanner** – plan your shoots around the position of the sun and moon and the time of day.
+
+## Organize
+
+- **digiKam** – a professional photo manager for large libraries, with tagging, ratings, color labels, face recognition, geolocation, metadata editing, searching, and export. It also offers basic editing tools and batch processing.
+
+## Develop RAW files
+
+- **darktable** – a non-destructive RAW developer and photography workflow application, with a lighttable for managing and culling photos and a darkroom for developing them. It supports masking, tone and color tools, lens corrections, and tethered capture.
+- **ICC profiles** – Ubuntu Studio includes free ICC color profiles for common devices and working spaces.
+
+## Retouch and composite
+
+- **GIMP** – layers, masks, selections, and powerful retouching tools for finishing touches, composites, and print preparation, with extra brushes and patterns from **GIMP Data Extras**.
+- **Hugin** – stitch overlapping photographs into seamless panoramas, correct lens distortion, and blend exposures.
+- **PhotoCollage** – design collage posters from your favorite pictures.
+
+## Color management you can trust
+
+- **ArgyllCMS and DisplayCAL** – calibrate and profile your monitor with a colorimeter or spectrophotometer, and make ICC profiles for accurate, consistent color from screen to print.
+- **colord** – Plasma integrates the system color manager so applications can use your display profile.
+
+## Show and share your work
+
+- **VLC, Kdenlive, and OBS Studio** – turn photos into slideshows and videos, or stream your own tutorials and portfolio presentations.
+- **Inkscape and Scribus** – design logos, watermarks, photo books, and printed portfolios. Scribus comes from the Ubuntu Studio publishing workflow.
+- **Skanpage** – scan prints and film for digitizing.
+
+## Why photographers choose Ubuntu Studio
+
+- **A complete workflow with no subscription.** Import, organize, develop, retouch, and print, with no cloud service required and no recurring cost.
+- **Your library stays yours.** darktable and digiKam use open formats and standard metadata (XMP, EXIF, IPTC), so your edits and catalogs are never locked in.
+- **Performance.** Ubuntu Studio is lean and tuned for creative work, leaving more of your machine’s power for large RAW files and big libraries.
+- **A desktop you can set up your way.** Choose from three desktop layouts to start with.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/), or add the photography workflow to an existing Ubuntu system with the **Ubuntu Studio Installer**.
+2.  Import your photos with Rapid Photo Downloader.
+3.  Browse them in digiKam or darktable, and start developing.
+
+*See also: [Graphic Artists](/ubuntu-studio-for-graphic-artists/) · [Publishers](/ubuntu-studio-for-publishers/)*
+
+### Ubuntu Studio for Publishers
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-publishers/
+
+Books, magazines, newsletters, zines, e-books, sheet music, and manuscripts: Ubuntu Studio’s publishing workflow gives authors, editors, designers, and small presses everything they need to take a project from the first draft to the finished page, in print or on a screen.
+
+> **Note:** The publishing workflow and its large font collection are not part of the Ubuntu Studio ISO image, to keep the download a manageable size. You can add them at any time using the **Ubuntu Studio Installer** (`ubuntustudio-publishing` and `ubuntustudio-fonts`).
+
+## Write
+
+- **Plume Creator** – a writing tool for novelists, with outlines, chapters, scenes, notes, and a distraction-free editor.
+- **LibreOffice Writer** – a full-featured word processor, installed on every Ubuntu Studio desktop, along with Calc for spreadsheets and Impress for presentations.
+- **Thunderbird** – email for correspondence with authors, editors, and printers.
+
+## Lay out pages
+
+- **Scribus** – professional desktop publishing: page layout for books, magazines, posters, brochures, and forms, with precise typography, master pages, color management, CMYK and spot colors, and press-ready PDF export.
+- **Inkscape** – design covers, logos, and illustrations as vectors. **GIMP** – prepare and retouch images for print. Both are included in the publishing workflow.
+- **Open Clip Art** – thousands of public-domain vector illustrations, installed locally.
+- **Agave** – explore and build color schemes for your design.
+
+## Work with type
+
+- **Ubuntu Studio Fonts** – a large collection of typefaces for text, headlines, and display work, including the Libertine, Gentium, Junicode, Inter, and DejaVu families, along with many specialty and historical faces.
+- **Font Manager and fnt** – browse, preview, compare, and manage the fonts on your system, and install more.
+- **FontForge** – a full-featured font editor, for creating a typeface or customizing one.
+
+## Digitize and convert
+
+- **Skanpage** – scan pages, photos, and artwork.
+- **gImageReader with Tesseract OCR** – turn scans and images into editable, searchable text.
+- **PDF Arranger** – merge, split, rotate, crop, and rearrange PDF pages.
+- **Calibre** – manage your e-book library, convert between formats (EPUB, MOBI, PDF, and more), edit metadata, and prepare books for e-readers and online stores.
+
+## Publish music and more
+
+- **MuseScore** – engrave sheet music, hymnals, and songbooks to publish alongside your text.
+- **Audacity and Ardour** – record audiobooks and podcasts with the Ubuntu Studio audio tools.
+- **Kdenlive and OBS Studio** – produce video trailers, book readings, and live events.
+
+## Why publishers choose Ubuntu Studio
+
+- **Professional output without licensing costs.** Scribus produces press-ready PDF files, and every tool here is free for personal and commercial use.
+- **Open formats for the long term.** SVG, PDF, EPUB, and OpenDocument are standard, documented formats, so your archives remain readable.
+- **A complete chain.** From manuscript through layout, fonts, images, and conversion, your whole publishing process lives in one system.
+- **Multimedia ready.** Because Ubuntu Studio also includes audio, video, and graphics tools, you can also produce the audiobook, the trailer, and the cover art on the same machine.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/), or add to an existing Ubuntu system.
+2.  Open the **Ubuntu Studio Installer** and select the **Publishing** and **Fonts** workflows.
+3.  Launch Scribus and start a new document.
+
+*See also: [Graphic Artists](/ubuntu-studio-for-graphic-artists/) · [Photographers](/ubuntu-studio-for-photographers/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
+
+### Ubuntu Studio for Recording Studios
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-recording-studios/
+
+A recording studio, whether it’s a commercial facility, a school, a rehearsal-room project, or a home studio that takes on clients, needs software that is dependable, affordable to roll out across several rooms, and flexible enough to handle everything from a solo vocal take to a full band tracking session. Ubuntu Studio brings together the recording, mixing, and delivery tools a studio needs, with no per-seat licensing.
+
+## Tracking sessions
+
+- **Ardour** is the center of the studio: unlimited audio and MIDI tracks, comping, punch in/out, flexible monitoring, automation, and mixing on a single timeline.
+- **Qtractor** is a quick, lightweight alternative for MIDI-heavy tracking.
+- **Audacity** is handy for quick edits, restoration, and file preparation between sessions.
+- **Ubuntu Studio Audio Configuration** sets up your interface, sample rate, and buffer size from a simple menu. USB and class-compliant interfaces work out of the box; Focusrite Scarlett and Clarett (through Scarlett GUI) and FireWire devices (through FFADO) are supported, too.
+- **Real-time tuning** is built in: a low-latency PipeWire/JACK configuration with real-time priorities, plus **rtirq**, so you can track at small buffer sizes without drop-outs.
+
+## Monitoring and routing
+
+- **Patchance, Helvum, and QjackCtl** give you a visual patch bay for routing microphones, outboard gear, monitors, and cue mixes.
+- **JACK Mixer, Meterbridge, and Zita-Mu1** provide monitoring, metering, and stereo monitor control.
+- **ALSA Mixer tools** (QasMixer, QasHctl) expose every hardware control, and **Zita-ajbridge** lets you combine extra interfaces for more inputs.
+- **MCPdisp** supports control surfaces that use the Mackie Control Protocol.
+- **Ray Session** saves every application, patch, and setting for a client’s session, so you can recall the whole project later.
+
+## Sound shaping
+
+Ubuntu Studio’s audio plugin collection gives engineers a complete rack of processors for tracking and mixing:
+
+- **Compressors, limiters, gates, and expanders** from LSP, x42, ZAM, and others.
+- **Equalizers** such as EQ10Q, the FIL plugins, and LSP’s parametric EQ.
+- **Reverbs and spaces** including Dragonfly Reverb and Zita-Rev1, and **JConvolver** for convolution reverb with your own impulse responses.
+- **Pitch and tuning tools** such as Autotalent and Rubber Band.
+- **Instruments and drum replacements:** DrumGizmo, Hydrogen, AVL Drums, Geonkick, and many synthesizers, pianos, and organs for adding to a mix.
+- **Carla** hosts all of these plugins, and VST plugins as well, in a rack you can reuse across sessions.
+
+## Beyond the session
+
+- **Remote collaboration:** **JackTrip** carries high-quality, low-latency audio over the Internet, so musicians in different places can perform together in real time.
+- **Sync to picture:** **xjadeo** and **Kdenlive** support working to picture, from sound design to video editing, and **FFmpeg** and **VLC** handle nearly every format a client may send.
+- **Scoring and lead sheets:** **MuseScore** is on hand when a client needs charts or a transcription.
+- **Delivery:** **Kid3** tags the finished files, **cdrdao** and **K3b** burn CDs and DVDs, and **IDJC** can stream or broadcast.
+- **Office tools:** **LibreOffice** and **Thunderbird** come installed for session notes, invoices, and email.
+
+## Why studios choose Ubuntu Studio
+
+- **No per-seat cost.** Equip every room, rehearsal space, and classroom with the same full software set.
+- **Reliable by design.** Long-Term Support releases stay supported for three years, so a studio can avoid unplanned changes in the middle of a project.
+- **Same workflow everywhere.** Install the Ubuntu Studio audio workflows on any Ubuntu desktop with the **Ubuntu Studio Installer**, and keep your studio machines consistent.
+- **Open formats and open source.** Your clients’ sessions are never locked into a vendor’s format or subscription.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/) and install it on your studio computers.
+2.  Use **Ubuntu Studio Audio Configuration** to select your interface.
+3.  Open Ardour, create a session from a template, and arm your first track.
+
+*See also: [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Musicians](/ubuntu-studio-for-musicians/) · [Video Production](/ubuntu-studio-for-video-production/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
+
+### Ubuntu Studio for Video Production
+Source: https://www.ubuntustudio.org/ubuntu-studio-for-video-production/
+
+Filmmakers, YouTubers, educators, event crews, and small production teams can plan, shoot, edit, animate, caption, stream, and deliver video entirely with free and open-source software. Ubuntu Studio’s video workflow pairs a capable non-linear video editor and a live-production studio with the audio, graphics, and 3D tools that already ship with the distribution, so one machine can handle a project from the first idea to the final deliverable.
+
+## Edit
+
+- **Kdenlive** – a full-featured non-linear video editor with a multitrack timeline, transitions, effects, keyframes, titles, color correction, proxy editing for large files, and rendering to nearly any format.
+- **FFmpeg** – the industry-standard command-line toolkit for converting, trimming, scaling, and re-encoding almost any audio or video format, and for automating repetitive jobs.
+- **VLC** – plays virtually anything, from raw camera files to broadcast streams, and the **VLC PipeWire plugin** integrates it with Ubuntu Studio’s professional audio system. VLC is the default media player, so it’s ready for reviewing cuts and showing clients.
+
+## Record and stream
+
+- **OBS Studio** – record your screen, cameras, capture cards, and other sources, mix them into scenes, and stream live or record to a file. It’s equally at home with gameplay, tutorials, webinars, interviews, and multi-camera events.
+- **OBS PipeWire Audio Capture** – bring any application’s audio, or any microphone or interface input, into OBS, using Ubuntu Studio’s PipeWire audio setup.
+- **Qprompt** – a teleprompter for presenters and on-camera talent.
+- **QLC+** – control DMX stage and studio lighting from the computer, with scenes and cue lists.
+
+## Graphics, titles, and animation
+
+- **Blender** – a complete 3D suite for modeling, animation, simulation, visual effects, compositing, and rendering. It even has a built-in video sequence editor.
+- **Synfig Studio** – 2D vector animation for cartoons, explainer videos, and motion graphics.
+- **Inkscape** – create logos, lower thirds, title cards, and illustrated backgrounds as scalable vector graphics.
+- **GIMP, Krita, and Pencil2D** – paint and retouch images and backgrounds, create textures and thumbnails, and draw hand-animated sequences. These come with the Ubuntu Studio graphics workflow. See [Graphic Artists](/ubuntu-studio-for-graphic-artists/).
+
+## Sound for picture
+
+Good video needs good sound, and Ubuntu Studio is first and foremost an audio distribution:
+
+- **Ardour and Qtractor** – record voice-over and music, then edit, mix, and master the sound track.
+- **xjadeo** – a video monitor that follows JACK transport, so your audio workstation can play in sync with the picture when scoring or doing sound design.
+- **Audacity** – quick voice-over recording, noise reduction, and cleanup of dialogue.
+- **Plugin collections** – LSP, x42, ZAM, Dragonfly Reverb, and many others provide the equalizers, compressors, and reverbs you need, with **Carla** as a plugin host.
+- **Music** – add original music with Ardour’s instruments and the many synthesizers and samplers in the audio workflow. See [Musicians](/ubuntu-studio-for-musicians/) and [Audio Engineers](/ubuntu-studio-for-audio-engineers/).
+
+## Subtitles, accessibility, and delivery
+
+- **Subtitle Editor** – create, edit, time, and translate subtitles with a waveform display.
+- **DeVeDe** – author Video DVDs with menus.
+- **K3b** – burn CDs and DVDs.
+- **FFmpeg and Kdenlive** – render for the Web, social media, broadcast, or archive, in the formats you choose.
+- **Presentations and events** – **FreeShow** and **OpenLP** show lyrics, scripture, and slides on a projector or output to a screen and into OBS, for live events and productions such as [Houses of Worship](/ubuntu-studio-for-houses-of-worship/).
+
+## Why video makers choose Ubuntu Studio
+
+- **No subscriptions, watermarks, or per-seat licenses.** Equip every edit bay, classroom, or production laptop with the same software.
+- **Everything in one place.** Video, 3D, 2D animation, graphics, and professional audio are included, so there’s no stitching together a pipeline from separate products.
+- **Open formats.** Kdenlive projects, Blender scenes, and SVG artwork are stored in open, documented formats, so your work stays accessible for the long term.
+- **Stable and supported.** Long-Term Support releases are supported for three years, so a production system can stay stable for the life of a project.
+- **Familiar surroundings.** Three desktop layouts let you start from an environment that’s like the one you already use.
+
+## Get started
+
+1.  [Download Ubuntu Studio](/download/), or add the video workflow to an existing Ubuntu system with the **Ubuntu Studio Installer**.
+2.  Open Kdenlive, create a project, and drag in your first clips.
+3.  Set up OBS Studio if you’re recording or streaming, and use **Ubuntu Studio Audio Configuration** for your microphone and audio interface.
+
+*See also: [Graphic Artists](/ubuntu-studio-for-graphic-artists/) · [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
+
+---
+
+## Supported Release Notes
+
+### Ubuntu Studio 26.10 Release Notes
+Source: https://www.ubuntustudio.org/ubuntu-studio-26-10-release-notes/
+
+Ubuntu Studio shares some of the same desktop features as Kubuntu. Please see the [Kubuntu 26.10 release notes](https://wiki.ubuntu.com/StonkingStingray/ReleaseNotes/Kubuntu) for additional information.
+
+---
+
+## Getting Ubuntu Studio 26.10
+
+### Download a Disk Image
+
+- [Download Ubuntu Studio 26.10](../download/#interim) or browse [official cdimage mirrors](https://cdimage.ubuntu.com/ubuntustudio/releases/26.10/release/)
+
+Instructions for writing the image to a USB flash drive can be found in the [USB stick guide](/help/bootable-usb/). Note: this ISO image exceeds 4.0 GB and will not write to a DVD. Use a USB flash drive of 8 GB or larger.
+
+### Check SHA256SUM for the Downloaded ISO
+
+It is recommended to [verify your image file](/help/bootable-usb/#check-your-download-optional) so your installation goes smoothly. Compare your SHA256 checksum with the `SHA256SUMS` file found [alongside the images](https://cdimage.ubuntu.com/ubuntustudio/releases/26.10/release/).
+
+---
+
+## Upgrading to Ubuntu Studio 26.10
+
+Upgrades are supported from Ubuntu Studio 25.10 and Ubuntu Studio 26.04 LTS.
+
+### Make Sure You Are Prompted for Normal Releases
+
+Ubuntu Studio 26.10 is a standard (non-LTS) release. LTS installations are, by default, only offered new long-term support releases, so Ubuntu Studio 26.04 LTS users must opt in to be prompted for 26.10. Ubuntu Studio 25.10 users are normally prompted already, but should verify the setting below.
+
+1. Open **Software Sources**.
+2. Go to the **Updates** tab.
+3. Set **Notify me of a new Ubuntu version** to **For any new version**. ("For long-term support versions" will not offer 26.10.)
+4. Click **OK** or **Apply**, and enter your password if asked.
+
+If you prefer to edit the configuration directly, open `/etc/update-manager/release-upgrades` and make sure it contains `Prompt=normal`. A value of `Prompt=lts` means no upgrade will be offered from 26.04 LTS.
+
+If you still do not receive a notification, make sure `plasma-distro-release-notifier` is installed.
+
+### Performing the Upgrade
+
+To upgrade automatically, click on the notification icon in your system tray.
+
+To manually upgrade, press `Alt+Space` to invoke KRunner and run:
+
+```bash
+do-release-upgrade -f DistUpgradeViewKDE
+```
+
+Alternatively, run this from Konsole:
+
+```bash
+do-release-upgrade
+```
+
+If you installed the 26.10 beta, you do not need to upgrade or reinstall: keep your system updated and it will automatically become the final release.
+
+---
+
+## Changes for This Release
+
+*(compared to Ubuntu Studio 26.04 LTS Resolute Raccoon)*
+
+### Highlights
+
+* **Ubuntu Studio Installer** now lets you choose individual packages from a metapackage's Depends and Recommends lists.
+* **Ubuntu Studio Audio Configuration** now uses a single-window, tabbed control-panel layout, with clearer PipeWire quantum controls on the Audio tab.
+* **PipeWire settings:** the installer offers the PipeWire settings app appropriate to the detected desktop environment.
+* **Live coding:** Sonic Pi and SuperCollider are now available through Ubuntu Studio's audio package selections. The inclusion of Sonic Pi was inspired by [DJ_Dave](https://linktr.ee/dj_dave), who makes music with code; while she currently uses Strudel, similar results can be obtained with Sonic Pi.
+
+### New Packages
+
+Available through Ubuntu Studio's audio package selections:
+
+* **Sonic Pi** 4.6.0 - A live-coding environment for creating music with code.
+* **SuperCollider** 3.14.1 - An environment for audio synthesis and algorithmic composition.
+* **SuperCollider 3 plugins** - The SC3 plugin suite, extending SuperCollider's available unit generators.
+* **JNoise** 0.6.0 - A command-line white/pink noise generator, included for its utility.
+
+### Audio
+
+* PipeWire continues as the default audio server with improved integration
+* RaySession upgraded to 0.18.0 (from 0.17.4)
+* Patchance upgraded to 1.4.0 (from 1.3.2)
+* Ardour upgraded to 9.8.0
+* Audacity updated to 3.7.8
+
+### Graphics
+
+* Krita upgraded to 6.0.3
+* GIMP upgraded to 3.2.6
+* Scribus upgraded to 1.6.6
+
+### Video
+
+* FreeShow upgraded to 1.6.5 (snap)
+* Kdenlive updated to 26.08.1
+* OBS Studio updated to 32.2.2
+* DistroAV updated to 6.2.1 for NDI support in OBS Studio
+* QPrompt updated to 2.0.2
+
+---
+
+## Current Version of Main Multimedia Packages
+
+* [Blender](https://launchpad.net/ubuntu/+source/blender) 5.0.1
+* [Kdenlive](https://launchpad.net/ubuntu/+source/kdenlive) 26.08.1
+* [Krita](https://launchpad.net/ubuntu/+source/krita) 6.0.3
+* [GIMP](https://launchpad.net/ubuntu/+source/gimp) 3.2.6
+* [Ardour](https://launchpad.net/ubuntu/+source/ardour) 9.8.0
+* [Scribus](https://launchpad.net/ubuntu/+source/scribus) 1.6.6
+* [Darktable](https://launchpad.net/ubuntu/+source/darktable) 5.4.1
+* [Inkscape](https://launchpad.net/ubuntu/+source/inkscape) 1.4.3
+* [Carla](https://launchpad.net/ubuntu/+source/carla) 2.5.10
+* [OBS Studio](https://launchpad.net/ubuntu/+source/obs-studio) 32.2.2
+* [MyPaint](https://launchpad.net/ubuntu/+source/mypaint) 2.0.1
+* [Audacity](https://launchpad.net/ubuntu/+source/audacity) 3.7.8
+
+*Package versions listed above were current at release time and may receive updates through normal package maintenance.*
+
+---
+
+## A Note About TLP (Tuned for Linux Power)
+
+Many people prefer using `tlp` for power management on Linux-based laptops, usually after following guides online. However, installing `tlp` will result in a conflict with `power-profiles-daemon`, which is installed in Ubuntu Studio.
+
+`power-profiles-daemon` is required by the KDE Plasma desktop environment and is the preferred choice for power management on Ubuntu Studio. Uninstalling it will result in uninstallation of `ubuntustudio-desktop-core`, which may result in the auto-removal of the entire desktop environment.
+
+For power management in Ubuntu Studio, please do not attempt to install `tlp` as we cannot support it. Instead, use the built-in Power Profiles in the Power Management menu in the system tray.
+
+For fine-tuning of CPU power usage, `cpupower-gui` is also installed by default.
+
+---
+
+## Known Problems
+
+* The Time Zone tab in System Settings > Date & Time (and the Time Zones section of the Digital Clock widget settings) [may appear blank](https://bugs.launchpad.net/bugs/2146856) because `plasma-workspace` is missing a dependency on the Qt6 Location QML module, which is not installed by default in Ubuntu Studio. Installing the missing module resolves it: `sudo apt install qml6-module-qtlocation`.
+* Ubuntu Studio uses the same KDE Plasma desktop environment as the official Kubuntu release, and thus may be affected by some of the same issues. This is also true of the core packages of Ubuntu. You can see their release notes for [Kubuntu](https://wiki.ubuntu.com/StonkingStingray/ReleaseNotes/Kubuntu) and [All of Ubuntu](https://documentation.ubuntu.com/release-notes/26.10/).
+* You will be prompted, upon first login of any new user, to reboot to apply proper audio configurations for audio production. This is intentional and is a workaround for the installer's inability to [configure the first user as part of the "audio" group or add new users automatically](https://launchpad.net/bugs/2063899).
+
+---
+
+## Support
+
+Ubuntu Studio 26.10 (Stonking Stingray) is supported for 9 months, until July 2027.
+
+### Ubuntu Studio 26.04 LTS Release Notes
+Source: https://www.ubuntustudio.org/ubuntu-studio-26-04-lts-release-notes/
+
+Ubuntu Studio shares some of the same desktop features as Kubuntu. Please see the [Kubuntu 26.04 release notes](https://kubuntu.org/news/kubuntu-26-04-release-notes/) for additional information.
+
+---
+
+## Getting Ubuntu Studio 26.04 LTS
+
+### Download a Disk Image
+
+- [Download Ubuntu Studio 26.04.1 LTS](../download/#lts) or browse [official cdimage mirrors](https://cdimage.ubuntu.com/ubuntustudio/releases/resolute/release/)
+
+Instructions for writing the image to a USB flash drive can be found in the [USB stick guide](/help/bootable-usb/). Note: this ISO image exceeds 4.0 GB and will not write to a DVD. Use a USB flash drive of 8 GB or larger.
+
+### Check SHA256SUM for the Downloaded ISO
+
+It is recommended to [verify your image file](/help/bootable-usb/#check-your-download-optional) so your installation goes smoothly. Compare your SHA256 checksum with the `SHA256SUMS` file found [alongside the images](https://cdimage.ubuntu.com/ubuntustudio/releases/resolute/release/).
+
+---
+
+## Upgrading to Ubuntu Studio 26.04 LTS
+
+Upgrades to 26.04 from 25.10 are enabled after release and you should receive a notification if you are running Ubuntu Studio 25.10. If you do not receive a notification, make sure you have `plasma-distro-release-notifier` installed.
+
+To upgrade automatically, click on the notification icon in your system tray.
+
+To manually upgrade, press `Alt+Space` to invoke KRunner and run:
+
+```bash
+do-release-upgrade -f DistUpgradeViewKDE
+```
+
+Alternatively, run this from Konsole:
+
+```bash
+do-release-upgrade
+```
+
+Upgrades to Ubuntu Studio 26.04 LTS from Ubuntu Studio 24.04 LTS are enabled with the release of Ubuntu Studio 26.04.1.
+
+---
+
+## Changes for This Release
+
+*(compared to 25.10 Questing Quokka)*
+
+### Highlights
+
+* **Ubuntu Studio Installer and Audio Configuration completely rewritten** in Python with dual GTK4 and Qt6 UI backends. The application automatically detects your desktop environment and launches the appropriate interface. Both tools now support internationalization with translations for 21 languages including Arabic, Chinese (Simplified), Czech, Estonian, French, German, Hindi, Italian, Japanese, Korean, Latvian, Lithuanian, Dutch, Polish, Portuguese, Brazilian Portuguese, Russian, Slovak, Spanish, Turkish, and Ukrainian.
+* **Ubuntu Studio Audio Configuration** now includes FFADO support for FireWire audio devices and PipeWire buffer/sample-rate configuration via dropdown menus instead of text entry.
+* **New Borealis sound theme** replaces the previous Ocean sound theme. This is the sound theme Ubuntu Studio used back in the early (7.10 Gutsy Gibbon) days, and now it is back.
+* **New wallpapers** for the Resolute Raccoon cycle with a refreshed visual identity across all themes.
+* **Live session improvements**: The screensaver and lock screen are now inhibited during the entire live session, fixing a long-standing annoyance where the screen would lock and prompt for a non-existent password.
+* **SDDM theme refinements** with improved login box colors and updated activity spinner.
+* **Splash screen** busy widget replaced with a spinning Ubuntu Studio logo.
+* **GTK 2 package removal** continues: `phasex`, `alsa-tools-gui`, `mudita24`, `invada-studio-plugins-lv2`, `ir.lv2`, and `xsynth-dssi` have been removed as GTK 2 is no longer supported in upstream Debian.
+* **Haruna removed** in favor of VLC as the default media player.
+* **jack-keyboard removed** in favor of `vmpk` (Virtual MIDI Piano Keyboard).
+
+### New Packages
+
+* **Loopino** - A lightweight audio sampler plugin (LV2/CLAP/VST2) for loading, trimming, and looping audio files with drag-and-drop support and on-the-fly recording.
+* **DistroAV** (formerly OBS-NDI) - Network audio/video for OBS Studio using NDI technology (available in the repositories, not installed by default).
+* **snd-hdspe** - DKMS kernel driver for RME HDSPe MADI, AES, RayDAT, AIO, and AIO Pro PCIe sound cards (available in the repositories, installed via `sudo apt install alsa-hdspe-dkms`).
+* **Plasma PipeWire Settings** - A Plasma applet for managing PipeWire configuration directly from the system tray.
+* **Plasma Window Title Applet** - Displays the active window title in a KDE Plasma panel for users who prefer a traditional desktop layout (used in the macOS-like theme).
+
+### Audio
+
+* PipeWire continues as the default audio server with improved integration
+* RaySession upgraded to 0.17.4 (from 0.14.x), with numerous bugfixes
+* Patchance upgraded to 1.3.2, including the new 1.3.0 feature release and subsequent bugfixes
+* Geonkick upgraded to 3.7.0
+* BChoppr upgraded to 1.12.8
+* Loopino 0.5.0 added as a new audio plugin
+* harpwise upgraded to 6.34.4
+
+### Graphics
+
+* Blender upgraded to 5.0.1
+
+### Video
+
+* OBS Studio upgraded to 32.1.0
+* FreeShow upgraded to 1.5.9 (snap)
+* QPrompt upgraded to 2.0.1 with full Qt6/KF6 port
+* DistroAV 6.1.1 added for NDI support in OBS Studio (in repositories)
+
+### Desktop Environment & Theming
+
+* Orchis KDE theme updated with patches to fix decoration shade mismatch and disable transparency/blur in solid Kvantum themes
+* Updated wallpapers and visual identity for Resolute Raccoon
+* Desktop theme metadata converted from `.desktop` to `.json` format for Plasma 6 compatibility
+* Menus now include translations
+
+---
+
+## Current Version of Main Multimedia Packages
+
+* [Blender](https://launchpad.net/ubuntu/+source/blender) 5.0.1
+* [Kdenlive](https://launchpad.net/ubuntu/+source/kdenlive) 25.12.3
+* [Krita](https://launchpad.net/ubuntu/+source/krita) 6.0.1
+* [GIMP](https://launchpad.net/ubuntu/+source/gimp) 3.2.0
+* [Ardour](https://launchpad.net/ubuntu/+source/ardour) 9.0.0
+* [Scribus](https://launchpad.net/ubuntu/+source/scribus) 1.6.5
+* [Darktable](https://launchpad.net/ubuntu/+source/darktable) 5.4.1
+* [Inkscape](https://launchpad.net/ubuntu/+source/inkscape) 1.4.3
+* [Carla](https://launchpad.net/ubuntu/+source/carla) 2.5.10
+* [OBS Studio](https://launchpad.net/ubuntu/+source/obs-studio) 32.1.0
+* [MyPaint](https://launchpad.net/ubuntu/+source/mypaint) 2.0.1
+* [Audacity](https://launchpad.net/ubuntu/+source/audacity) 3.7.7
+
+---
+
+## A Note About TLP (Tuned for Linux Power)
+
+Many people prefer using `tlp` for power management on Linux-based laptops, usually after following guides online. However, installing `tlp` will result in a conflict against `power-profiles-daemon`, which is installed in Ubuntu Studio.
+
+`power-profiles-daemon` is required by the KDE Plasma desktop environment and is the preferred choice for power management on Ubuntu Studio. Uninstalling it will result in uninstallation of `ubuntustudio-desktop-core`, which may result in the auto-removal of the entire desktop environment.
+
+For power management in Ubuntu Studio, please do not attempt to install `tlp` as we cannot support it. Instead, use the built-in Power Profiles in the Power Management menu in the system tray.
+
+For fine-tuning of CPU power usage, `cpupower-gui` is also installed by default.
+
+---
+
+## Known Problems
+
+* An issue has been identified in which people upgrading with Ubuntu Pro enabled are [being told a false positive that the packages from Ubuntu Pro (UbuntuESMApps) are foreign packages](https://bugs.launchpad.net/ubuntu/+source/ubuntu-release-upgrader/+bug/2168979). This is outside of the Ubuntu Studio team's scope to fix, so we are waiting for fixes from other teams.
+* Ubuntu Studio uses the same KDE Plasma desktop environment as the official Kubuntu release, and thus may be affected by some of the same issues. This is also true of the core packages of Ubuntu. You can see their release notes for [Kubuntu](https://kubuntu.org/news/kubuntu-26-04-release-notes/) and [All of Ubuntu](https://documentation.ubuntu.com/release-notes/26.04/).
+* You will be prompted, upon first login of any new user, to reboot to apply proper audio configurations for audio production. This is intentional and is a workaround for the installer's inability to [configure the first user as part of the "audio" group or add new users automatically](https://launchpad.net/bugs/2063899).
+
+---
+
+## Support
+
+Ubuntu Studio 26.04 LTS (Resolute Raccoon) is supported for 3 years, until April 2029.
+
+### Ubuntu Studio 24.04 LTS Release Notes
+Source: https://www.ubuntustudio.org/ubuntu-studio-24-04-lts-release-notes/
+
+Ubuntu Studio shares some of the same desktop features as Kubuntu. Please see [Kubuntu release notes](https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/Kubuntu) for additional information.
+
+## Getting Ubuntu Studio 24.04 LTS
+
+## Download a Disk Image
+
+[Bootable images for standard PCs/laptops](https://cdimage.ubuntu.com/ubuntustudio/releases/24.04/beta/)
+
+Instructions for burning the image to a USB flash drive can be found on the [Burning ISO Howto](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu). NOTE: This ISO image exceeds 4.0GB and might not write correctly to a DVD. **We recommend USB flash drives be used as installation media 8GB or greater.**
+
+## Check SHA256SUM for the downloaded ISO
+
+It is recommended to [check your image file](https://ubuntu.com/tutorials/how-to-verify-ubuntu) so your installation goes smoothly. Compare your SHA256 checksum with the correct ones found [alongside the images](https://cdimage.ubuntu.com/ubuntustudio/releases/23.10/release/SHA256SUMS).
+
+## Upgrading to Ubuntu Studio 24.04 LTS {#upgrading}
+
+<p>You should receive a notification if you are running Ubuntu Studio 22.04 that an upgrade is available. If you do not receive a notification about a month after the release of Ubuntu Studio 24.04.1, make sure you have <kbd><strong>plasma-distro-release-notifier</strong></kbd> installed.</p>
+
+To upgrade automatically, click on the notification icon in your system tray.
+
+To manually upgrade, ensure the package press *Alt+Space* to invoke Krunner, and type the following:
+
+```
+do-release-upgrade -m desktop -f DistUpgradeViewKDE
+```
+
+Alternatively, you can do this from the Konsole terminal:
+
+```
+do-release-upgrade -m desktop
+```
+
+This upgrade **may remove some packages** that are part of the default Ubuntu Studio installation, namely from the Graphics, Video, and Photography metapackages, due to the time_t64 transition. To bring those back, simply run the following in a terminal:
+
+```
+sudo apt -y remove ubuntustudio-graphics ubuntustudio-video ubuntustudio-photography && sudo apt -y install ubuntustudio-graphics ubuntustudio-video ubuntustudio-photography && sudo apt upgrade
+```
+
+## Changes for this release   (compared to 23.10 Mantic Minotaur)
+
+This release includes further improvements to [**Ubuntu Studio Installer**](/help/ubuntu-studio-installer/) which now also includes the [Ubuntu Studio Audio Configuration](/help/audio-configuration/) utility to improve configuration of the audio subsystem. Version 1.18
+
+**Ubuntu Studio Installer** no longer has the option to enable the backports PPA. The Backports PPA has been deprecated and LTS releases now rely on the Ubuntu Backports Repository.
+
+## Audio
+
+- **PipeWire** is the default sound server\*. version 1.0.5
+- **Carla** upgraded to 2.5.8
+- **lsp-plugins** upgraded to 1.2.14
+- **Audacity** upgraded to 3.4.2
+- **Ardour** upgraded to 8.4.0
+
+## Graphics
+
+- **digiKam** upgraded to 8.2.0
+- **Darktable** upgraded to 4.6.1
+- **gimp** upgraded to 2.10.36
+- **krita** upgraded to 5.2.2
+
+## Video
+
+- **OBS Studio** upgraded to 30.0.2
+- **Blender** upgraded to 4.0.2
+- **Kdenlive** upgraded to 23.08.5
+- **Freeshow** upgraded to 1.1.5
+
+## Default Desktop Environment
+
+- **KDE Plasma Desktop** upgraded to 5.27.11
+- **KDE Frameworks** upgraded to 5.115.0
+- **Qt** upgraded to 5.15.12
+- **KDE Gear** upgraded to 23.08.5
+
+## Current Version of Main Multimedia Packages
+
+- [Blender](https://launchpad.net/ubuntu/+source/blender) v4.0.2
+- [Kdenlive](https://launchpad.net/ubuntu/+source/kdenlive) v23.08.5
+- [Krita](https://launchpad.net/ubuntu/+source/krita) v5.2.2
+- [Gimp](https://launchpad.net/ubuntu/+source/gimp) v2.10.36
+- [Ardour](https://launchpad.net/ubuntu/+source/ardour) v8.4.0
+- [Scribus](https://launchpad.net/ubuntu/+source/scribus) v1.6.1
+- [Darktable](https://launchpad.net/ubuntu/+source/darktable) v4.6.1
+- [Inkscape](https://launchpad.net/ubuntu/+source/inkscape) v1.2.2
+- [Carla](https://launchpad.net/ubuntu/+source/carla) v2.5.8
+- [OBS Studio](https://launchpad.net/ubuntu/+source/obs-studio) v30.0.2
+- [MyPaint](https://launchpad.net/ubuntu/+source/mypaint) v2.0.1
+- [Audacity](https://launchpad.net/ubuntu/+source/audacity) v3.4.2
+
+## Known Problems
+
+- ~~Upgrades to Ubuntu Studio 24.04 LTS from Ubuntu Studio 22.04 LTS are currently [NOT WORKING](/2025/01/upgrades-from-22-04-lts-to-24-04-lts-are-not-working/).~~ **FIXED**
+- [The installer was supposed to be able to keep the screen from locking,](https://launchpad.net/bugs/2062402) but this will still happen after 15 minutes. Please keep the screen active during installation. As a workaround if you know you will be keeping your machine unattended during installation, press Alt-Space to invoke Krunner (this even works from the Install Ubuntu Studio versus the Try Ubuntu Studio live environment) and type “System Settings”. From there, search for “Screen Locking” and deactivate “Lock automatically after…”.
+- An issue exists where Plasma Discover has a race condition when trying to load multiple backends and [will not load properly](https://bugs.launchpad.net/bugs/2063353). This may or may not happen and the issue is not 100% reproducible. If Discover does not launch for you, this is why.
+- ~~PipeWire has an issue when bridging to some MIDI controllers that require long SysEx messages, [causing those MIDI controllers to not function correctly](https://launchpad.net/bugs/2067338).~~ **FIXED**
+- ~~DisplayCal will not launch as it requires an [older version of Python](https://launchpad.net/bugs/2061329)~~. **FIXED**
+- ~~The new installer does not configure the system’s audio configuration properly. We have a [first-login fix in progress](https://launchpad.net/bugs/2063899).~~ ~~**PARTIALLY FIXED**, launch **Ubuntu Studio Audio Configuration** to fix<s> </s>You will be prompted to reboot to apply the fix upon login. Further fixes may be coming soon to eliminate this prompt from being necessary.~~ **FIXED**
+- ~~Ubuntu Studio Audio Configuration [will not let the user switch audio configurations](https://launchpad.net/bugs/2064170) between PipeWire and the old JACK/PulseAudio configuration.~~ **FIXED**, but not functioning. Still under investigation.
+- Ubuntu Studio uses the same KDE Plasma desktop environment as the official Kubuntu release, and thus, may be affected by some of the same issues. This is also true of the core packages of Ubuntu. You can see their release notes [here](https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/Kubuntu) (Kubuntu) and [here](https://discourse.ubuntu.com/t/noble-numbat-release-notes/39890) (Ubuntu).
+
+\*PipeWire is now suitable for Professional and Prosumer needs. However, some users may wish to disable the PipeWire-JACK configuration and use JACKd2 via QJackCTL. This can be done via Ubuntu Studio Audio Configuration. *Users can also switch to the classic PulseAudio/JACK configuration, but this is deprecated, discouraged, and unsupported.*
+
+## Support
+
+Ubuntu Studio 24.04 LTS (Noble Numbat) will be supported for 3 Years until April 2027.
+
+## Contact Us
+
+Ways to contact the Ubuntu Studio Team are listed [here](https://wiki.ubuntu.com/UbuntuStudio)
+
+---
+
+## Recent News (Last 10 Posts)
+
+### Ubuntu Studio: New Co-Leads and 27.04 Plans (2026-12-21)
+Source: https://www.ubuntustudio.org/2026/12/new-co-leads-and-27-04-plans/
+
+Ubuntu Studio is continuing forward with a new co-lead team, and we want to share what comes next.
+
+First, a big thank you to Erich Eickmeyer for 8 years of leading Ubuntu Studio. He stepped up when the project needed someone to lead it, and built it into the active flavor for creatives it is today. We are deeply grateful for his work and the solid foundation he leaves behind.
+
+Moving forward, **Eylul Dogruel** and **Viktor Pashaiev** are stepping up as co-leads. Eylul will focus on audio and visual workflows and design so we can all enjoy what you create. Viktor will handle technical decisions, packaging, and the codebase so you can work without even noticing the OS.
+
+## What this means for 27.04 and beyond
+
+There are no sudden or breaking changes planned. Ubuntu Studio is staying on KDE Plasma and PipeWire/JACK, working closely with the Kubuntu team on the shared Plasma stack.
+
+The upcoming **27.04 (Tenacious)** release will focus on stability, cleaning up our packages, and bug fixes across both 27.04 and 26.04 LTS, while we welcome new volunteers and plan ahead for 27.10.
+
+## Help us build this system for you
+
+Thank you to everyone who has already reached out and offered help during this transition - your support means a lot. Developer contributions are always welcome, and you do not need to be a developer to be part of Ubuntu Studio:
+
+### 1. Share your creative workflow
+
+Whether you use Ubuntu Studio every day as an artist, designer, musician, audio producer, livestreamer, or educator - or you are thinking about switching to Linux for creative work - we would love to hear your story. Reach out to Eylul on Matrix, Discourse or Mastodon. Your real-world experience helps us see what works well and what we should improve.
+
+### 2. Help test 27.04 ISOs
+
+Testing daily images during the 27.04 cycle makes a huge difference. You can follow our progress and find the testing steps here:
+
+- [27.04 Roadmap](/get-involved/development/roadmap/)
+- [ISO Testing Guide](/get-involved/development/testing/)
+
+### 3. Talk to us
+
+If something feels broken, gets in your way, or could work better, please tell us directly. Together we can find real solutions and make Ubuntu Studio even better:
+
+- [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188)
+- [Matrix (#ubuntustudio:ubuntu.com)](https://matrix.to/#/#ubuntustudio:ubuntu.com)
+
+Thank you for being part of the Ubuntu Studio community. Stay in touch with us on Discourse and Matrix - we want to build this together with you so Ubuntu Studio stays a great place to create.
+
+### Ubuntu Studio 26.10 released (2026-10-15)
+Source: https://www.ubuntustudio.org/2026/10/ubuntu-studio-26-10-released/
+
+The Ubuntu Studio team is pleased to announce **Ubuntu Studio 26.10**, code-named “Stonking Stingray.” This marks Ubuntu Studio's 39th release.
+
+**Ubuntu Studio 26.10 is a standard release and will be supported for 9 months, until July 2027.**
+
+Building on the 26.04 LTS release, this cycle focuses on making Ubuntu Studio easier to tailor to your workflow: individual package selection in Ubuntu Studio Installer, a cleaner Audio Configuration layout, and live-coding audio tools including Sonic Pi and SuperCollider.
+
+- [Ubuntu Studio 26.10 Release Notes](../../../ubuntu-studio-26-10-release-notes/)
+- [Download Ubuntu Studio 26.10](../../../download/#interim)
+
+### Ubuntu Studio 26.10 beta released (2026-10-01)
+Source: https://www.ubuntustudio.org/2026/10/ubuntu-studio-26-10-beta-released/
+
+The Ubuntu Studio team announced the beta release of **Ubuntu Studio 26.10**, codenamed “Stonking Stingray”, supported for 9 months until July 2027.
+
+Ubuntu Studio 26.10 is now officially released - see the [26.10 release announcement](../../../2026/10/ubuntu-studio-26-10-released/) or go straight to the [Download page](../../../download/).
+
+### “Bullet-Proof” KDE Initiative: How Ubuntu Studio Benefits (2026-09-01)
+Source: https://www.ubuntustudio.org/2026/09/bullet-proof-kde-initiative-how-ubuntu-studio-benefits/
+
+Ubuntu Studio releases a Long-Term Support (LTS) release every two years, supported for 3 years. Because Ubuntu Studio ships the KDE Plasma desktop and collaborates closely with Kubuntu, long-term stability work on the Plasma stack directly benefits Ubuntu Studio 26.04 LTS users with smoother updates and fewer regressions.
+
+See the [26.04 LTS Release Notes](../../../ubuntu-studio-26-04-lts-release-notes/) or [Download 26.04.1 LTS](../../../download/#lts).
+
+### Ubuntu Studio 25.10 has reached end of life (2026-07-09)
+Source: https://www.ubuntustudio.org/2026/07/ubuntu-studio-25-10-has-reached-end-of-life-eol/
+
+As of July 9, 2026, all flavors of Ubuntu 25.10, including Ubuntu Studio 25.10 (“Questing Quokka”), have reached End-of-Life (EOL). There are no more updates or security fixes for 25.10.
+
+If you are still running 25.10, back up your files and upgrade to [Ubuntu Studio 26.04.1 LTS](../../../download/#lts).
+
+### Ubuntu Studio's Transition: New Website and Wiki Updates (2026-05-10)
+Source: https://www.ubuntustudio.org/2026/05/ubuntu-studios-new-home-whats-changing-and-why/
+
+Ubuntu Studio’s web presence has been spread across several Canonical-hosted systems for a long time: the main website on an old Canonical web server, the Ubuntu Community Help Wiki at `help.ubuntu.com/community/UbuntuStudio`, and the Ubuntu Developer Wiki at `wiki.ubuntu.com/UbuntuStudio`. Those platforms served their purpose, but each had become a poor fit for how the project actually works today.
+
+## What’s Moving
+
+**The main Ubuntu Studio website** has already moved away from Canonical hosting and onto its current home. That move was driven by necessity: Canonical shut down the old web server that had hosted the site, so Ubuntu Studio needed a new home for its primary web presence. This has been a mostly transparent process and most users would never have noticed a difference.
+
+**The Community Help Wiki** — the place where users have always gone to find answers about audio configuration, hardware support, the Audio Handbook, and getting started with Ubuntu Studio — is being mirrored and maintained directly on ubuntustudio.org at `/help/`. Every page you’re used to is coming with us: the Pro Audio Intro, the Ubuntu Studio Audio Handbook and all its chapters, the FAQ, hardware support information, terminal basics, troubleshooting guides, and community information. Most of this is outdated now, and we need help to bring it up to modernization.
+
+**The Developer Wiki** — home to the team’s internal processes, release planning, testing documentation, artwork resources, and packaging and development notes — is moving to ubuntustudio.org at `/wiki/`. The full section structure is preserved: Testing, PR & Support, Artwork, Packaging/Development, Documentation, and Organization are all there. This information is also outdated.
+
+## Why Now
+
+The website move and the wiki move do not have exactly the same origin.
+
+For the main website, the trigger was straightforward: Canonical shut down the old web server that hosted it. Ubuntu Studio had to move the site in order to keep a public home on the web.
+
+For the help and developer wikis, the issue was the editing experience and maintenance burden. The old MoinMoin-based wiki workflow is cumbersome, slow, and awkward to work with. Its markup is not standard Markdown, which makes editing, reviewing, and migrating content more difficult than it should be. Over time, that friction made it harder to keep pages current, fix outdated instructions, and encourage casual contributors to improve documentation.
+
+Meanwhile, ubuntustudio.org has been running on WordPress for some time, and the team has been using GitHub for development work. By routing our documentation through a GitHub repository — using the Git it Write plugin to publish markdown directly to WordPress — we get something we’ve never really had before: a documentation workflow that fits naturally alongside our other development work. Pull requests, issue tracking, version history, and a low barrier to entry for new contributors all come with it.
+
+## What This Means for Contributors
+
+If you’ve ever wanted to fix something on the old wiki and been put off by the process, this is your opening. The content lives in a [public GitHub repository](https://github.com/UbuntuStudio-Official/ubuntustudio-website). Find the file, fix the text, open a pull request. That’s it.
+
+The content is organized into buckets that map to the old wiki structure:
+
+- `help/content/support/` — support pages (FAQ, hardware, audio configuration, etc.)
+- `help/content/handbook/` — the Audio Handbook and Pro Audio Intro
+- `help/content/community/` — IRC, mailing lists, joining the team
+- `help/content/reference/` — resources, links, wiki guide
+- `wiki/content/ubuntu-studio/` — developer wiki pages
+
+If you’re editing a page that has outdated information, and there’s plenty of it, particularly around the old PulseAudio/JACK workflow that predates PipeWire — this is the place to update it.
+
+## What Isn’t Changing
+
+The old wiki pages at `help.ubuntu.com` and `wiki.ubuntu.com` aren’t going anywhere immediately. Canonical maintains those as part of Ubuntu infrastructure, and they’ll continue to exist. Our goal isn’t to break any existing bookmarks or search results, it’s to have a home where we can keep things current.
+
+We’re also not rewriting the documentation wholesale. The content of the mirrored pages is as faithful to the originals as it can be, with updates where the old guidance referred to software or workflows that no longer apply to current Ubuntu Studio releases.
+
+## Where to Find Everything
+
+- Help pages: [ubuntustudio.org/help/](/help/)
+- Developer wiki: [ubuntustudio.org/wiki/](https://wiki.ubuntu.com/Ubuntu_Studio)
+- GitHub repository: [github.com/UbuntuStudio-Official/ubuntustudio-website](https://github.com/UbuntuStudio-Official/ubuntustudio-website)
+
+If you find something wrong, missing, or out of date — open a pull request, or file an issue and let the team know.
+
+### Discover Ubuntu Studio 26.04 LTS: Key Features & Improvements (2026-04-23)
+Source: https://www.ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/
+
+The Ubuntu Studio team is pleased to announce Ubuntu Studio 26.04 LTS, code-named “Resolute Raccoon.” This marks Ubuntu Studio’s 38th release.
+
+This Long-Term Support (LTS) release is supported for 3 years, through April 2029.  
+An Ubuntu Studio LTS arrives once every two years. This is more than a routine update: it is a long-horizon milestone for creators, educators, studios, and production systems that prioritize dependability.
+
+This release reflects months of development, packaging, design, testing, and community feedback, all focused on making Ubuntu Studio production-ready from first boot.  
+Whether you record music, edit video, design graphics, or publish layouts, the goal is simple: stay out of your way and let your creativity lead. That shows up in practical improvements across this release, from desktop layout choice and modernized setup tools to updated defaults and day-to-day polish.
+
+For full technical details, known issues, and upgrade instructions, please see the [Ubuntu Studio 26.04 LTS Release Notes](https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/).
+
+You can download Ubuntu Studio 26.04 LTS from the [download page](/download/).
+
+## Why This LTS Is Special
+
+- You can trace a clear through-line across recent LTS cycles: [20.04 LTS](/2020/04/ubuntu-studio-20-04-lts-released/) was the last Xfce-based LTS and set up the desktop transition, [22.04 LTS](/2022/04/ubuntu-studio-22-04-lts-released/) stabilized the Plasma era, and [24.04 LTS](/2024/04/ubuntu-studio-24-04-lts-released/) introduced the new Subiquity/Flutter installer generation and PipeWire 1.0 maturity.
+- Ubuntu Studio 26.04 LTS builds on that foundation with practical workflow improvements instead of a single marquee feature: three selectable desktop layouts, fully rewritten Installer and Audio Configuration tools (Python with GTK4 and Qt6 frontends), and broader translation coverage.
+- It also brings forward ideas that were future-looking in earlier cycles, especially minimal-install flexibility and easier post-install workflow selection, while adding production-focused updates like FFADO support, easier PipeWire tuning, and new default additions such as Loopino and Plasma PipeWire Settings.
+- As with prior Ubuntu Studio LTS releases, this cycle carries a three-year support window, through April 2029.
+
+## Major Highlights
+
+### Three desktop layouts, one familiar home
+
+This release includes three selectable desktop layouts:
+
+- The classic Ubuntu Studio top-panel layout
+- A macOS-like layout with global menu and dock
+- A Windows-like bottom-panel layout
+
+Creators coming from different platforms get a familiar starting point and a faster path to feeling at home.
+
+The default layout for new installs was selected by community vote. For background on the design direction, see [Coming to 26.04 LTS: Three Layouts](/2025/12/coming-to-26-04-lts-three-layouts/).
+
+### Installer and configuration tools modernized
+
+[Ubuntu Studio Installer](/help/ubuntu-studio-installer/) and [Ubuntu Studio Audio Configuration](/help/audio-configuration/) were completely rewritten, with modern interfaces and desktop-aware behavior.
+
+This is more than a visual refresh. Both tools were rebuilt from the ground up in Python with dual GTK4 and Qt6 frontends, and automatically select the interface that best matches your desktop environment.
+
+Internationalization also took a major leap forward: both tools now include translations across 21 languages, helping more creators configure their systems comfortably in their preferred language.
+
+### Audio production gets more powerful
+
+[Ubuntu Studio Audio Configuration](/help/audio-configuration/) now includes built-in support for FFADO FireWire devices and simpler PipeWire tuning through menus instead of manual entry.
+
+For musicians and engineers using professional FireWire interfaces, FFADO support improves compatibility with legacy-but-still-essential studio hardware without extra manual setup.
+
+PipeWire sample-rate and buffer controls are now easier to access and adjust quickly, making low-latency tuning far more approachable for both new and experienced users.
+
+### Better defaults for creators
+
+VLC is now the default media player, offering broad format compatibility and a familiar, dependable playback experience for day-to-day media review.
+
+[vmpk](https://launchpad.net/ubuntu/+source/vmpk) now replaces jack-keyboard, giving MIDI-focused users a more modern and flexible virtual keyboard workflow.
+
+### More quality-of-life improvements across the release
+
+Beyond the headline features, this release includes several practical improvements that make daily use smoother:
+
+- Live sessions now inhibit lock screen/screensaver to prevent interruptions during testing or demos
+- SDDM and splash visuals were refined for a cleaner login and boot experience
+- Desktop menus include translation coverage improvements
+- Theme metadata updates improve Plasma 6 compatibility and consistency
+- Key workflow tools were substantially updated, including QPrompt, RaySession, and Patchance
+
+## New in 26.04 LTS
+
+- Three selectable desktop layouts with community-voted default
+
+- Rewritten Installer and Audio Configuration tools with expanded language support.
+
+- Improved audio workflow controls, including FFADO support and easier PipeWire tuning
+
+- New packages:
+
+  - **[Loopino](https://launchpad.net/ubuntu/+source/loopino)** — A lightweight creative audio sampler with drag-and-drop sample loading, on-the-fly recording, a full ADSR envelope, filters, and effects. Available as a standalone application, CLAP plugin, and VST2 plugin, making it a flexible addition to any audio production workflow.
+
+  - **[DistroAV](https://launchpad.net/ubuntu/+source/distroav)** — Formerly known as obs-ndi, DistroAV brings NDI (Network Audio/Video) support to OBS Studio, enabling high-quality, low-latency multi-track audio and video streaming over a local network. A natural fit for live streaming and networked A/V production setups. Not installed by default; install it by running `sudo apt install distroav` in a terminal.
+
+  - **[snd-hdspe](https://launchpad.net/ubuntu/+source/snd-hdspe)** — An updated ALSA kernel driver for RME HDSPe PCIe sound cards (MADI, AES, RayDAT, AIO, and AIO Pro). This maintained fork of the original driver brings compatibility with newer kernels and expands hardware control through standard ALSA interfaces, giving professional RME users a reliable path forward. Not installed by default; if you have supported RME hardware, install it by running `sudo apt install alsa-hdspe-dkms` in a terminal.
+
+  - **[Plasma PipeWire Settings](https://launchpad.net/ubuntu/+source/plasma-pipewire-settings)** — A KDE Plasma 6 panel widget for adjusting PipeWire quantum and sample rate on the fly, without touching configuration files. It is included by default and shown in the system tray by default, pairing with Ubuntu Studio Audio Configuration so the most common adjustments are always within reach.
+
+  - **[Plasma Window Title Applet](https://launchpad.net/ubuntu/+source/plasma-window-title-applet)** — A Plasma 6 panel applet that displays the active window title. Used in the macOS-like desktop layout to complete the global-menu experience.
+
+- Notable package changes:
+
+  - **[Skanpage](https://launchpad.net/ubuntu/+source/skanpage)** replaces Skanlite for scanning, offering multi-page document scanning and straightforward saving to common formats.
+
+  - **[rubberband-lv2](https://launchpad.net/ubuntu/+source/rubberband)** replaces rubberband-ladspa, providing high-quality time-stretching and pitch-shifting as an LV2 plugin aligned with the broader move away from LADSPA.
+
+  - Minimal installation workflow with modular post-install creative tool selection
+
+- Quality-of-life polish across live session behavior, translations, and desktop consistency
+
+## Minimal Install: Your Studio, Your Way
+
+One topic we often see in community discussions is package “bloat”: some users want everything preinstalled, while others prefer to start lean and add tools only as needed.
+
+Both approaches are fully supported.
+
+If you want a lightweight starting point, choose the minimal install option during installation. This option has been available since 24.10. You will get the Ubuntu Studio desktop experience, theming, and core configuration, then add only the workflows you want using [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) (audio, video, graphics, photography, and publishing).
+
+If you want a complete creative workstation out of the box, the full install remains available.
+
+You can also start from any [official Ubuntu flavor](https://ubuntu.com/download/flavours) and add Ubuntu Studio workflows without reinstalling.
+
+## Special Notes
+
+The Ubuntu Studio 26.04 LTS disk image (ISO) exceeds 4 GB and cannot be reliably written to some file systems such as FAT32, and may not be readable when burned to a standard DVD.
+
+We recommend using a compatible file system for downloads and [creating a bootable USB stick](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu).
+
+Minimum installation media requirements:
+
+- Dual-Layer DVD or 8 GB USB drive
+
+Release images are available [here](https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/).
+
+## Featured Creative Apps
+
+Ubuntu Studio 26.04 LTS ships with a strong cross-discipline toolkit for creators working in audio, video, graphics, and publishing.
+
+Highlights include:
+
+- Blender 5.0.1
+- Kdenlive 25.12.3
+- Krita 6.0.1
+- GIMP 3.2.2
+- Ardour 9.0.0
+- OBS Studio 32.1.0
+
+For the complete software version list and source package references, see the [release notes](https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/).
+
+Whether your work is audio engineering, filmmaking, digital painting, motion graphics, podcasting, or publishing, the full Ubuntu Studio stack is ready to support it.
+
+## Upgrade Notes
+
+Upgrades from Ubuntu Studio 25.10 are expected to be enabled shortly after release. Upgrades from Ubuntu Studio 24.04 LTS are expected to be enabled with the release of 26.04.1 LTS in August 2026.
+
+Detailed upgrade instructions are available in the [release notes](https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/).
+
+## Known Issues
+
+Ubuntu Studio shares KDE Plasma and core Ubuntu components with other Ubuntu flavors. Some known issues overlap with Kubuntu and Ubuntu:
+
+- [Kubuntu release notes](https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/Kubuntu)
+- [Ubuntu release notes](https://documentation.ubuntu.com/release-notes/26.04/)
+
+Additionally, on first login for a newly created user, a reboot prompt for applying audio-production group configuration is expected behavior (tracked at [Launchpad bug \#2063899](https://launchpad.net/bugs/2063899)).
+
+## Thank You
+
+Ubuntu Studio is built by a volunteer community of developers, testers, artists, translators, documenters, and users. Thank you to everyone who tested pre-releases, reported bugs, submitted improvements, and helped shape this LTS.
+
+### In Memory of Steve Langasek
+
+We want to give special recognition to Steve Langasek, who passed away in January 2025.
+
+Known to many as vorlon, Steve’s impact on Ubuntu, Debian, Ubuntu Studio, and the wider Linux community is difficult to overstate. His work, guidance, and support helped countless contributors and projects over many years.
+
+In Ubuntu community tributes, he has been remembered as “a great mind, mentor and conscience.” If you have not read it yet, [Remembering and thanking Steve Langasek](https://discourse.ubuntu.com/t/remembering-and-thanking-steve-langasek/52665) is a powerful reflection on his legacy.
+
+For this cycle in particular, Steve was responsible for the codename “Resolute Raccoon,” as noted during the community codename activity at [Guess the release 26.04 – R](https://discourse.ubuntu.com/t/guess-the-release-26-04-r/61559). We are honored to carry that name in this release and dedicate this moment of thanks to his memory.
+
+### Contributors
+
+Special thanks this cycle go to many familiar contributors from prior releases, including:
+
+- **Eylul Dogruel**: artwork and visual design
+- **Ross Gammon**: upstream Debian development and testing
+- **Sebastien Ramacher**: upstream Debian development
+- **Dennis Braun**: upstream Debian development
+- **Rik Mills**: Plasma and Kubuntu collaboration
+- **Scarlett Moore**: Plasma and Kubuntu collaboration
+- **Aaron Rainbolt**: Plasma and Kubuntu collaboration
+- **Michael Mikowski**: Plasma and Kubuntu collaboration
+- **Len Ovens**: testing and workflow insight, support and help
+- **Mauro Gaspari**: tutorials, promotion, and documentation
+- **Utkarsh Gupta**: Ubuntu Release Team support and collaboration
+- **Florent “Skia” Jacquet**: Ubuntu Release Team support and collaboration
+- **Michael Hudson-Doyle**: Ubuntu Release Team support and collaboration
+- **Erich Eickmeyer**: project leadership, packaging, and direction
+
+And to everyone in the Ubuntu Studio community: thank you for your trust, your feedback, your patience, and your passion.
+
+## Support Ubuntu Studio
+
+Ubuntu Studio is built by volunteers, but volunteer work still comes with real costs.
+
+As outlined in [Ubuntu Studio Needs Donations](https://discourse.ubuntu.com/t/ubuntu-studio-needs-donations/80295), the project is now covering additional monthly expenses due to a web hosting provider change. This release cycle also included a large amount of development work, including fixing long-standing bugs and rewriting both Ubuntu Studio Installer and Ubuntu Studio Audio Configuration from the ground up.
+
+If Ubuntu Studio helps your creative work, your teaching, your studio, or your community, please consider supporting the project financially. Donations help keep the infrastructure running and make it easier to keep improving the tools, packaging, and user experience that go into each release.
+
+You can support Ubuntu Studio here:
+
+[https://ubuntustudio.org/contribute/](/get-involved/)
+
+## Get Involved
+
+Ubuntu Studio is a community project driven by volunteers. If you would like to contribute your time through packaging, documentation, testing, user support, or promotion, we would love your help:
+
+[https://ubuntustudio.org/contribute/](/get-involved/)
+
+### Ubuntu Studio 26.04 LTS Beta Released (2026-03-26)
+Source: https://www.ubuntustudio.org/2026/03/ubuntu-studio-26-04-lts-beta-released/
+
+The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 26.04 LTS, codenamed “Resolute Raccoon”.
+
+While this beta is reasonably free of any showstopper installer bugs, you will find some bugs within. This image is, however, mostly representative of what you will find when Ubuntu Studio 26.04 LTS is released on April 17, 2026.
+
+**As an LTS release, Ubuntu Studio 26.04 will be supported for 3 years until April 2029.** We encourage everyone to try this image and report bugs to improve our final release.
+
+## Special Notes {#special-notes}
+
+The Ubuntu Studio 26.04 LTS disk image (ISO) exceeds 4 GB and cannot be downloaded to some file systems such as FAT32 and may not be readable when burned to a DVD. For this reason, we recommend downloading to a compatible file system. When creating a boot medium, we recommend [creating a bootable USB stick](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview) with the ISO image or burning to a Dual-Layer DVD.
+
+Images can be obtained from this link: <https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/beta/>
+
+Full updated information, including Upgrade Instructions, are available in the [Release Notes](https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/).
+
+Please note that upgrading from 24.04 LTS before the release of 26.04.1, due August 2026, is unsupported.
+
+## Only Install What You Need {#only-install-what-you-need}
+
+A common piece of feedback we hear is that people prefer to start with a lean base and install only the tools they actually use, rather than getting an overwhelming number of pre-installed packages. We hear you.
+
+Ubuntu Studio includes a **minimal install** option in the installer, and has since 24.10! This gives you the Ubuntu Studio desktop experience: the theme, the audio configuration and the optimized settings without the full suite of creative applications. From there, you can use **Ubuntu Studio Installer** to add exactly the workflows you want: audio, graphics, video, photography, or publishing; à la carte.
+
+Alternatively, if you’re already running Kubuntu, Ubuntu, Lubuntu, Xubuntu, or any other [official Ubuntu flavor](https://ubuntu.com/desktop/flavours), you don’t have to reinstall at all. Just install the [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) package and pick the components you need. This has always been an option, but we want to make sure everyone knows about it.
+
+The full install remains available for those who want a complete creative workstation out of the box, and that’s a perfectly valid choice too.
+
+## New Features This Release {#new-features-this-release}
+
+This is an LTS release, which means stability and polish have been the primary focus. That said, there’s a lot that’s new and improved since 24.04 LTS.
+
+- **Three Desktop Layouts:** As [previously announced](/2025/12/coming-to-26-04-lts-three-layouts/), Ubuntu Studio 26.04 LTS now ships with three selectable desktop layouts: the classic Ubuntu Studio top panel, a macOS-like layout with a global menu and bottom dock, and a new Windows 10-like bottom panel layout. This gives users coming from any platform a familiar starting point.
+- **By Popular Vote:** Our community decided in a vote on Ubuntu Discourse to make the bottom panel (traditional) layout the default. The classic top panel remains as an alternate look-and-feel theme.
+- **Ubuntu Studio Installer and Audio Configuration completely rewritten:** Both tools have been rewritten from scratch in Python with dual GTK4 and Qt6 UI backends. The application automatically detects your desktop environment and launches the appropriate interface. Ubuntu Studio Audio Configuration now includes FFADO support for FireWire audio devices and PipeWire buffer/sample-rate configuration via dropdown menus instead of text entry. Both tools include translations for 21 languages.
+- **New Borealis sound theme** replaces the Ocean sound theme. This is the sound theme Ubuntu Studio used clear back in the early (7.10 Gutsy Gibbon) days, and now it’s back!
+- **Live session improvements:** The screensaver and lock screen are now inhibited during the entire live session, fixing a long-standing annoyance where the screen would lock and prompt for a non-existent password.
+- **Loopino** is a new lightweight audio sampler plugin (LV2/CLAP/VST2) for loading, trimming, and looping audio files with drag-and-drop support and on-the-fly recording.
+- **Plasma PipeWire Settings** is a new Plasma applet for managing PipeWire configuration directly from the system tray.
+- **snd-hdspe** is a new DKMS kernel driver for RME HDSPe MADI, AES, RayDAT, AIO, and AIO Pro PCIe sound cards, available in the repositories for those who need it.
+- **DistroAV** (formerly OBS-NDI) is now available in the repositories for network audio/video in OBS Studio using NDI technology.
+- **PipeWire** continues to improve with every release and remains the default audio server.
+
+## Major Package Upgrades {#major-package-upgrades}
+
+- OBS Studio version 32.1.0
+- FreeShow version 1.5.9 (snap)
+- QPrompt version 2.0.1
+- RaySession version 0.17.4
+- Patchance version 1.3.2
+- Geonkick version 3.7.0
+- BChoppr version 1.12.8
+- harpwise version 6.34.4
+- blender version 5.0.1
+
+There are many other improvements, too numerous to list here. We encourage you to look around the freely-downloadable ISO image.
+
+## Known Issues {#known-issues}
+
+- There is a minor cosmetic issue in the splash screen when transitioning from the install session to the live desktop session when running the .iso image in that it shows the default KDE Plasma splash as opposed to the Ubuntu Studio splash. This does not occur after installation, and is corrected in later builds.
+- You will be prompted, upon first login of any new user, to reboot to apply proper audio configurations for audio production. This is intentional and is a workaround for the installer’s inability to [configure the first user as part of the “audio” group or for new users to be added to the audio group automatically.](https://launchpad.net/bugs/2063899)
+- Official Ubuntu Studio release notes can be found at <https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/>
+- Further known issues, mostly pertaining to the desktop environment, can be found at <https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/Kubuntu>
+- Additionally, the main Ubuntu release notes contain more generic issues: <https://discourse.ubuntu.com/t/resolute-raccoon-release-notes/>
+
+## How You Can Help {#how-you-can-help}
+
+Please test using the test cases on [https://iso.qa.ubuntu.com](https://iso.qa.ubuntu.com/). All you need is a [Launchpad](https://launchpad.net/) account to get started.
+
+Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/get-involved/) to see how you can contribute financially (options are also in the sidebar).
+
+## Frequently Asked Questions {#frequently-asked-questions}
+
+**Q: Does Ubuntu Studio contain snaps?** A: Yes. Mozilla’s distribution agreement with Canonical changed, and Ubuntu was forced to no longer distribute Firefox in a native .deb package. We have found that, after numerous improvements, Firefox now performs just as well as the native .deb package did.
+
+Thunderbird is also a snap in order for the maintainers to get security patches delivered faster. This is done by the Thunderbird team in cooperation with Canonical.
+
+Additionally, FreeShow is an Electron-based application. Electron-based applications cannot be packaged in the Ubuntu repositories in that they cannot be packaged in a traditional Debian source package. While such apps do have a build system to create a .deb binary package, it circumvents the source package build system in Launchpad, which is required when packaging for Ubuntu. However, Electron apps also have a facility for creating snaps, which can be uploaded and included. Therefore, for FreeShow to be included in Ubuntu Studio, it had to be packaged as a snap.
+
+Also, to keep theming consistent, all included themes are snapped in addition to the included .deb versions so that snaps stay consistent with our themes.
+
+We are working with Canonical to make sure that the quality of snaps goes up with each release, so we please ask that you give snaps a chance instead of writing them off completely.
+
+**Q: If I install this Beta release, will I have to reinstall when the final release comes out?** A: No. If you keep it updated, your installation will automatically become the final release.
+
+**Q: Will you make an ISO with {my favorite desktop environment}?** A: To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio — which does *not* convert that flavor to Ubuntu Studio but adds its benefits.
+
+**Q: What if I don’t want all these packages installed on my machine?** A: See the “Only Install What You Need” section above. Use the minimal install option and then add only the workflows you want with Ubuntu Studio Installer.
+
+### Ubuntu Studio 25.04 Has Reached End-Of-Life (EOL) (2026-01-16)
+Source: https://www.ubuntustudio.org/2026/01/ubuntu-studio-25-04-has-reached-end-of-life-eol/
+
+As of January 15, 2026, all flavors of Ubuntu 25.04, including Ubuntu Studio 25.04, codenamed “Plucky Puffin”, have reached end-of-life (EOL). There will be no more updates of any kind, including security updates, for this release of Ubuntu.
+
+If you have not already done so, please upgrade to Ubuntu Studio 25.10 via the instructions [provided here](https://discourse.ubuntu.com/t/ubuntu-studio-25-10-release-notes/67578#p-175511-upgrading-to-ubuntu-studio-2510-5). If you do not do so as soon as possible, you will lose the ability without additional advanced configuration.
+
+No single release of any operating system can be supported indefinitely, and Ubuntu Studio has no exception to this rule.
+
+Interim Ubuntu releases, meaning those that are between the Long-Term Support releases, are supported for 9 months and users are expected to upgrade after every release with a 3-month buffer following each release.
+
+Long-Term Support releases are identified by an even numbered year-of-release and a month-of-release of April (04). Hence, the most recent Long-Term Support release is 24.04 (YY.MM = 2024.April), and the next Long-Term Support release will be 26.04 (2026.April). LTS releases for official Ubuntu flavors (not Desktop or Server which are supported for five years) are three years, meaning LTS users are expected to upgrade after every LTS release with a one-year buffer.
+
+### Coming to 26.04 LTS: Three Layouts (2025-12-11)
+Source: https://www.ubuntustudio.org/2025/12/coming-to-26-04-lts-three-layouts/
+
+## Xfce Legacy
+
+A lot of people have asked us why Ubuntu Studio comes with a panel on top as the default. For that, it’s a simple answer: Legacy.
+
+When Ubuntu Studio 12.04 LTS (Precise Pangolin) released over 13 years ago, it was released with a top panel by default as that was the default for our desktop envirionment: Xfce.
+
+Fast-forward eight years to 20.10 and Xfce was no longer our default desktop environment: we had switched to KDE’s Plasma Desktop. Plasma has a bottom panel by default, similar to Windows. However, to ease the transition for our long-time users, we kept the panel on top by default, resizing it to be similar to the default top panel of Xfce.
+
+<figure></figure>
+
+## A macOS-Like Layout
+
+With 25.10’s release, we included an additional layout: two panels. One panel is on top with a global menu, and the bottom contains some default applications, a trash can, and a full-screen application launcher. This is a way to feel familiar to those with a similar layout from where they may be coming from, being an operating system for creativity: macOS.
+
+## Familiarity and Traditionalism: Windows-like Layout
+
+Starting with 26.04 LTS, we’ll also include one more layout: a bottom, Windows 10-like layout. This is to ease the transition for those coming from Windows, and due to popular request and reports.
+
+## Should We Change The Default?
+
+It has been 13 years since we defaulted to a top panel, but is that the right idea anymore?
+
+Right now, on the Ubuntu Discourse, [we have a poll](https://discourse.ubuntu.com/t/coming-to-ubuntu-studio-26-04-lts-three-layouts/) to decide if we should change the default layout starting with 26.04 LTS. This will not affect layouts for anyone upgrading from a prior release, but only new installations or new users going forward.
+
+If you would like to participate in the poll, [head on over to the Ubuntu Discourse and cast a vote](https://discourse.ubuntu.com/t/coming-to-ubuntu-studio-26-04-lts-three-layouts/)!

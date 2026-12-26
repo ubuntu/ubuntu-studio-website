@@ -1,0 +1,96 @@
+# Ubuntu Studio
+
+> A free and open operating system for creative people. Official community-maintained Ubuntu flavor preconfigured for audio, video, graphics, photography, and publishing with KDE Plasma and PipeWire.
+
+Full single-file reference (all docs, software catalog, releases, workflow guides, release notes, and recent news): https://www.ubuntustudio.org/llms-full.txt
+
+## Key Facts
+
+- Official website: https://www.ubuntustudio.org/
+- Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
+- Audio stack: PipeWire low-latency audio, configured via Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
+- Windows VST/CLAP audio plugins: not pre-installed; can be run with vstbridge or yabridge (see FAQ)
+- Project co-leads: Eylul Dogruel and Viktor Pashaiev
+- Support and community: Ubuntu Discourse (https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187), Matrix (#ubuntustudio:matrix.org and #ubuntustudio-devel:ubuntu.com), Mailing List (https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users)
+- Source code and bugs: GitHub (https://github.com/UbuntuStudio-Official), Launchpad (https://launchpad.net/ubuntustudio)
+- RSS feed: https://www.ubuntustudio.org/feed/
+- Note on archived docs: The Audio Handbook under https://www.ubuntustudio.org/help/audio-handbook/ is archived documentation from 2018 and is no longer updated.
+
+## Current Releases
+
+- Ubuntu Studio 26.04.1 LTS (Resolute Raccoon): Recommended Long-Term Support release, supported until April 2029 (3 years). Release notes: https://www.ubuntustudio.org/ubuntu-studio-26-04-lts-release-notes/
+- Ubuntu Studio 26.10 (Stonking Stingray): Latest interim release, supported until July 2027 (9 months). Release notes: https://www.ubuntustudio.org/ubuntu-studio-26-10-release-notes/
+- Ubuntu Studio 24.04 LTS (Noble Numbat): Previous LTS release, supported until April 2027. Release notes: https://www.ubuntustudio.org/ubuntu-studio-24-04-lts-release-notes/
+- Ubuntu Studio 27.04: Next release currently in development.
+- Ubuntu Studio 25.10: Reached end of life; users should upgrade to a supported release.
+
+## Core Pages
+
+- [Download](https://www.ubuntustudio.org/download/): Direct ISO downloads, torrents, checksums, and release support dates.
+- [Features & App Tour](https://www.ubuntustudio.org/features/): Included creative applications across Audio, Graphics, Video, Photography, and Publishing.
+- [Help & Support](https://www.ubuntustudio.org/help/): Documentation, community support channels, and troubleshooting.
+- [News](https://www.ubuntustudio.org/news/): Release announcements, end-of-life notices, and project updates.
+- [Get Involved](https://www.ubuntustudio.org/get-involved/): How to contribute to testing, packaging, documentation, and artwork.
+- [Contributors](https://www.ubuntustudio.org/get-involved/contributors/): Past project leads and community contributors.
+
+## Help & Documentation
+- [Frequently Asked Questions](https://www.ubuntustudio.org/help/faq/): Short answers about versions, installing, audio, and hardware.
+- [Getting Started](https://www.ubuntustudio.org/help/getting-started/): From download to your first project in five steps.
+- [Ubuntu Studio Audio Configuration](https://www.ubuntustudio.org/help/audio-configuration/): How PipeWire works, which audio interfaces work, and how to fix clicks and crackling.
+- [Make a Bootable USB Stick](https://www.ubuntustudio.org/help/bootable-usb/): Put Ubuntu Studio on a USB stick from Windows, macOS, or Ubuntu.
+- [Install Ubuntu Studio](https://www.ubuntustudio.org/help/install/): Install Ubuntu Studio from your USB stick, step by step.
+- [Ubuntu Studio Installer](https://www.ubuntustudio.org/help/ubuntu-studio-installer/): Add Ubuntu Studio apps to Ubuntu or another flavor you already use.
+
+## Development (Synced from Ubuntu Wiki)
+- [Development](https://www.ubuntustudio.org/get-involved/development/): Release planning, testing, and team resources.
+- [Ubuntu Studio 27.04](https://www.ubuntustudio.org/get-involved/development/next-release/): Release date, schedule, and images to test.
+- [Roadmap](https://www.ubuntustudio.org/get-involved/development/roadmap/): Dates and tasks for the next release.
+- [27.04 Highlights](https://www.ubuntustudio.org/get-involved/development/highlights/): What is changing in the next release.
+- [ISO Testing Guide](https://www.ubuntustudio.org/get-involved/development/testing/): How to test daily images and report results.
+- [Access & Resources](https://www.ubuntustudio.org/get-involved/development/access/): Launchpad teams, repositories, PPAs, and channels.
+
+## Workflow Guides
+- [Ubuntu Studio for Audio Engineers](https://www.ubuntustudio.org/ubuntu-studio-for-audio-engineers/): Record, edit, mix, and master with Ardour and other free tools on a system set up for low-latency audio.
+- [Ubuntu Studio for Graphic Artists](https://www.ubuntustudio.org/ubuntu-studio-for-graphic-artists/): Paint, draw, animate, and work in 3D with Krita and other free tools that come with Ubuntu Studio.
+- [Ubuntu Studio for Houses of Worship](https://www.ubuntustudio.org/ubuntu-studio-for-houses-of-worship/): Free tools for music, song lyrics on screen, sound, livestreams, and printed materials in your community.
+- [Ubuntu Studio for Musicians](https://www.ubuntustudio.org/ubuntu-studio-for-musicians/): Write, record, and mix your own music with Ardour and other free apps that are ready from the first boot.
+- [Ubuntu Studio for Photographers](https://www.ubuntustudio.org/ubuntu-studio-for-photographers/): Import, sort, develop RAW files, retouch, and print your photos with free apps in Ubuntu Studio.
+- [Ubuntu Studio for Publishers](https://www.ubuntustudio.org/ubuntu-studio-for-publishers/): Write, lay out, and publish books, magazines, e-books, and sheet music with free apps in Ubuntu Studio.
+- [Ubuntu Studio for Recording Studios](https://www.ubuntustudio.org/ubuntu-studio-for-recording-studios/): Run recording sessions, edit, and mix in one room or several with Ardour and other free tools.
+- [Ubuntu Studio for Video Production](https://www.ubuntustudio.org/ubuntu-studio-for-video-production/): Plan, shoot, edit, animate, and stream video with Kdenlive and other free tools in Ubuntu Studio.
+
+## Release Notes
+- [Ubuntu Studio 26.10 Release Notes](https://www.ubuntustudio.org/ubuntu-studio-26-10-release-notes/): Release notes, highlights, package versions, upgrade instructions, and known issues for Ubuntu Studio 26.10 (Stonking Stingray).
+- [Ubuntu Studio 26.04 LTS Release Notes](https://www.ubuntustudio.org/ubuntu-studio-26-04-lts-release-notes/): Release notes, highlights, package versions, upgrade instructions, and known issues for Ubuntu Studio 26.04 LTS (Resolute Raccoon).
+- [Ubuntu Studio 24.10 Release Notes](https://www.ubuntustudio.org/ubuntu-studio-24-10-release-notes/): What is new in Ubuntu Studio 24.10, how to install or upgrade, and known issues. This release is no longer supported.
+- [Ubuntu Studio 24.04 LTS Release Notes](https://www.ubuntustudio.org/ubuntu-studio-24-04-lts-release-notes/): What is new in Ubuntu Studio 24.04 LTS, how to install or upgrade, and known issues.
+- [Ubuntu Studio 23.10 Release Notes](https://www.ubuntustudio.org/ubuntu-studio-23-10-release-notes/): What is new in Ubuntu Studio 23.10, how to install or upgrade, and known issues. This release is no longer supported.
+- [Ubuntu Studio 23.04 Release Notes](https://www.ubuntustudio.org/ubuntu-studio-23-04-release-notes/): What is new in Ubuntu Studio 23.04, how to install or upgrade, and known issues. This release is no longer supported.
+- [Ubuntu Studio 22.10 Release Notes](https://www.ubuntustudio.org/ubuntu-studio-22-10-release-notes/): What is new in Ubuntu Studio 22.10, how to install or upgrade, and known issues. This release is no longer supported.
+- [Ubuntu Studio 22.04.2 LTS Release Notes](https://www.ubuntustudio.org/ubuntu-studio-22-04-lts-release-notes/): What is new in Ubuntu Studio 22.04 LTS, how to install or upgrade, and known issues. This release is no longer supported.
+
+## Recent News
+- [Ubuntu Studio: New Co-Leads and 27.04 Plans](https://www.ubuntustudio.org/2026/12/new-co-leads-and-27-04-plans/) (2026-12-21): Ubuntu Studio continues forward with a new co-lead team - Eylul Dogruel and Viktor Pashaiev - building on Erich Eickmeyer's 8 years of leadership. Ubuntu Studio 27.04 stays on KDE Plasma and PipeWire with a focus on stability, bug fixes, and hearing directly from creators.
+- [Ubuntu Studio 26.10 released](https://www.ubuntustudio.org/2026/10/ubuntu-studio-26-10-released/) (2026-10-15): Ubuntu Studio 26.10 “Stonking Stingray” is out with 9 months of support until July 2027.
+- [Ubuntu Studio 26.10 beta released](https://www.ubuntustudio.org/2026/10/ubuntu-studio-26-10-beta-released/) (2026-10-01): Beta testing announcement and highlights for the 26.10 cycle.
+- [“Bullet-Proof” KDE Initiative: How Ubuntu Studio Benefits](https://www.ubuntustudio.org/2026/09/bullet-proof-kde-initiative-how-ubuntu-studio-benefits/) (2026-09-01): How long-term KDE Plasma stability improvements directly benefit Ubuntu Studio 26.04 LTS.
+- [Ubuntu Studio 25.10 has reached end of life](https://www.ubuntustudio.org/2026/07/ubuntu-studio-25-10-has-reached-end-of-life-eol/) (2026-07-09): Ubuntu Studio 25.10 no longer receives updates; users should upgrade to 26.04 LTS.
+- [Ubuntu Studio's Transition: New Website and Wiki Updates](https://www.ubuntustudio.org/2026/05/ubuntu-studios-new-home-whats-changing-and-why/) (2026-05-10): The website has a new home, and the help pages are moving off the old Canonical-hosted wikis. Here is what changes and why.
+- [Discover Ubuntu Studio 26.04 LTS: Key Features & Improvements](https://www.ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/) (2026-04-23): Ubuntu Studio 26.04 LTS “Resolute Raccoon” is out, with 3 years of support until April 2029.
+- [Ubuntu Studio 26.04 LTS Beta Released](https://www.ubuntustudio.org/2026/03/ubuntu-studio-26-04-lts-beta-released/) (2026-03-26): The 26.04 LTS beta is ready to test. Try it and report bugs before the final release.
+- [Ubuntu Studio 25.04 Has Reached End-Of-Life (EOL)](https://www.ubuntustudio.org/2026/01/ubuntu-studio-25-04-has-reached-end-of-life-eol/) (2026-01-16): Ubuntu Studio 25.04 no longer gets updates or security fixes. Please move to a newer release.
+- [Coming to 26.04 LTS: Three Layouts](https://www.ubuntustudio.org/2025/12/coming-to-26-04-lts-three-layouts/) (2025-12-11): Panel on top, macOS-like, or Windows-like: 26.04 LTS will have three desktop layouts to choose from.
+- [Upgrading from 25.04 to 25.10](https://www.ubuntustudio.org/2025/10/upgrading-from-25-04-to-25-10/) (2025-10-29): Fixed: the upgrade from 25.04 to 25.10 stopped with an error. Here is what went wrong.
+- [Ubuntu Studio 25.10 Released](https://www.ubuntustudio.org/2025/10/ubuntu-studio-25-10-released/) (2025-10-09): Ubuntu Studio 25.10 “Questing Quokka” is out, with 9 months of support until July 2026.
+- [Ubuntu Studio 25.10 Beta Released](https://www.ubuntustudio.org/2025/09/ubuntu-studio-25-10-beta-released/) (2025-09-18): The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 25.10, codenamed “Questing Quokka”. While this beta is reasonably free of any showstopper installer...
+- [Ubuntu Studio 24.04.3 LTS Released](https://www.ubuntustudio.org/2025/08/ubuntu-studio-24-04-3-released/) (2025-08-08): The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04.3 LTS. This is a minor release which wraps-up the security and bug fixes into one .iso image...
+- [Ubuntu Studio 24.10 Has Reached End-Of-Life (EOL)](https://www.ubuntustudio.org/2025/07/ubuntu-studio-24-10-has-reached-end-of-life-eol/) (2025-07-10): As of July 10, 2025, all flavors of Ubuntu 24.10, including Ubuntu Studio 24.10, codenamed “Oracular Oriole”, have reached end-of-life (EOL). There will be no more updates of any...
+- [Ubuntu Studio 22.04 LTS has reached End-Of-Life (EOL)](https://www.ubuntustudio.org/2025/05/ubuntu-studio-22-04-lts-has-reached-end-of-life-eol/) (2025-05-29): Ubuntu Studio 22.04 LTS has reached the end of its three years of supported life provided by the Ubuntu Studio team. All users are urged to upgrade to 24.04 LTS at this time. This...
+- [Ubuntu Studio 25.04 Released](https://www.ubuntustudio.org/2025/04/ubuntu-studio-25-04-released/) (2025-04-17): The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 25.04 code-named “Plucky Puffin”. This marks Ubuntu Studio’s 36th release. This release is a Regular...
+- [Ubuntu Studio 25.04 Beta Released](https://www.ubuntustudio.org/2025/03/ubuntu-studio-25-04-beta-released/) (2025-03-27): The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 25.04, codenamed “Plucky Puffin”. While this beta is reasonably free of any showstopper installer...
+- [Ubuntu Studio 24.04.2 LTS Released, and Financial Help Needed](https://www.ubuntustudio.org/2025/02/ubuntu-studio-24-04-2-lts-released-and-financial-help-needed/) (2025-02-20): The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04.2 LTS. This is a minor release which wraps-up the security and bug fixes into one .iso image...
+- [LTS Upgrades (22.04 to 24.04) ARE BACK!](https://www.ubuntustudio.org/2025/02/lts-upgrades-22-04-to-24-04-are-back/) (2025-02-04): Icon of a circular arrow with a horizontal line in the center, representing refresh or reload. Following a bug in ubuntu-release-upgrader which was causing Ubuntu Studio 22.04 LTS...
+
+## Optional
+
+- [Full Reference (llms-full.txt)](https://www.ubuntustudio.org/llms-full.txt): Complete Markdown bundle with full documentation, software catalog, download URLs, workflow guides, current release notes, and recent news.
